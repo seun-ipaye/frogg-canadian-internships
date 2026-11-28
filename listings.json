@@ -2200,17 +2200,6 @@
     "date_closed": null
   },
   {
-    "company": "Lumentum",
-    "role": "Electrical Engineer Intern Co-op",
-    "location": "Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Electrical-Engineer-Co-op-Intern_20261433",
-    "date_posted": "2026-10-14",
-    "date_found": "2026-10-14",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Manulife Financial",
     "role": "Software Engineer Intern",
     "location": "Waterloo, ON, Canada",
@@ -4121,6 +4110,17 @@
     "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---Co-op-Winter-2027_R032005",
     "date_posted": "2026-10-29",
     "date_found": "2026-10-29",
+    "status": "closed",
+    "date_closed": "2026-11-28"
+  },
+  {
+    "company": "Lumentum",
+    "role": "Electrical Engineer Intern Co-op",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Electrical-Engineer-Co-op-Intern_20261433",
+    "date_posted": "2026-10-14",
+    "date_found": "2026-10-14",
     "status": "closed",
     "date_closed": "2026-11-28"
   },
