@@ -462,28 +462,6 @@
     "date_closed": null
   },
   {
-    "company": "MDA Space",
-    "role": "Engineering Student Intern - Digital Electronics Test Station Design",
-    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=080ac9a6-c9f4-4d51-bcf6-b4085e35e941",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "MDA Space",
-    "role": "Engineering Student Intern - FPGA",
-    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=216d347b-2abb-43e8-8fbc-268adecf0aa3",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Meridian Credit Union",
     "role": "Data and Artificial Intelligence Student Intern",
     "location": "Etobicoke, ON, Canada; St. Catharines, ON, Canada",
@@ -4044,6 +4022,28 @@
     "link": "https://aliaxis.wd3.myworkdayjobs.com/IPEX/job/CA---Oakville-3---Office/Manufacturing-Excellence-Co-Op-Student--Winter-2027---Etudiant-Coop-excellence-manufacturire--Hiver-2027_R-58664-1",
     "date_posted": "2026-11-15",
     "date_found": "2026-11-15",
+    "status": "closed",
+    "date_closed": "2026-11-29"
+  },
+  {
+    "company": "MDA Space",
+    "role": "Engineering Student Intern - Digital Electronics Test Station Design",
+    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=080ac9a6-c9f4-4d51-bcf6-b4085e35e941",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-11-29"
+  },
+  {
+    "company": "MDA Space",
+    "role": "Engineering Student Intern - FPGA",
+    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=216d347b-2abb-43e8-8fbc-268adecf0aa3",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-20",
     "status": "closed",
     "date_closed": "2026-11-29"
   },
