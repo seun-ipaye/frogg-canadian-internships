@@ -2046,17 +2046,6 @@
     "date_closed": null
   },
   {
-    "company": "Alliaxis",
-    "role": "Manufacturing Excellence Co-op Student",
-    "location": "Oakville, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://aliaxis.wd3.myworkdayjobs.com/aliaxis/job/CA---Oakville-3---Office/Manufacturing-Excellence-Co-Op-Student--Winter-2027---Etudiant-Coop-excellence-manufacturire--Hiver-2027_R-58664-2",
-    "date_posted": "2026-10-16",
-    "date_found": "2026-10-16",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Kepler Communications",
     "role": "Software Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -4068,6 +4057,17 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Alliaxis",
+    "role": "Manufacturing Excellence Co-op Student",
+    "location": "Oakville, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://aliaxis.wd3.myworkdayjobs.com/aliaxis/job/CA---Oakville-3---Office/Manufacturing-Excellence-Co-Op-Student--Winter-2027---Etudiant-Coop-excellence-manufacturire--Hiver-2027_R-58664-2",
+    "date_posted": "2026-10-16",
+    "date_found": "2026-10-16",
+    "status": "closed",
+    "date_closed": "2026-11-29"
   },
   {
     "company": "IPEX",
