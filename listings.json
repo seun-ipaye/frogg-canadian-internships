@@ -880,17 +880,6 @@
     "date_closed": null
   },
   {
-    "company": "IPEX",
-    "role": "Manufacturing Excellence Co-op",
-    "location": "Oakville, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://aliaxis.wd3.myworkdayjobs.com/IPEX/job/CA---Oakville-3---Office/Manufacturing-Excellence-Co-Op-Student--Winter-2027---Etudiant-Coop-excellence-manufacturire--Hiver-2027_R-58664-1",
-    "date_posted": "2026-11-15",
-    "date_found": "2026-11-15",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Ciena",
     "role": "Technical Solution Engineer Intern - SE&I",
     "location": "Montreal, QC, Canada; Ottawa, ON, Canada",
@@ -4079,6 +4068,17 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "IPEX",
+    "role": "Manufacturing Excellence Co-op",
+    "location": "Oakville, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://aliaxis.wd3.myworkdayjobs.com/IPEX/job/CA---Oakville-3---Office/Manufacturing-Excellence-Co-Op-Student--Winter-2027---Etudiant-Coop-excellence-manufacturire--Hiver-2027_R-58664-1",
+    "date_posted": "2026-11-15",
+    "date_found": "2026-11-15",
+    "status": "closed",
+    "date_closed": "2026-11-29"
   },
   {
     "company": "Canadian Tire",
