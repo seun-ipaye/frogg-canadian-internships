@@ -506,17 +506,6 @@
     "date_closed": null
   },
   {
-    "company": "MDA Space",
-    "role": "Engineering Student Intern - Python Test Data Processing",
-    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=67af442f-ca28-47b2-b86b-eaa3d5192fe0",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Meridian Credit Union",
     "role": "Data and Artificial Intelligence Student Intern",
     "location": "Etobicoke, ON, Canada; St. Catharines, ON, Canada",
@@ -4077,6 +4066,17 @@
     "link": "https://aliaxis.wd3.myworkdayjobs.com/IPEX/job/CA---Oakville-3---Office/Manufacturing-Excellence-Co-Op-Student--Winter-2027---Etudiant-Coop-excellence-manufacturire--Hiver-2027_R-58664-1",
     "date_posted": "2026-11-15",
     "date_found": "2026-11-15",
+    "status": "closed",
+    "date_closed": "2026-11-29"
+  },
+  {
+    "company": "MDA Space",
+    "role": "Engineering Student Intern - Python Test Data Processing",
+    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=67af442f-ca28-47b2-b86b-eaa3d5192fe0",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-20",
     "status": "closed",
     "date_closed": "2026-11-29"
   },
