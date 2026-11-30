@@ -319,17 +319,6 @@
     "date_closed": null
   },
   {
-    "company": "Thales",
-    "role": "Hardware Intern",
-    "location": "Montreal, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Montreal/Stagiaire-hardware_R0348058-1",
-    "date_posted": "2026-11-23",
-    "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Amii",
     "role": "Machine Learning Resident",
     "location": "Edmonton, AB, Canada",
@@ -4000,6 +3989,17 @@
     "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10620",
     "date_posted": "2026-10-26",
     "date_found": "2026-10-26",
+    "status": "closed",
+    "date_closed": "2026-11-30"
+  },
+  {
+    "company": "Thales",
+    "role": "Hardware Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Montreal/Stagiaire-hardware_R0348058-1",
+    "date_posted": "2026-11-23",
+    "date_found": "2026-11-27",
     "status": "closed",
     "date_closed": "2026-11-30"
   },
