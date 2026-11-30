@@ -1123,17 +1123,6 @@
   },
   {
     "company": "Qualcomm",
-    "role": "Display IP FPGA Emulation Intern",
-    "location": "Markham, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://qualcomm.eightfold.ai/careers/job/446721972361",
-    "date_posted": "2026-11-05",
-    "date_found": "2026-11-04",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Qualcomm",
     "role": "Driver and Tools Developer Intern - Telemetry Firmware",
     "location": "Markham, ON, Canada",
     "term": "Summer 2027",
@@ -3967,6 +3956,17 @@
     "link": "https://ottawatourism.bamboohr.com/careers/123/",
     "date_posted": "2026-11-20",
     "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-11-30"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "Display IP FPGA Emulation Intern",
+    "location": "Markham, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721972361",
+    "date_posted": "2026-11-05",
+    "date_found": "2026-11-04",
     "status": "closed",
     "date_closed": "2026-11-30"
   },
