@@ -2123,17 +2123,6 @@
     "date_closed": null
   },
   {
-    "company": "Manulife Financial",
-    "role": "Software Engineer Intern",
-    "location": "Waterloo, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering_JR26081686-1",
-    "date_posted": "2026-10-14",
-    "date_found": "2026-10-14",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Microsoft",
     "role": "Research Intern - Machine Learning",
     "location": "Montreal, QC, Canada",
@@ -3967,6 +3956,17 @@
     "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081663-1",
     "date_posted": "2026-10-12",
     "date_found": "2026-10-12",
+    "status": "closed",
+    "date_closed": "2026-11-30"
+  },
+  {
+    "company": "Manulife Financial",
+    "role": "Software Engineer Intern",
+    "location": "Waterloo, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering_JR26081686-1",
+    "date_posted": "2026-10-14",
+    "date_found": "2026-10-14",
     "status": "closed",
     "date_closed": "2026-11-30"
   },
