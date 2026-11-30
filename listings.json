@@ -1265,17 +1265,6 @@
     "date_closed": null
   },
   {
-    "company": "Meta",
-    "role": "Research Scientist Intern - FAIR - World Model Foundations",
-    "location": "Montreal, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://www.metacareers.com/jobs/1406585275871250",
-    "date_posted": "2026-11-02",
-    "date_found": "2026-11-02",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "NVIDIA",
     "role": "Math Libraries Intern",
     "location": "Canada; Santa Clara, CA; United States",
@@ -3956,6 +3945,17 @@
     "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering--8-Months-_JR26081664-1",
     "date_posted": "2026-10-12",
     "date_found": "2026-10-12",
+    "status": "closed",
+    "date_closed": "2026-11-30"
+  },
+  {
+    "company": "Meta",
+    "role": "Research Scientist Intern - FAIR - World Model Foundations",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://www.metacareers.com/jobs/1406585275871250",
+    "date_posted": "2026-11-02",
+    "date_found": "2026-11-02",
     "status": "closed",
     "date_closed": "2026-11-30"
   },
