@@ -2432,17 +2432,6 @@
   },
   {
     "company": "CAE",
-    "role": "Artificial Intelligence Intern",
-    "location": "Montreal, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire----Intelligence-artificielle_123902",
-    "date_posted": "2026-10-06",
-    "date_found": "2026-10-06",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "CAE",
     "role": "Data Specialist Intern",
     "location": "Montreal, QC, Canada",
     "term": "Unspecified",
@@ -3903,6 +3892,17 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "CAE",
+    "role": "Artificial Intelligence Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire----Intelligence-artificielle_123902",
+    "date_posted": "2026-10-06",
+    "date_found": "2026-10-06",
+    "status": "closed",
+    "date_closed": "2026-11-30"
   },
   {
     "company": "Capital Power",
