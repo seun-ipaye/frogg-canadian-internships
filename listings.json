@@ -1,6 +1,17 @@
 [
   {
     "company": "Bank of Montreal",
+    "role": "Valuation Product Controls Analyst Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874",
+    "date_posted": "2026-11-30",
+    "date_found": "2026-11-30",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Bank of Montreal",
     "role": "Agile Center of Excellence Co-op Intern - 4 Months",
     "location": "Toronto, ON, Canada",
     "term": "Summer 2027",
@@ -1600,17 +1611,6 @@
     "location": "Montreal, QC, Canada",
     "term": "Summer 2027",
     "link": "https://slihrms.wd3.myworkdayjobs.com/careers/job/CAQCMontral455-boul-Ren-Lvesque-Ouest/Stagiaire-en-intelligence-d-affaires--Digital_R-166691",
-    "date_posted": "2026-10-26",
-    "date_found": "2026-10-26",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "SOTI",
-    "role": "Software Developer Intern - Android",
-    "location": "Mississauga, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10620",
     "date_posted": "2026-10-26",
     "date_found": "2026-10-26",
     "status": "open",
@@ -3245,17 +3245,6 @@
     "date_closed": null
   },
   {
-    "company": "Nokia",
-    "role": "Optical Test Co-op Intern",
-    "location": "Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40113",
-    "date_posted": "2026-09-04",
-    "date_found": "2026-10-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Super",
     "role": "Data Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -3989,6 +3978,28 @@
     "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering--8-Months-_JR26081664-1",
     "date_posted": "2026-10-12",
     "date_found": "2026-10-12",
+    "status": "closed",
+    "date_closed": "2026-11-30"
+  },
+  {
+    "company": "Nokia",
+    "role": "Optical Test Co-op Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40113",
+    "date_posted": "2026-09-04",
+    "date_found": "2026-10-27",
+    "status": "closed",
+    "date_closed": "2026-11-30"
+  },
+  {
+    "company": "SOTI",
+    "role": "Software Developer Intern - Android",
+    "location": "Mississauga, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10620",
+    "date_posted": "2026-10-26",
+    "date_found": "2026-10-26",
     "status": "closed",
     "date_closed": "2026-11-30"
   },
