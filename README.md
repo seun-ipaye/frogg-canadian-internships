@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026, 202
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**354 open** · 376 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**353 open** · 377 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -70,7 +70,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Method | Engineering Resident Intern | Remote in USA, Santa Clara, CA, Charlotte, NC +2 more | [Apply](https://job-boards.greenhouse.io/method/jobs/8208724003) | 2026-11-20 | – |
 | Method | Product Management Intern | Remote in USA, Santa Clara, CA, Charlotte, NC +2 more | [Apply](https://job-boards.greenhouse.io/method/jobs/8207585003) | 2026-11-20 | Summer 2027 |
 | Microsoft | Research Intern - AI Serving Systems and Hardware | Vancouver, BC, Canada | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557076203) | 2026-11-20 | – |
-| Ottawa Tourism | Business Intelligence Assistant Intern | Ottawa, ON, Canada | [Apply](https://ottawatourism.bamboohr.com/careers/123/) | 2026-11-20 | – |
 | Pason Systems | Software Developer Intern - Datahub | Calgary, AB, Canada | [Apply](https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8) | 2026-11-20 | Summer 2027 |
 | Saputo | Packaging Data and Sustainability Intern | Montreal, QC, Canada, Saint-Leonard, Montreal, QC, Canada | [Apply](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Saint-Leonard-QC/Stagiaire--dveloppement-durable-et-emballage_JR68362) | 2026-11-20 | Summer 2027 |
 | TMX Group | Capital Markets Intern | Toronto, ON, Canada | [Apply](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets-Intern_R-6736) | 2026-11-20 | Winter 2027 |
@@ -387,6 +386,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Manulife Financial | 🔒 Software Engineer Intern - Software Engineering | Waterloo, ON, Canada | 🔒 Closed | 2026-10-14 | Winter 2027 |
 | Manulife Financial | 🔒 Software Engineering Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-12 | Winter 2027 |
 | Nokia | 🔒 Optical Test Co-op Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
+| Ottawa Tourism | 🔒 Business Intelligence Assistant Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-11-20 | – |
 | SOTI | 🔒 Software Developer Intern - Android | Mississauga, ON, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
 | Thomson Reuters | 🔒 Applied Research Intern - NLP/ML/GenAI | Toronto, ON, Canada | 🔒 Closed | 2026-08-17 | Fall 2026 |
 | Alliaxis | 🔒 Manufacturing Excellence Co-op Student | Oakville, ON, Canada | 🔒 Closed | 2026-10-16 | Winter 2027 |

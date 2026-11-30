@@ -506,17 +506,6 @@
     "date_closed": null
   },
   {
-    "company": "Ottawa Tourism",
-    "role": "Business Intelligence Assistant Intern",
-    "location": "Ottawa, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://ottawatourism.bamboohr.com/careers/123/",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Pason Systems",
     "role": "Software Developer Intern - Datahub",
     "location": "Calgary, AB, Canada",
@@ -3989,6 +3978,17 @@
     "link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40113",
     "date_posted": "2026-09-04",
     "date_found": "2026-10-27",
+    "status": "closed",
+    "date_closed": "2026-11-30"
+  },
+  {
+    "company": "Ottawa Tourism",
+    "role": "Business Intelligence Assistant Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://ottawatourism.bamboohr.com/careers/123/",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-20",
     "status": "closed",
     "date_closed": "2026-11-30"
   },
