@@ -44,17 +44,6 @@
     "date_closed": null
   },
   {
-    "company": "CARFAX Canada",
-    "role": "Developer Co-op",
-    "location": "London, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://carfaxcanada.bamboohr.com/careers/84/",
-    "date_posted": "2026-11-27",
-    "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Ciena",
     "role": "Automation Engineer – Global Technical Support Intern",
     "location": "Ottawa, ON, Canada",
@@ -896,17 +885,6 @@
     "location": "Ottawa, ON, Canada",
     "term": "Summer 2027",
     "link": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447",
-    "date_posted": "2026-11-12",
-    "date_found": "2026-11-12",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Capital Power",
-    "role": "Summer Student Intern - Data Analytics",
-    "location": "Calgary, AB, Canada",
-    "term": "Summer 2027",
-    "link": "https://capitalpower.wd10.myworkdayjobs.com/External/job/Calgary-AB/Summer-Student---Data-Analytics_JR807222",
     "date_posted": "2026-11-12",
     "date_found": "2026-11-12",
     "status": "open",
@@ -3925,6 +3903,28 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Capital Power",
+    "role": "Summer Student Intern - Data Analytics",
+    "location": "Calgary, AB, Canada",
+    "term": "Summer 2027",
+    "link": "https://capitalpower.wd10.myworkdayjobs.com/External/job/Calgary-AB/Summer-Student---Data-Analytics_JR807222",
+    "date_posted": "2026-11-12",
+    "date_found": "2026-11-12",
+    "status": "closed",
+    "date_closed": "2026-11-30"
+  },
+  {
+    "company": "CARFAX Canada",
+    "role": "Developer Co-op",
+    "location": "London, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://carfaxcanada.bamboohr.com/careers/84/",
+    "date_posted": "2026-11-27",
+    "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-11-30"
   },
   {
     "company": "Grass Valley",
