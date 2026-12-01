@@ -3223,17 +3223,6 @@
     "date_closed": null
   },
   {
-    "company": "General Dynamics UK",
-    "role": "Software Engineering Co-op - 8 Months",
-    "location": "Ottawa, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://jobs.smartrecruiters.com/GDMSI/744000146822449",
-    "date_posted": "2026-09-01",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Stripe",
     "role": "Software Engineer Intern - Summer or Winter",
     "location": "Toronto, ON, Canada",
@@ -3868,6 +3857,17 @@
     "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Software-Engineer-Intern_R03445",
     "date_posted": "2026-11-19",
     "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-12-01"
+  },
+  {
+    "company": "General Dynamics UK",
+    "role": "Software Engineering Co-op - 8 Months",
+    "location": "Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.smartrecruiters.com/GDMSI/744000146822449",
+    "date_posted": "2026-09-01",
+    "date_found": "2026-10-05",
     "status": "closed",
     "date_closed": "2026-12-01"
   },
