@@ -3469,17 +3469,6 @@
     "role": "Student Researcher",
     "location": "Toronto, ON, Canada; Kitchener, ON, Canada",
     "term": "Unspecified",
-    "link": "https://www.google.com/about/careers/applications/jobs/results/113855697199735494",
-    "date_posted": "2026-07-20",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Google",
-    "role": "Student Researcher",
-    "location": "Toronto, ON, Canada; Kitchener, ON, Canada",
-    "term": "Unspecified",
     "link": "https://www.google.com/about/careers/applications/jobs/results/128430823337534150",
     "date_posted": "2026-07-20",
     "date_found": "2026-10-05",
@@ -3901,6 +3890,17 @@
     "link": "https://geospectrum.bamboohr.com/careers/286/",
     "date_posted": "2026-10-20",
     "date_found": "2026-10-20",
+    "status": "closed",
+    "date_closed": "2026-12-01"
+  },
+  {
+    "company": "Google",
+    "role": "Student Researcher",
+    "location": "Toronto, ON, Canada; Kitchener, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://www.google.com/about/careers/applications/jobs/results/113855697199735494",
+    "date_posted": "2026-07-20",
+    "date_found": "2026-10-05",
     "status": "closed",
     "date_closed": "2026-12-01"
   },
