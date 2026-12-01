@@ -638,17 +638,6 @@
     "date_closed": null
   },
   {
-    "company": "Saputo",
-    "role": "Packaging Data and Sustainability Intern",
-    "location": "Montreal, QC, Canada; Saint-Leonard, Montreal, QC, Canada",
-    "term": "Summer 2027",
-    "link": "https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Saint-Leonard-QC/Stagiaire--dveloppement-durable-et-emballage_JR68362",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "TMX Group",
     "role": "Capital Markets Intern",
     "location": "Toronto, ON, Canada",
@@ -3914,6 +3903,17 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Saputo",
+    "role": "Packaging Data and Sustainability Intern",
+    "location": "Montreal, QC, Canada; Saint-Leonard, Montreal, QC, Canada",
+    "term": "Summer 2027",
+    "link": "https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Saint-Leonard-QC/Stagiaire--dveloppement-durable-et-emballage_JR68362",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-12-01"
   },
   {
     "company": "Shopify",
