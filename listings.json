@@ -451,17 +451,6 @@
     "date_closed": null
   },
   {
-    "company": "AON3D",
-    "role": "Software Developer Intern",
-    "location": "Montreal, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://job-boards.greenhouse.io/aon3d/jobs/4504702009",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Avnan",
     "role": "Electronics Engineering Technologist Co-op",
     "location": "Mississauga, ON, Canada",
@@ -1448,17 +1437,6 @@
     "link": "https://qualcomm.eightfold.ai/careers/job/446721874877",
     "date_posted": "2026-10-30",
     "date_found": "2026-10-30",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Qualcomm",
-    "role": "Soft IP Engineer Co-op Intern",
-    "location": "Ottawa, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://qualcomm.eightfold.ai/careers/job/446721862542",
-    "date_posted": "2026-10-30",
-    "date_found": "2026-10-29",
     "status": "open",
     "date_closed": null
   },
@@ -3861,6 +3839,17 @@
     "date_closed": "2026-12-01"
   },
   {
+    "company": "AON3D",
+    "role": "Software Developer Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://job-boards.greenhouse.io/aon3d/jobs/4504702009",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-01"
+  },
+  {
     "company": "General Dynamics UK",
     "role": "Software Engineering Co-op - 8 Months",
     "location": "Ottawa, ON, Canada",
@@ -3912,6 +3901,17 @@
     "link": "https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300",
     "date_posted": "2026-11-23",
     "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-12-01"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "Soft IP Engineer Co-op Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721862542",
+    "date_posted": "2026-10-30",
+    "date_found": "2026-10-29",
     "status": "closed",
     "date_closed": "2026-12-01"
   },
