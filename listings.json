@@ -1,5 +1,38 @@
 [
   {
+    "company": "Bruce Power",
+    "role": "Data Analytics Development Student Intern",
+    "location": "Ontario, Canada",
+    "term": "Unspecified",
+    "link": "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343",
+    "date_posted": "2026-12-01",
+    "date_found": "2026-12-01",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Bruce Power",
+    "role": "GIS Development Student Intern",
+    "location": "Tiverton, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/GIS-Development-Student_10014333",
+    "date_posted": "2026-12-01",
+    "date_found": "2026-12-01",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "OLG",
+    "role": "Data & Analytics Student Intern",
+    "location": "Toronto, ON, Canada; Sault Ste. Marie, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Data---Analytics-Student_R26_00739",
+    "date_posted": "2026-12-01",
+    "date_found": "2026-12-01",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Wayve",
     "role": "Spatial AI Intern",
     "location": "Sunnyvale, CA; Vancouver, BC, Canada",
@@ -1116,17 +1149,6 @@
     "location": "Toronto, ON, Canada",
     "term": "Summer 2027",
     "link": "https://qualcomm.eightfold.ai/careers/job/446722005254",
-    "date_posted": "2026-11-06",
-    "date_found": "2026-11-06",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Qualcomm",
-    "role": "RF/Analog Verification Engineer Intern",
-    "location": "Markham, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://qualcomm.eightfold.ai/careers/job/446722001120",
     "date_posted": "2026-11-06",
     "date_found": "2026-11-06",
     "status": "open",
@@ -3901,6 +3923,17 @@
     "link": "https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300",
     "date_posted": "2026-11-23",
     "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-12-01"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "RF/Analog Verification Engineer Intern",
+    "location": "Markham, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446722001120",
+    "date_posted": "2026-11-06",
+    "date_found": "2026-11-06",
     "status": "closed",
     "date_closed": "2026-12-01"
   },
