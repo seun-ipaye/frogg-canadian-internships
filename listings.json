@@ -1,5 +1,16 @@
 [
   {
+    "company": "Wayve",
+    "role": "Spatial AI Intern",
+    "location": "Sunnyvale, CA; Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
+    "date_posted": "2026-12-01",
+    "date_found": "2026-12-01",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Bank of Montreal",
     "role": "Data Analyst Intern Co-op",
     "location": "Toronto, ON, Canada",
@@ -401,17 +412,6 @@
     "location": "Toronto, ON, Canada",
     "term": "Winter 2027",
     "link": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Software-Development-Student--4-Months----Winter-2027_JR168222",
-    "date_posted": "2026-11-23",
-    "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "iA Financial Group",
-    "role": "AI Specialist Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300",
     "date_posted": "2026-11-23",
     "date_found": "2026-11-27",
     "status": "open",
@@ -3903,6 +3903,17 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "iA Financial Group",
+    "role": "AI Specialist Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300",
+    "date_posted": "2026-11-23",
+    "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-12-01"
   },
   {
     "company": "Saputo",
