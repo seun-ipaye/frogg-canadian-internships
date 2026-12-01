@@ -1925,17 +1925,6 @@
     "date_closed": null
   },
   {
-    "company": "GeoSpectrum Technologies",
-    "role": "Software Developer Co-op",
-    "location": "Dartmouth, NS, Canada",
-    "term": "Unspecified",
-    "link": "https://geospectrum.bamboohr.com/careers/286/",
-    "date_posted": "2026-10-20",
-    "date_found": "2026-10-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Hitachi",
     "role": "AI Intern Supply Chain",
     "location": "Toronto, ON, Canada",
@@ -3903,6 +3892,17 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "GeoSpectrum Technologies",
+    "role": "Software Developer Co-op",
+    "location": "Dartmouth, NS, Canada",
+    "term": "Unspecified",
+    "link": "https://geospectrum.bamboohr.com/careers/286/",
+    "date_posted": "2026-10-20",
+    "date_found": "2026-10-20",
+    "status": "closed",
+    "date_closed": "2026-12-01"
   },
   {
     "company": "iA Financial Group",
