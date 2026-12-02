@@ -1012,17 +1012,6 @@
     "date_closed": null
   },
   {
-    "company": "TMX Group",
-    "role": "AI Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680",
-    "date_posted": "2026-11-12",
-    "date_found": "2026-11-12",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Ciena",
     "role": "AI/ML Layout Engineering Intern",
     "location": "Ottawa, ON, Canada",
@@ -3868,6 +3857,17 @@
     "link": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Sault-Ste-Marie-Ontario-Canada/Student---Forensic-Investigations_R26_00701",
     "date_posted": "2026-11-17",
     "date_found": "2026-11-21",
+    "status": "closed",
+    "date_closed": "2026-12-02"
+  },
+  {
+    "company": "TMX Group",
+    "role": "AI Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680",
+    "date_posted": "2026-11-12",
+    "date_found": "2026-11-12",
     "status": "closed",
     "date_closed": "2026-12-02"
   },
