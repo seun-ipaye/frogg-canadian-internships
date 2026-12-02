@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026, 202
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**345 open** · 405 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**343 open** · 407 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -32,7 +32,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | NVIDIA | Deep Learning Software Engineer Intern | Toronto, ON, Canada, Canada, Remote in Canada | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) | 2026-12-01 | Summer 2027 |
 | OLG | Data & Analytics Student Intern | Toronto, ON, Canada, Sault Ste. Marie, ON, Canada | [Apply](https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Data---Analytics-Student_R26_00739) | 2026-12-01 | Winter 2027 |
 | Wayve | Spatial AI Intern | Sunnyvale, CA, Vancouver, BC, Canada | [Apply](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true) | 2026-12-01 | Summer 2027 |
-| Zynga | Machine Learning Engineer Intern | Toronto, ON, Canada | [Apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004) | 2026-12-01 | Summer 2027 |
 | Bank of Montreal | Data Analyst Intern Co-op | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930) | 2026-11-30 | Summer 2027 |
 | Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) | 2026-11-30 | Summer 2027 |
 | Bank of Montreal | Valuation Product Controls Analyst Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874) | 2026-11-30 | Summer 2027 |
@@ -307,7 +306,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Lyft | Software Engineer Intern - Machine Learning | Toronto, ON, Canada | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) | 2026-09-11 | Summer 2027 |
 | Qualcomm | Machine Learning Compiler & Performance Engineering Intern - Systems | Markham, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721064018) | 2026-09-11 | Summer 2027 |
 | Kinaxis | Developer Intern - AI Solutions | Ottawa, ON, Canada | [Apply](https://careers-kinaxis.icims.com/jobs/35343/job?mobile=true&needsRedirect=false) | 2026-09-09 | Winter 2027 |
-| General Dynamics UK | Software Engineering Co-op - 4 - 8 months | Ottawa, ON, Canada | [Apply](https://jobs.smartrecruiters.com/GDMSI/744000147511629) | 2026-09-04 | Winter 2027 |
 | Huawei | Researcher Intern - Multimodal AI & Interaction | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-multimodal-ai-interaction) | 2026-09-04 | – |
 | Super | Data Engineer Intern | Toronto, ON, Canada | [Apply](https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807/application?embed=true) | 2026-09-04 | Winter 2027 |
 | Atlassian | Software Engineer Intern | Burnaby, BC, Canada, Vancouver, BC, Canada, Richmond, BC, Canada | [Apply](https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job) | 2026-09-03 | Summer 2027 |
@@ -373,11 +371,13 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Bruce Power | 🔒 GIS Development Student Intern | Tiverton, ON, Canada | 🔒 Closed | 2026-12-01 | Summer 2027 |
 | Ciena | 🔒 Technical Solution Engineer Intern - SE&I | Montreal, QC, Canada, Ottawa, ON, Canada | 🔒 Closed | 2026-11-13 | Winter 2027 |
 | City of Campbell River | 🔒 OMS Project Co-op - Capital Projects | Campbell River, BC, Canada | 🔒 Closed | 2026-11-24 | Winter 2027 |
+| General Dynamics UK | 🔒 Software Engineering Co-op - 4 - 8 months | Ottawa, ON, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
 | General Dynamics UK | 🔒 Software Engineering Co-op - 4 months - 8 months | Cole Harbour, NS, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
 | NVIDIA | 🔒 Deep Learning Applied Research Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-01 | Summer 2027 |
 | OLG | 🔒 Forensic Investigations Intern | Sault Ste. Marie, ON, Canada | 🔒 Closed | 2026-11-17 | Winter 2027 |
 | The Home Depot | 🔒 Full Stack Software Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-01 | Winter 2027 |
 | TMX Group | 🔒 AI Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-12 | Winter 2027 |
+| Zynga | 🔒 Machine Learning Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-01 | Summer 2027 |
 | Altera | 🔒 FPGA Software Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-19 | – |
 | AON3D | 🔒 Software Developer Intern | Montreal, QC, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |
 | Brookfield | 🔒 Business Management Intern - Tech & Data | Toronto, ON, Canada | 🔒 Closed | 2026-09-16 | – |

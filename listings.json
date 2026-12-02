@@ -88,17 +88,6 @@
     "date_closed": null
   },
   {
-    "company": "Zynga",
-    "role": "Machine Learning Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004",
-    "date_posted": "2026-12-01",
-    "date_found": "2026-12-01",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Bank of Montreal",
     "role": "Data Analyst Intern Co-op",
     "location": "Toronto, ON, Canada",
@@ -3113,17 +3102,6 @@
     "date_closed": null
   },
   {
-    "company": "General Dynamics UK",
-    "role": "Software Engineering Co-op - 4 - 8 months",
-    "location": "Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://jobs.smartrecruiters.com/GDMSI/744000147511629",
-    "date_posted": "2026-09-04",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Huawei",
     "role": "Researcher Intern - Multimodal AI & Interaction",
     "location": "Markham, ON, Canada",
@@ -3840,6 +3818,17 @@
   },
   {
     "company": "General Dynamics UK",
+    "role": "Software Engineering Co-op - 4 - 8 months",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.smartrecruiters.com/GDMSI/744000147511629",
+    "date_posted": "2026-09-04",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-02"
+  },
+  {
+    "company": "General Dynamics UK",
     "role": "Software Engineering Co-op - 4 months - 8 months",
     "location": "Cole Harbour, NS, Canada",
     "term": "Winter 2027",
@@ -3890,6 +3879,17 @@
     "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680",
     "date_posted": "2026-11-12",
     "date_found": "2026-11-12",
+    "status": "closed",
+    "date_closed": "2026-12-02"
+  },
+  {
+    "company": "Zynga",
+    "role": "Machine Learning Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004",
+    "date_posted": "2026-12-01",
+    "date_found": "2026-12-01",
     "status": "closed",
     "date_closed": "2026-12-02"
   },
