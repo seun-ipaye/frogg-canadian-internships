@@ -275,17 +275,6 @@
     "date_closed": null
   },
   {
-    "company": "ABB",
-    "role": "Software Engineer Intern",
-    "location": "Dorval, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Winter-2027_JR00053791",
-    "date_posted": "2026-11-25",
-    "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "NVIDIA",
     "role": "Accounting AI Solution Engineer Intern",
     "location": "Canada; Santa Clara, CA; United States",
@@ -3026,17 +3015,6 @@
   },
   {
     "company": "Lyft",
-    "role": "Software Developer Intern - Backend",
-    "location": "Montreal, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://app.careerpuck.com/job-board/lyft/job/8796052002?gh_jid=8796052002",
-    "date_posted": "2026-09-11",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Lyft",
     "role": "Software Engineer Intern",
     "location": "Toronto, ON, Canada",
     "term": "Summer 2027",
@@ -3443,17 +3421,6 @@
     "date_closed": null
   },
   {
-    "company": "Later",
-    "role": "AI Automation Engineer Co-op",
-    "location": "Vancouver, BC, Canada",
-    "term": "Unspecified",
-    "link": "https://job-boards.greenhouse.io/later/jobs/8604889002",
-    "date_posted": "2026-06-24",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Huawei",
     "role": "Embodied AI Researcher Intern - Embodied AI",
     "location": "Markham, ON, Canada",
@@ -3773,6 +3740,17 @@
     "date_closed": null
   },
   {
+    "company": "ABB",
+    "role": "Software Engineer Intern",
+    "location": "Dorval, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Winter-2027_JR00053791",
+    "date_posted": "2026-11-25",
+    "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-12-02"
+  },
+  {
     "company": "Acuity",
     "role": "Firmware Development Intern",
     "location": "Brossard, QC, Canada",
@@ -3834,6 +3812,28 @@
     "term": "Winter 2027",
     "link": "https://jobs.smartrecruiters.com/GDMSI/744000147583700",
     "date_posted": "2026-09-04",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-02"
+  },
+  {
+    "company": "Later",
+    "role": "AI Automation Engineer Co-op",
+    "location": "Vancouver, BC, Canada",
+    "term": "Unspecified",
+    "link": "https://job-boards.greenhouse.io/later/jobs/8604889002",
+    "date_posted": "2026-06-24",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-02"
+  },
+  {
+    "company": "Lyft",
+    "role": "Software Developer Intern - Backend",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://app.careerpuck.com/job-board/lyft/job/8796052002?gh_jid=8796052002",
+    "date_posted": "2026-09-11",
     "date_found": "2026-10-05",
     "status": "closed",
     "date_closed": "2026-12-02"
