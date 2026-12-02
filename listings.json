@@ -913,17 +913,6 @@
     "date_closed": null
   },
   {
-    "company": "OLG",
-    "role": "Forensic Investigations Intern",
-    "location": "Sault Ste. Marie, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Sault-Ste-Marie-Ontario-Canada/Student---Forensic-Investigations_R26_00701",
-    "date_posted": "2026-11-17",
-    "date_found": "2026-11-21",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "QSL",
     "role": "Software Development and Artificial Intelligence Intern",
     "location": "Québec City, QC, Canada",
@@ -3870,6 +3859,17 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "OLG",
+    "role": "Forensic Investigations Intern",
+    "location": "Sault Ste. Marie, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Sault-Ste-Marie-Ontario-Canada/Student---Forensic-Investigations_R26_00701",
+    "date_posted": "2026-11-17",
+    "date_found": "2026-11-21",
+    "status": "closed",
+    "date_closed": "2026-12-02"
   },
   {
     "company": "Altera",
