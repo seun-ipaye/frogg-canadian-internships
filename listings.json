@@ -22,6 +22,28 @@
     "date_closed": null
   },
   {
+    "company": "Magna",
+    "role": "AI Vision & Machine Learning Co-op",
+    "location": "Brampton, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147",
+    "date_posted": "2026-12-01",
+    "date_found": "2026-12-01",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Deep Learning Applied Research Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
+    "date_posted": "2026-12-01",
+    "date_found": "2026-12-01",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "OLG",
     "role": "Data & Analytics Student Intern",
     "location": "Toronto, ON, Canada; Sault Ste. Marie, ON, Canada",
@@ -38,6 +60,17 @@
     "location": "Sunnyvale, CA; Vancouver, BC, Canada",
     "term": "Summer 2027",
     "link": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
+    "date_posted": "2026-12-01",
+    "date_found": "2026-12-01",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Zynga",
+    "role": "Machine Learning Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004",
     "date_posted": "2026-12-01",
     "date_found": "2026-12-01",
     "status": "open",
@@ -205,17 +238,6 @@
     "link": "https://intercept.bamboohr.com/careers/49/",
     "date_posted": "2026-11-27",
     "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Synopsys",
-    "role": "Technical-Engineering Intern",
-    "location": "Mississauga, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://synopsys.avature.net/careers/JobDetail/19725",
-    "date_posted": "2026-11-27",
-    "date_found": "2026-11-26",
     "status": "open",
     "date_closed": null
   },
@@ -2926,17 +2948,6 @@
     "date_closed": null
   },
   {
-    "company": "Brookfield",
-    "role": "Business Management Intern - Tech & Data",
-    "location": "Toronto, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://brookfield.wd5.myworkdayjobs.com/brookfieldprivate/job/Toronto-Ontario/Intern_R2052618-1",
-    "date_posted": "2026-09-16",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "NVIDIA",
     "role": "Quantum and Chemistry Research Intern - Quantum and AI for Chemistry",
     "location": "Toronto, ON, Canada",
@@ -3872,6 +3883,17 @@
     "date_closed": "2026-12-01"
   },
   {
+    "company": "Brookfield",
+    "role": "Business Management Intern - Tech & Data",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://brookfield.wd5.myworkdayjobs.com/brookfieldprivate/job/Toronto-Ontario/Intern_R2052618-1",
+    "date_posted": "2026-09-16",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-01"
+  },
+  {
     "company": "General Dynamics UK",
     "role": "Software Engineering Co-op - 8 Months",
     "location": "Ottawa, ON, Canada",
@@ -3989,6 +4011,17 @@
     "link": "https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a",
     "date_posted": "2026-11-16",
     "date_found": "2026-11-16",
+    "status": "closed",
+    "date_closed": "2026-12-01"
+  },
+  {
+    "company": "Synopsys",
+    "role": "Technical-Engineering Intern",
+    "location": "Mississauga, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://synopsys.avature.net/careers/JobDetail/19725",
+    "date_posted": "2026-11-27",
+    "date_found": "2026-11-26",
     "status": "closed",
     "date_closed": "2026-12-01"
   },
