@@ -1,5 +1,27 @@
 [
   {
+    "company": "Eaton",
+    "role": "Software Development Intern - Research & Development Engineering",
+    "location": "Brossard, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://eaton.eightfold.ai/careers/job/687240602537",
+    "date_posted": "2026-12-02",
+    "date_found": "2026-12-02",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Helcim",
+    "role": "Software Intern",
+    "location": "Calgary, AB, Canada",
+    "term": "Summer 2027",
+    "link": "https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314",
+    "date_posted": "2026-12-02",
+    "date_found": "2026-12-02",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Klick",
     "role": "Associate Analyst Intern",
     "location": "Toronto, ON, Canada",
@@ -18,6 +40,28 @@
     "link": "https://jobs.smartrecruiters.com/Klick1/744000164669430",
     "date_posted": "2026-12-02",
     "date_found": "2026-12-01",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Software Engineer Intern - AI Inference Systems",
+    "location": "Canada; Remote in Canada",
+    "term": "Summer 2027",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+    "date_posted": "2026-12-02",
+    "date_found": "2026-12-02",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "TMX Group",
+    "role": "Developer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770",
+    "date_posted": "2026-12-02",
+    "date_found": "2026-12-02",
     "status": "open",
     "date_closed": null
   },
@@ -898,6 +942,17 @@
     "link": "https://qualcomm.eightfold.ai/careers/job/446722176432",
     "date_posted": "2026-11-17",
     "date_found": "2026-11-17",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Shopify",
+    "role": "Software Engineer Intern",
+    "location": "Montreal, QC, Canada; Toronto, ON, Canada; Ottawa, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a",
+    "date_posted": "2026-11-16",
+    "date_found": "2026-11-16",
     "status": "open",
     "date_closed": null
   },
@@ -4053,17 +4108,6 @@
     "location": "Montreal, QC, Canada; Toronto, ON, Canada; NYC; Ottawa, ON, Canada",
     "term": "Summer 2027",
     "link": "https://www.shopify.com/careers/data-internships-summer-2027_33763bbb-341b-4d78-be50-4076570e5e95",
-    "date_posted": "2026-11-16",
-    "date_found": "2026-11-16",
-    "status": "closed",
-    "date_closed": "2026-12-01"
-  },
-  {
-    "company": "Shopify",
-    "role": "Software Engineer Intern",
-    "location": "Montreal, QC, Canada; Toronto, ON, Canada; Ottawa, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a",
     "date_posted": "2026-11-16",
     "date_found": "2026-11-16",
     "status": "closed",
