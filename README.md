@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026, 202
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**352 open** · 398 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**352 open** · 396 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -772,5 +772,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Nokia | 🔒 Operations Analytics Co-op Intern - Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-09-25 | Winter 2027 |
 | Nokia | 🔒 Optical Test Intern Co-op | Ottawa, ON, Canada | 🔒 Closed | 2026-09-11 | Winter 2027 |
 | Sun Life | 🔒 Software Engineer Co-op - Security | Toronto, ON, Canada | 🔒 Closed | 2026-10-26 | Winter 2027 |
-| Altera | 🔒 IP Design Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-27 | – |
-| Manulife Financial | 🔒 ALM Data Management & Analytics Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-01 | Winter 2027 |
