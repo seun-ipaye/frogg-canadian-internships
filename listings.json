@@ -1,5 +1,27 @@
 [
   {
+    "company": "Qualcomm",
+    "role": "AI/ML Research Intern - Autonomous Agents",
+    "location": "Markham, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446722470696",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-02",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Blackberry",
+    "role": "Open Source Software Developer Co-op",
+    "location": "Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260369",
+    "date_posted": "2026-12-02",
+    "date_found": "2026-12-02",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Blue Robotics",
     "role": "Electronics Design Co-op",
     "location": "Victoria, BC, Canada",
@@ -60,6 +82,17 @@
     "location": "Canada; Remote in Canada",
     "term": "Summer 2027",
     "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+    "date_posted": "2026-12-02",
+    "date_found": "2026-12-02",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "SOTI",
+    "role": "Software Developer Intern - Full-Stack Development",
+    "location": "Mississauga, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748",
     "date_posted": "2026-12-02",
     "date_found": "2026-12-02",
     "status": "open",
@@ -1116,6 +1149,17 @@
     "location": "Toronto, ON, Canada",
     "term": "Unspecified",
     "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440",
+    "date_posted": "2026-11-09",
+    "date_found": "2026-11-09",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Blackberry",
+    "role": "Marketing Data & AI Analyst Intern",
+    "location": "Waterloo, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327",
     "date_posted": "2026-11-09",
     "date_found": "2026-11-09",
     "status": "open",
@@ -6981,17 +7025,6 @@
     "link": "https://careers.amd.com/jobs/91953?icims=1",
     "date_posted": "2026-09-16",
     "date_found": "2026-10-10",
-    "status": "closed",
-    "date_closed": "2026-11-11"
-  },
-  {
-    "company": "Blackberry",
-    "role": "Marketing Data & AI Analyst Intern",
-    "location": "Waterloo, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327",
-    "date_posted": "2026-11-09",
-    "date_found": "2026-11-09",
     "status": "closed",
     "date_closed": "2026-11-11"
   },
