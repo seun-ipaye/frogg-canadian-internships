@@ -1,5 +1,16 @@
 [
   {
+    "company": "Blue Robotics",
+    "role": "Electronics Design Co-op",
+    "location": "Victoria, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://ats.rippling.com/blue-robotics/jobs/6662d2ac-7854-4ace-8a0a-0175d8042c9c",
+    "date_posted": "2026-12-02",
+    "date_found": "2026-12-02",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Eaton",
     "role": "Software Development Intern - Research & Development Engineering",
     "location": "Brossard, QC, Canada",
@@ -71,6 +82,17 @@
     "location": "London, UK; Sunnyvale, CA; Vancouver, BC, Canada",
     "term": "Unspecified",
     "link": "https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1/application?embed=true",
+    "date_posted": "2026-12-02",
+    "date_found": "2026-12-02",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "WSP",
+    "role": "Electrical Engineering Intern - Multiple Teams",
+    "location": "Sherbrooke, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100185",
     "date_posted": "2026-12-02",
     "date_found": "2026-12-02",
     "status": "open",
@@ -2321,6 +2343,17 @@
     "date_closed": null
   },
   {
+    "company": "Manulife Financial",
+    "role": "Software Engineering Co-op",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering--8-Months-_JR26081664-1",
+    "date_posted": "2026-10-12",
+    "date_found": "2026-10-12",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Magnet Forensics",
     "role": "Software Developer Co-op",
     "location": "Ontario, Canada; Waterloo, ON, Canada; Ottawa, ON, Canada",
@@ -4231,17 +4264,6 @@
     "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering--12-Months-_JR26091053-1",
     "date_posted": "2026-10-14",
     "date_found": "2026-10-15",
-    "status": "closed",
-    "date_closed": "2026-11-30"
-  },
-  {
-    "company": "Manulife Financial",
-    "role": "Software Engineering Co-op",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering--8-Months-_JR26081664-1",
-    "date_posted": "2026-10-12",
-    "date_found": "2026-10-12",
     "status": "closed",
     "date_closed": "2026-11-30"
   },

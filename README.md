@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026, 202
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**345 open** · 409 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**348 open** · 408 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,6 +24,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| Blue Robotics | Electronics Design Co-op | Victoria, BC, Canada | [Apply](https://ats.rippling.com/blue-robotics/jobs/6662d2ac-7854-4ace-8a0a-0175d8042c9c) | 2026-12-02 | Summer 2027 |
 | Eaton | Software Development Intern - Research & Development Engineering | Brossard, QC, Canada | [Apply](https://eaton.eightfold.ai/careers/job/687240602537) | 2026-12-02 | – |
 | Helcim | Software Intern | Calgary, AB, Canada | [Apply](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314) | 2026-12-02 | Summer 2027 |
 | Klick | Associate Analyst Intern | Toronto, ON, Canada | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670459) | 2026-12-02 | Summer 2027 |
@@ -31,6 +32,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | NVIDIA | Software Engineer Intern - AI Inference Systems | Canada, Remote in Canada | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | 2026-12-02 | Summer 2027 |
 | TMX Group | Developer Intern | Toronto, ON, Canada | [Apply](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770) | 2026-12-02 | Winter 2027 |
 | Wayve | Intern | London, UK, Sunnyvale, CA, Vancouver, BC, Canada | [Apply](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1/application?embed=true) | 2026-12-02 | – |
+| WSP | Electrical Engineering Intern - Multiple Teams | Sherbrooke, QC, Canada | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100185) | 2026-12-02 | – |
 | Bruce Power | Data Analytics Development Student Intern | Ontario, Canada | [Apply](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343) | 2026-12-01 | – |
 | Magna | AI Vision & Machine Learning Co-op | Brampton, ON, Canada | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147) | 2026-12-01 | – |
 | NVIDIA | Deep Learning Software Engineer Intern | Toronto, ON, Canada, Canada, Remote in Canada | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) | 2026-12-01 | Summer 2027 |
@@ -235,6 +237,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Aptiv | HVP/Cert Engineer Intern | Kanata, Ottawa, ON, Canada | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/HVP-Cert--Engineering-Intern_J000704372) | 2026-10-12 | – |
 | Aptiv | HVP/Certification Engineer Intern | Kanata, Ottawa, ON, Canada | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/HVP-Cert-Engineering-Intern_J000704377) | 2026-10-12 | – |
 | Databricks | Software Engineer Intern | SF, Bellevue, WA, Mountain View, CA +1 more | [Apply](https://boards.greenhouse.io/embed/job_app?token=6865687002) | 2026-10-12 | Summer 2027 |
+| Manulife Financial | Software Engineering Co-op | Toronto, ON, Canada | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering--8-Months-_JR26081664-1) | 2026-10-12 | Winter 2027 |
 | Magnet Forensics | Software Developer Co-op | Ontario, Canada, Waterloo, ON, Canada, Ottawa, ON, Canada | [Apply](https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52/apply) | 2026-10-10 | Winter 2027 |
 | ProCogia | AI Applied & Agentic AI Intern | Vancouver, BC, Canada | [Apply](https://procogia.com/about-us/careers/?gh_jid=5448664008) | 2026-10-09 | – |
 | ProCogia | LLM Research Intern | Vancouver, BC, Canada | [Apply](https://procogia.com/about-us/careers/?gh_jid=5448685008) | 2026-10-09 | Fall 2026 |
@@ -409,7 +412,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Manulife Financial | 🔒 Software Engineer Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-12 | Winter 2027 |
 | Manulife Financial | 🔒 Software Engineer Intern | Waterloo, ON, Canada | 🔒 Closed | 2026-10-14 | Summer 2027 |
 | Manulife Financial | 🔒 Software Engineer Intern - Software Engineering | Waterloo, ON, Canada | 🔒 Closed | 2026-10-14 | Winter 2027 |
-| Manulife Financial | 🔒 Software Engineering Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-12 | Winter 2027 |
 | Meta | 🔒 Research Scientist Intern - FAIR - World Model Foundations | Montreal, QC, Canada | 🔒 Closed | 2026-11-02 | – |
 | Nokia | 🔒 Optical Test Co-op Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
 | Ottawa Tourism | 🔒 Business Intelligence Assistant Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-11-20 | – |
