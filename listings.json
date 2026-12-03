@@ -3718,17 +3718,6 @@
     "date_closed": null
   },
   {
-    "company": "L3Harris Technologies",
-    "role": "Embedded Software Engineer Intern",
-    "location": "Ottawa, ON, Canada",
-    "term": "Fall 2026",
-    "link": "https://jobs.l3harris.com/job/Ottawa-Embedded-Software-Engineering-Intern-ON-K2H-9N6/1394577100/?ats=successfactors",
-    "date_posted": "2026-05-28",
-    "date_found": "2026-12-02",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Spaceium",
     "role": "Electrical Engineer Intern",
     "location": "Ottawa, ON, Canada",
@@ -3912,6 +3901,17 @@
     "link": "https://aimco.wd10.myworkdayjobs.com/AIMCoCareers/job/Edmonton/Co-op--Risk-Modelling--Winter-2027-_JR100957",
     "date_posted": "2026-11-18",
     "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-03"
+  },
+  {
+    "company": "L3Harris Technologies",
+    "role": "Embedded Software Engineer Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Fall 2026",
+    "link": "https://jobs.l3harris.com/job/Ottawa-Embedded-Software-Engineering-Intern-ON-K2H-9N6/1394577100/?ats=successfactors",
+    "date_posted": "2026-05-28",
+    "date_found": "2026-12-02",
     "status": "closed",
     "date_closed": "2026-12-03"
   },
