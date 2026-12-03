@@ -869,17 +869,6 @@
     "date_closed": null
   },
   {
-    "company": "Alberta Investment Management Corporation",
-    "role": "Risk Modelling Co-op",
-    "location": "Calgary, AB, Canada; Edmonton, AB, Canada",
-    "term": "Winter 2027",
-    "link": "https://aimco.wd10.myworkdayjobs.com/AIMCoCareers/job/Edmonton/Co-op--Risk-Modelling--Winter-2027-_JR100957",
-    "date_posted": "2026-11-18",
-    "date_found": "2026-11-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Analog Devices",
     "role": "Product Applications Engineer Intern",
     "location": "San Jose, CA; Canada; United States",
@@ -1833,6 +1822,17 @@
     "link": "https://kinaxis.jibeapply.com/jobs/35343?icims=1",
     "date_posted": "2026-10-23",
     "date_found": "2026-10-31",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Rivian and Volkswagen Group Technologies",
+    "role": "Software Engineer Intern - Connected Systems",
+    "location": "Vancouver, BC, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec/application?embed=true",
+    "date_posted": "2026-10-23",
+    "date_found": "2026-12-03",
     "status": "open",
     "date_closed": null
   },
@@ -3870,6 +3870,17 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Alberta Investment Management Corporation",
+    "role": "Risk Modelling Co-op",
+    "location": "Calgary, AB, Canada; Edmonton, AB, Canada",
+    "term": "Winter 2027",
+    "link": "https://aimco.wd10.myworkdayjobs.com/AIMCoCareers/job/Edmonton/Co-op--Risk-Modelling--Winter-2027-_JR100957",
+    "date_posted": "2026-11-18",
+    "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-03"
   },
   {
     "company": "ABB",
