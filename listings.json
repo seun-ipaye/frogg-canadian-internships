@@ -1,5 +1,27 @@
 [
   {
+    "company": "Analysis Group",
+    "role": "Data Science Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job?mobile=true&needsRedirect=false",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-02",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Analysis Group",
+    "role": "Senior Data Science Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://datasciencecareers-analysisgroup.icims.com/jobs/3290/job?mobile=true&needsRedirect=false",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-02",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Qualcomm",
     "role": "AI/ML Research Intern - Autonomous Agents",
     "location": "Markham, ON, Canada",
