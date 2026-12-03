@@ -3180,17 +3180,6 @@
   },
   {
     "company": "Lyft",
-    "role": "Software Engineer Intern - Backend",
-    "location": "Montreal, QC, Canada",
-    "term": "Summer 2027",
-    "link": "https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002",
-    "date_posted": "2026-09-11",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Lyft",
     "role": "Software Engineer Intern - Fullstack",
     "location": "Toronto, ON, Canada",
     "term": "Summer 2027",
@@ -4009,6 +3998,17 @@
     "location": "Montreal, QC, Canada",
     "term": "Unspecified",
     "link": "https://app.careerpuck.com/job-board/lyft/job/8796052002?gh_jid=8796052002",
+    "date_posted": "2026-09-11",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-02"
+  },
+  {
+    "company": "Lyft",
+    "role": "Software Engineer Intern - Backend",
+    "location": "Montreal, QC, Canada",
+    "term": "Summer 2027",
+    "link": "https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002",
     "date_posted": "2026-09-11",
     "date_found": "2026-10-05",
     "status": "closed",
