@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026, 202
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**345 open** · 400 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**350 open** · 400 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,11 +24,16 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| 4AG Robotics | Multidisciplinary Data Analyst Co-op | British Columbia, Canada, Salmon Arm, BC, Canada | [Apply](https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc) | 2026-12-03 | Winter 2027 |
+| 4AG Robotics | Robotics Software Co-op | Salmon Arm, BC, Canada | [Apply](https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077) | 2026-12-03 | Winter 2027 |
 | Analysis Group | Data Science Intern | Montreal, QC, Canada | [Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job?mobile=true&needsRedirect=false) | 2026-12-03 | – |
 | Analysis Group | Senior Data Science Intern | Montreal, QC, Canada | [Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3290/job?mobile=true&needsRedirect=false) | 2026-12-03 | – |
+| Blackberry | Open Source Software Developer Co-op | Ottawa, ON, Canada | [Apply](https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260370) | 2026-12-03 | – |
+| Canadian Tire | Business Analyst Student Intern - Months | Mississauga, ON, Canada | [Apply](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743) | 2026-12-03 | Winter 2027 |
 | Harris Computer | Stagiaire agent de soutien en informatique Intern | Rimouski, QC, Canada | [Apply](https://harriscomputer.wd3.myworkdayjobs.com/1/job/Office---Rimouski---SCF/Stagiaire-agent-de-soutien-en-informatique_R0475158) | 2026-12-03 | – |
 | Huawei | Researcher Intern - Physical AI | Montreal, QC, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) | 2026-12-03 | – |
 | L3Harris Technologies | Embedded Software Engineering Intern | Ottawa, ON, Canada | [Apply](https://jobs.l3harris.com/job/Ottawa-Embedded-Software-Engineering-Intern-ON-K2H-9N6/1455570900/?ats=successfactors) | 2026-12-03 | Winter 2027 |
+| Manulife Financial | Business Intelligence Analyst Co-op | Waterloo, ON, Canada | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126) | 2026-12-03 | – |
 | Qualcomm | AI/ML Research Intern - Autonomous Agents | Markham, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446722470696) | 2026-12-03 | Summer 2027 |
 | Blackberry | Open Source Software Developer Co-op | Ottawa, ON, Canada | [Apply](https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260369) | 2026-12-02 | – |
 | Blue Robotics | Electronics Design Co-op | Victoria, BC, Canada | [Apply](https://ats.rippling.com/blue-robotics/jobs/6662d2ac-7854-4ace-8a0a-0175d8042c9c) | 2026-12-02 | Summer 2027 |

@@ -1,5 +1,27 @@
 [
   {
+    "company": "4AG Robotics",
+    "role": "Multidisciplinary Data Analyst Co-op",
+    "location": "British Columbia, Canada; Salmon Arm, BC, Canada",
+    "term": "Winter 2027",
+    "link": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "4AG Robotics",
+    "role": "Robotics Software Co-op",
+    "location": "Salmon Arm, BC, Canada",
+    "term": "Winter 2027",
+    "link": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Analysis Group",
     "role": "Data Science Intern",
     "location": "Montreal, QC, Canada",
@@ -18,6 +40,28 @@
     "link": "https://datasciencecareers-analysisgroup.icims.com/jobs/3290/job?mobile=true&needsRedirect=false",
     "date_posted": "2026-12-03",
     "date_found": "2026-12-02",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Blackberry",
+    "role": "Open Source Software Developer Co-op",
+    "location": "Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260370",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Canadian Tire",
+    "role": "Business Analyst Student Intern - Months",
+    "location": "Mississauga, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
     "status": "open",
     "date_closed": null
   },
@@ -49,6 +93,17 @@
     "location": "Ottawa, ON, Canada",
     "term": "Winter 2027",
     "link": "https://jobs.l3harris.com/job/Ottawa-Embedded-Software-Engineering-Intern-ON-K2H-9N6/1455570900/?ats=successfactors",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Manulife Financial",
+    "role": "Business Intelligence Analyst Co-op",
+    "location": "Waterloo, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126",
     "date_posted": "2026-12-03",
     "date_found": "2026-12-03",
     "status": "open",
