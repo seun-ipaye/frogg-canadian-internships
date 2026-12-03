@@ -2431,17 +2431,6 @@
     "date_closed": null
   },
   {
-    "company": "ProCogia",
-    "role": "AI Applied & Agentic AI Intern",
-    "location": "Vancouver, BC, Canada",
-    "term": "Unspecified",
-    "link": "https://procogia.com/about-us/careers/?gh_jid=5448664008",
-    "date_posted": "2026-10-09",
-    "date_found": "2026-10-29",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Equitable Bank",
     "role": "Software Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -3019,17 +3008,6 @@
     "location": "Toronto, ON, Canada",
     "term": "Winter 2027",
     "link": "https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3/apply",
-    "date_posted": "2026-09-15",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "L3Harris Technologies",
-    "role": "FPGA Designer Co-op",
-    "location": "Waterdown, Hamilton, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://jobs.l3harris.com/job/Waterdown-FPGA-Designer-Coop-(Waterdown,-CAN)-ON-L9H-0C5/1430127300/?ats=successfactors",
     "date_posted": "2026-09-15",
     "date_found": "2026-10-05",
     "status": "open",
@@ -3862,12 +3840,34 @@
   },
   {
     "company": "L3Harris Technologies",
+    "role": "FPGA Designer Co-op",
+    "location": "Waterdown, Hamilton, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.l3harris.com/job/Waterdown-FPGA-Designer-Coop-(Waterdown,-CAN)-ON-L9H-0C5/1430127300/?ats=successfactors",
+    "date_posted": "2026-09-15",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-03"
+  },
+  {
+    "company": "L3Harris Technologies",
     "role": "Project Engineering Co-op",
     "location": "Waterdown, Hamilton, ON, Canada",
     "term": "Unspecified",
     "link": "https://jobs.l3harris.com/job/Waterdown-Project-Engineering-Co-Op-(Waterdown,-CAN)-ON-L9H-0C5/1432399900/?ats=successfactors",
     "date_posted": "2026-09-22",
     "date_found": "2026-11-18",
+    "status": "closed",
+    "date_closed": "2026-12-03"
+  },
+  {
+    "company": "ProCogia",
+    "role": "AI Applied & Agentic AI Intern",
+    "location": "Vancouver, BC, Canada",
+    "term": "Unspecified",
+    "link": "https://procogia.com/about-us/careers/?gh_jid=5448664008",
+    "date_posted": "2026-10-09",
+    "date_found": "2026-10-29",
     "status": "closed",
     "date_closed": "2026-12-03"
   },
