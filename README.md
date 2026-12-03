@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026, 202
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**351 open** · 411 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**351 open** · 390 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -765,24 +765,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Nokia | 🔒 DSP Firmware Engineer Co-op/Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-09-03 | Winter 2027 |
 | RTX | 🔒 Business Intelligence and Governance Analyst Intern | Longueuil, QC, Canada | 🔒 Closed | 2026-10-22 | Winter 2027 |
 | SOTI | 🔒 Software Developer Intern | Mississauga, ON, Canada | 🔒 Closed | 2026-10-20 | – |
-| 1Password | 🔒 Developer Intern - Credential Brokering | Remote in USA, Remote in Canada | 🔒 Closed | 2026-10-23 | Winter 2027 |
-| 1Password | 🔒 Developer Intern - Developer Interfaces | Remote in USA, Remote in Canada | 🔒 Closed | 2026-10-23 | Winter 2027 |
-| 1Password | 🔒 Developer Intern - Extension Excellence | Remote in USA, Remote in Canada | 🔒 Closed | 2026-10-22 | Winter 2027 |
-| 1Password | 🔒 Developer Intern - Front-End Platform | Remote in USA, Remote in Canada | 🔒 Closed | 2026-10-22 | Winter 2027 |
-| 1Password | 🔒 Developer Intern - Machine Identity | Remote in USA, Remote in Canada | 🔒 Closed | 2026-10-22 | Winter 2027 |
-| 1Password | 🔒 Developer Intern - Provisioning | Remote in USA, Remote in Canada | 🔒 Closed | 2026-10-22 | Winter 2027 |
-| 1Password | 🔒 Developer Intern - Vault Team | Remote in USA, Remote in Canada | 🔒 Closed | 2026-10-22 | Winter 2027 |
-| Ciena | 🔒 Mixed Signal Designer Intern | Remote in Canada | 🔒 Closed | 2026-10-30 | – |
-| Elk Valley Resources | 🔒 Business Administration Co-op - Maintenance Excellence | Sparwood, BC, Canada | 🔒 Closed | 2026-10-09 | Winter 2027 |
-| General Magic | 🔒 AI Engineer Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-16 | – |
-| General Magic | 🔒 Backend Engineer Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-16 | – |
-| General Magic | 🔒 Design Engineer Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-16 | – |
-| Geotab | 🔒 Data Governance & Operations Data Analyst Intern | Toronto, ON, Canada, Burnaby, BC, Canada, Oakville, ON, Canada | 🔒 Closed | 2026-10-29 | Winter 2027 |
-| Kinaxis | 🔒 Software Developer Co-op Intern - Core Algorithms | Ottawa, ON, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
-| Nokia | 🔒 Automation Engineer Co-op Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-10-02 | Winter 2027 |
-| Nokia | 🔒 Data Scientist Co-op/Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-09-11 | Winter 2027 |
-| Nokia | 🔒 Hardware Engineer Co-op Intern - IP Routing | Ottawa, ON, Canada | 🔒 Closed | 2026-09-15 | Winter 2027 |
-| Nokia | 🔒 Incubation Developer Student Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-09-15 | – |
-| Nokia | 🔒 Operations Analytics Co-op Intern - Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-09-25 | Winter 2027 |
-| Nokia | 🔒 Optical Test Intern Co-op | Ottawa, ON, Canada | 🔒 Closed | 2026-09-11 | Winter 2027 |
-| Sun Life | 🔒 Software Engineer Co-op - Security | Toronto, ON, Canada | 🔒 Closed | 2026-10-26 | Winter 2027 |
