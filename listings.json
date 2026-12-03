@@ -341,17 +341,6 @@
     "date_closed": null
   },
   {
-    "company": "Encepta",
-    "role": "GIS Data Technician Intern",
-    "location": "Victoria, BC, Canada; Burnaby, BC, Canada",
-    "term": "Unspecified",
-    "link": "https://encepta.bamboohr.com/careers/181/",
-    "date_posted": "2026-11-27",
-    "date_found": "2026-11-26",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Intercept",
     "role": "Analytics & Intelligence Co-op",
     "location": "Toronto, ON, Canada",
@@ -3945,6 +3934,17 @@
     "link": "https://jobs.smartrecruiters.com/CityOfCampbellRiver/744000163555848",
     "date_posted": "2026-11-24",
     "date_found": "2026-11-24",
+    "status": "closed",
+    "date_closed": "2026-12-02"
+  },
+  {
+    "company": "Encepta",
+    "role": "GIS Data Technician Intern",
+    "location": "Victoria, BC, Canada; Burnaby, BC, Canada",
+    "term": "Unspecified",
+    "link": "https://encepta.bamboohr.com/careers/181/",
+    "date_posted": "2026-11-27",
+    "date_found": "2026-11-26",
     "status": "closed",
     "date_closed": "2026-12-02"
   },

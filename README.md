@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026, 202
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**352 open** · 410 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**351 open** · 411 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -55,7 +55,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Bank of Montreal | Business Analyst Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3) | 2026-11-27 | Summer 2027 |
 | Bank of Montreal | Product Associate Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2) | 2026-11-27 | Summer 2027 |
 | Ciena | Automation Engineer – Global Technical Support Intern | Ottawa, ON, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186) | 2026-11-27 | Winter 2027 |
-| Encepta | GIS Data Technician Intern | Victoria, BC, Canada, Burnaby, BC, Canada | [Apply](https://encepta.bamboohr.com/careers/181/) | 2026-11-27 | – |
 | Intercept | Analytics & Intelligence Co-op | Toronto, ON, Canada | [Apply](https://intercept.bamboohr.com/careers/50/) | 2026-11-27 | Summer 2027 |
 | Intercept | Product Co-op | Toronto, ON, Canada | [Apply](https://intercept.bamboohr.com/careers/48/) | 2026-11-27 | Summer 2027 |
 | Intercept | Solutions Engineer Co-op | Toronto, ON, Canada | [Apply](https://intercept.bamboohr.com/careers/49/) | 2026-11-27 | Summer 2027 |
@@ -383,6 +382,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Bruce Power | 🔒 GIS Development Student Intern | Tiverton, ON, Canada | 🔒 Closed | 2026-12-01 | Summer 2027 |
 | Ciena | 🔒 Technical Solution Engineer Intern - SE&I | Montreal, QC, Canada, Ottawa, ON, Canada | 🔒 Closed | 2026-11-13 | Winter 2027 |
 | City of Campbell River | 🔒 OMS Project Co-op - Capital Projects | Campbell River, BC, Canada | 🔒 Closed | 2026-11-24 | Winter 2027 |
+| Encepta | 🔒 GIS Data Technician Intern | Victoria, BC, Canada, Burnaby, BC, Canada | 🔒 Closed | 2026-11-27 | – |
 | General Dynamics UK | 🔒 Software Engineering Co-op - 4 - 8 months | Ottawa, ON, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
 | General Dynamics UK | 🔒 Software Engineering Co-op - 4 months - 8 months | Cole Harbour, NS, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
 | L3Harris Technologies | 🔒 Software Engineer Co-op | Waterdown, Hamilton, ON, Canada | 🔒 Closed | 2026-09-15 | – |
