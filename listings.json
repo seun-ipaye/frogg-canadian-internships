@@ -462,17 +462,6 @@
     "date_closed": null
   },
   {
-    "company": "TMX Group",
-    "role": "Data Analyst Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758",
-    "date_posted": "2026-11-26",
-    "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "NVIDIA",
     "role": "Accounting AI Solution Engineer Intern",
     "location": "Canada; Santa Clara, CA; United States",
@@ -3769,6 +3758,17 @@
     "link": "https://job-boards.greenhouse.io/nasdaq/jobs/4453620009",
     "date_posted": "2026-10-27",
     "date_found": "2026-11-12",
+    "status": "closed",
+    "date_closed": "2026-12-04"
+  },
+  {
+    "company": "TMX Group",
+    "role": "Data Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758",
+    "date_posted": "2026-11-26",
+    "date_found": "2026-11-27",
     "status": "closed",
     "date_closed": "2026-12-04"
   },
