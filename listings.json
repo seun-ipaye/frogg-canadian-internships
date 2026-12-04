@@ -88,17 +88,6 @@
     "date_closed": null
   },
   {
-    "company": "L3Harris Technologies",
-    "role": "Embedded Software Engineering Intern",
-    "location": "Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://jobs.l3harris.com/job/Ottawa-Embedded-Software-Engineering-Intern-ON-K2H-9N6/1455570900/?ats=successfactors",
-    "date_posted": "2026-12-03",
-    "date_found": "2026-12-03",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Manulife Financial",
     "role": "Business Intelligence Analyst Co-op",
     "location": "Waterloo, ON, Canada",
@@ -3520,17 +3509,6 @@
     "date_closed": null
   },
   {
-    "company": "ProCogia",
-    "role": "Statistical Programming Intern",
-    "location": "Vancouver, BC, Canada",
-    "term": "Fall 2026",
-    "link": "https://procogia.com/about-us/careers/?gh_jid=5265312008",
-    "date_posted": "2026-06-16",
-    "date_found": "2026-10-29",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Huawei",
     "role": "Researcher Intern - AI/ML Technology Insight and Planning",
     "location": "Vancouver, BC, Canada",
@@ -3862,6 +3840,17 @@
   },
   {
     "company": "L3Harris Technologies",
+    "role": "Embedded Software Engineering Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.l3harris.com/job/Ottawa-Embedded-Software-Engineering-Intern-ON-K2H-9N6/1455570900/?ats=successfactors",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
+    "status": "closed",
+    "date_closed": "2026-12-03"
+  },
+  {
+    "company": "L3Harris Technologies",
     "role": "FPGA Designer Co-op",
     "location": "Waterdown, Hamilton, ON, Canada",
     "term": "Unspecified",
@@ -3922,6 +3911,17 @@
     "term": "Fall 2026",
     "link": "https://procogia.com/about-us/careers/?gh_jid=5448685008",
     "date_posted": "2026-10-09",
+    "date_found": "2026-10-29",
+    "status": "closed",
+    "date_closed": "2026-12-03"
+  },
+  {
+    "company": "ProCogia",
+    "role": "Statistical Programming Intern",
+    "location": "Vancouver, BC, Canada",
+    "term": "Fall 2026",
+    "link": "https://procogia.com/about-us/careers/?gh_jid=5265312008",
+    "date_posted": "2026-06-16",
     "date_found": "2026-10-29",
     "status": "closed",
     "date_closed": "2026-12-03"
