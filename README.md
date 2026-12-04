@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**342 open** · 409 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**342 open** · 402 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -768,10 +768,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Royal Bank of Canada | 🔒 Data Analyst Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-03 | Winter 2027 |
 | Sun Life | 🔒 Data Analyst Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-29 | Winter 2027 |
 | Videotron | 🔒 Engineering Intern | Montreal, QC, Canada | 🔒 Closed | 2026-10-26 | Winter 2027 |
-| Canadian Tire | 🔒 Product Strategy Student Intern | Oakville, ON, Canada | 🔒 Closed | 2026-10-13 | Winter 2027 |
-| Cohere | 🔒 Software Engineer Intern | Toronto, ON, Canada, SF, NYC | 🔒 Closed | 2026-05-01 | Fall 2026 |
-| Exegy | 🔒 Software Developer Intern | Montreal, QC, Canada | 🔒 Closed | 2026-09-10 | – |
-| Manulife Financial | 🔒 Operations & Data Analyst Co-op | Toronto, ON, Canada, Waterloo, ON, Canada | 🔒 Closed | 2026-10-28 | – |
-| Nokia | 🔒 DSP Firmware Engineer Co-op/Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-09-03 | Winter 2027 |
-| RTX | 🔒 Business Intelligence and Governance Analyst Intern | Longueuil, QC, Canada | 🔒 Closed | 2026-10-22 | Winter 2027 |
-| SOTI | 🔒 Software Developer Intern | Mississauga, ON, Canada | 🔒 Closed | 2026-10-20 | – |
