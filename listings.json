@@ -99,6 +99,17 @@
     "date_closed": null
   },
   {
+    "company": "NVIDIA",
+    "role": "PhD Research Intern - User Simulation and Advanced Synthetic Data Generation",
+    "location": "Canada; Santa Clara, CA; United States",
+    "term": "Summer 2027",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-04",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Qualcomm",
     "role": "AI/ML Research Intern - Autonomous Agents",
     "location": "Markham, ON, Canada",
@@ -1195,28 +1206,6 @@
     "link": "https://qualcomm.eightfold.ai/careers/job/446722038614",
     "date_posted": "2026-11-09",
     "date_found": "2026-11-09",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Bank of Montreal",
-    "role": "Quantitative Analyst Co-op Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097-1",
-    "date_posted": "2026-11-06",
-    "date_found": "2026-11-06",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Bank of Montreal",
-    "role": "Quantitative Analyst Co-op Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097",
-    "date_posted": "2026-11-06",
-    "date_found": "2026-11-06",
     "status": "open",
     "date_closed": null
   },
@@ -3738,6 +3727,28 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Bank of Montreal",
+    "role": "Quantitative Analyst Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097-1",
+    "date_posted": "2026-11-06",
+    "date_found": "2026-11-06",
+    "status": "closed",
+    "date_closed": "2026-12-04"
+  },
+  {
+    "company": "Bank of Montreal",
+    "role": "Quantitative Analyst Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097",
+    "date_posted": "2026-11-06",
+    "date_found": "2026-11-06",
+    "status": "closed",
+    "date_closed": "2026-12-04"
   },
   {
     "company": "Manulife Financial",
