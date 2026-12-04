@@ -132,17 +132,6 @@
     "date_closed": null
   },
   {
-    "company": "Blackberry",
-    "role": "Open Source Software Developer Co-op",
-    "location": "Ottawa, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260369",
-    "date_posted": "2026-12-02",
-    "date_found": "2026-12-02",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Blue Robotics",
     "role": "Electronics Design Co-op",
     "location": "Victoria, BC, Canada",
@@ -1006,17 +995,6 @@
     "location": "Mississauga, ON, Canada",
     "term": "Unspecified",
     "link": "https://birdseyeaccount.bamboohr.com/careers/286/",
-    "date_posted": "2026-11-17",
-    "date_found": "2026-11-17",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Critical Environment Technologies",
-    "role": "Computer Science Co-op",
-    "location": "Delta, BC, Canada",
-    "term": "Unspecified",
-    "link": "https://cetci.bamboohr.com/careers/92/",
     "date_posted": "2026-11-17",
     "date_found": "2026-11-17",
     "status": "open",
@@ -3824,6 +3802,28 @@
     "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327",
     "date_posted": "2026-11-09",
     "date_found": "2026-11-09",
+    "status": "closed",
+    "date_closed": "2026-12-03"
+  },
+  {
+    "company": "Blackberry",
+    "role": "Open Source Software Developer Co-op",
+    "location": "Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260369",
+    "date_posted": "2026-12-02",
+    "date_found": "2026-12-02",
+    "status": "closed",
+    "date_closed": "2026-12-03"
+  },
+  {
+    "company": "Critical Environment Technologies",
+    "role": "Computer Science Co-op",
+    "location": "Delta, BC, Canada",
+    "term": "Unspecified",
+    "link": "https://cetci.bamboohr.com/careers/92/",
+    "date_posted": "2026-11-17",
+    "date_found": "2026-11-17",
     "status": "closed",
     "date_closed": "2026-12-03"
   },
