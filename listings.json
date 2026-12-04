@@ -1683,17 +1683,6 @@
     "date_closed": null
   },
   {
-    "company": "Nasdaq",
-    "role": "Back End Software Developer Co-op Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://job-boards.greenhouse.io/nasdaq/jobs/4453620009",
-    "date_posted": "2026-10-27",
-    "date_found": "2026-11-12",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Uber",
     "role": "Software Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -3760,6 +3749,17 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Nasdaq",
+    "role": "Back End Software Developer Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://job-boards.greenhouse.io/nasdaq/jobs/4453620009",
+    "date_posted": "2026-10-27",
+    "date_found": "2026-11-12",
+    "status": "closed",
+    "date_closed": "2026-12-04"
   },
   {
     "company": "Alberta Investment Management Corporation",
