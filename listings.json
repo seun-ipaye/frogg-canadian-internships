@@ -1078,6 +1078,17 @@
     "date_closed": null
   },
   {
+    "company": "TMX Group",
+    "role": "AI Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680",
+    "date_posted": "2026-11-12",
+    "date_found": "2026-11-12",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Ciena",
     "role": "AI/ML Layout Engineering Intern",
     "location": "Ottawa, ON, Canada",
@@ -2546,6 +2557,17 @@
     "location": "Toronto, ON, Canada",
     "term": "Unspecified",
     "link": "https://stripe.com/jobs/search?gh_jid=8194285",
+    "date_posted": "2026-10-01",
+    "date_found": "2026-10-05",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "The Home Depot",
+    "role": "AI Machine Learning Developer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
     "date_posted": "2026-10-01",
     "date_found": "2026-10-05",
     "status": "open",
@@ -4176,17 +4198,6 @@
     "link": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--Full-Stack-Software-Developer_Req195012",
     "date_posted": "2026-10-01",
     "date_found": "2026-10-05",
-    "status": "closed",
-    "date_closed": "2026-12-02"
-  },
-  {
-    "company": "TMX Group",
-    "role": "AI Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680",
-    "date_posted": "2026-11-12",
-    "date_found": "2026-11-12",
     "status": "closed",
     "date_closed": "2026-12-02"
   },
