@@ -1,5 +1,16 @@
 [
   {
+    "company": "Hammond Power Solutions",
+    "role": "HRIS & Data Analytics Co-op",
+    "location": "Guelph, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63",
+    "date_posted": "2026-12-04",
+    "date_found": "2026-12-04",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "4AG Robotics",
     "role": "Multidisciplinary Data Analyst Co-op",
     "location": "British Columbia, Canada; Salmon Arm, BC, Canada",
@@ -1138,6 +1149,17 @@
     "location": "Toronto, ON, Canada",
     "term": "Unspecified",
     "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440",
+    "date_posted": "2026-11-09",
+    "date_found": "2026-11-09",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Blackberry",
+    "role": "Marketing Data & AI Analyst Intern",
+    "location": "Waterloo, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327",
     "date_posted": "2026-11-09",
     "date_found": "2026-11-09",
     "status": "open",
@@ -2926,17 +2948,6 @@
     "date_closed": null
   },
   {
-    "company": "GIRO",
-    "role": "Software Development and Artificial Intelligence Intern",
-    "location": "Montreal, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel-et-intelligence-artificielle_R-100000321",
-    "date_posted": "2026-09-14",
-    "date_found": "2026-11-18",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Google",
     "role": "Student Researcher - BS/MS",
     "location": "Montreal, QC, Canada",
@@ -3718,6 +3729,17 @@
     "date_closed": "2026-12-04"
   },
   {
+    "company": "GIRO",
+    "role": "Software Development and Artificial Intelligence Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel-et-intelligence-artificielle_R-100000321",
+    "date_posted": "2026-09-14",
+    "date_found": "2026-11-18",
+    "status": "closed",
+    "date_closed": "2026-12-04"
+  },
+  {
     "company": "Manulife Financial",
     "role": "Software Engineering Co-op",
     "location": "Toronto, ON, Canada",
@@ -3780,17 +3802,6 @@
     "link": "https://aimco.wd10.myworkdayjobs.com/AIMCoCareers/job/Edmonton/Co-op--Risk-Modelling--Winter-2027-_JR100957",
     "date_posted": "2026-11-18",
     "date_found": "2026-11-20",
-    "status": "closed",
-    "date_closed": "2026-12-03"
-  },
-  {
-    "company": "Blackberry",
-    "role": "Marketing Data & AI Analyst Intern",
-    "location": "Waterloo, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327",
-    "date_posted": "2026-11-09",
-    "date_found": "2026-11-09",
     "status": "closed",
     "date_closed": "2026-12-03"
   },
