@@ -121,17 +121,6 @@
     "date_closed": null
   },
   {
-    "company": "WSP",
-    "role": "Web Developer Intern",
-    "location": "Vancouver, BC, Canada",
-    "term": "Winter 2027",
-    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625",
-    "date_posted": "2026-12-03",
-    "date_found": "2026-12-03",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Blue Robotics",
     "role": "Electronics Design Co-op",
     "location": "Victoria, BC, Canada",
@@ -3769,6 +3758,17 @@
     "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758",
     "date_posted": "2026-11-26",
     "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-12-04"
+  },
+  {
+    "company": "WSP",
+    "role": "Web Developer Intern",
+    "location": "Vancouver, BC, Canada",
+    "term": "Winter 2027",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
     "status": "closed",
     "date_closed": "2026-12-04"
   },
