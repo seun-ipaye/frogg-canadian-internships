@@ -1221,17 +1221,6 @@
     "date_closed": null
   },
   {
-    "company": "Blackberry",
-    "role": "Marketing Data & AI Analyst Intern",
-    "location": "Waterloo, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327",
-    "date_posted": "2026-11-09",
-    "date_found": "2026-11-09",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "NVIDIA",
     "role": "Product Management Space Compute MBA Intern",
     "location": "Canada; Santa Clara, CA; United States",
@@ -3846,6 +3835,17 @@
     "link": "https://aimco.wd10.myworkdayjobs.com/AIMCoCareers/job/Edmonton/Co-op--Risk-Modelling--Winter-2027-_JR100957",
     "date_posted": "2026-11-18",
     "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-03"
+  },
+  {
+    "company": "Blackberry",
+    "role": "Marketing Data & AI Analyst Intern",
+    "location": "Waterloo, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327",
+    "date_posted": "2026-11-09",
+    "date_found": "2026-11-09",
     "status": "closed",
     "date_closed": "2026-12-03"
   },
