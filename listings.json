@@ -858,17 +858,6 @@
     "date_closed": null
   },
   {
-    "company": "TMX Group",
-    "role": "Capital Markets Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets-Intern_R-6736",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Canadian Solar",
     "role": "Data Engineer Intern",
     "location": "Kitchener, ON, Canada",
@@ -3956,6 +3945,17 @@
     "link": "https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a",
     "date_posted": "2026-11-16",
     "date_found": "2026-11-16",
+    "status": "closed",
+    "date_closed": "2026-12-03"
+  },
+  {
+    "company": "TMX Group",
+    "role": "Capital Markets Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets-Intern_R-6736",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-27",
     "status": "closed",
     "date_closed": "2026-12-03"
   },
