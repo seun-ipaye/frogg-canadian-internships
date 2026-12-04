@@ -1452,17 +1452,6 @@
     "date_closed": null
   },
   {
-    "company": "GIRO",
-    "role": "Front-End Web Development Intern",
-    "location": "Montreal, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-web--Front-end_R-100000317",
-    "date_posted": "2026-11-01",
-    "date_found": "2026-11-21",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Spaceium",
     "role": "Electrical Intern",
     "location": "Ottawa, ON, Canada",
@@ -3714,6 +3703,17 @@
     "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260370",
     "date_posted": "2026-12-03",
     "date_found": "2026-12-03",
+    "status": "closed",
+    "date_closed": "2026-12-04"
+  },
+  {
+    "company": "GIRO",
+    "role": "Front-End Web Development Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-web--Front-end_R-100000317",
+    "date_posted": "2026-11-01",
+    "date_found": "2026-11-21",
     "status": "closed",
     "date_closed": "2026-12-04"
   },
