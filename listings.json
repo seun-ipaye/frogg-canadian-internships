@@ -44,17 +44,6 @@
     "date_closed": null
   },
   {
-    "company": "Blackberry",
-    "role": "Open Source Software Developer Co-op",
-    "location": "Ottawa, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260370",
-    "date_posted": "2026-12-03",
-    "date_found": "2026-12-03",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Canadian Tire",
     "role": "Business Analyst Student Intern - Months",
     "location": "Mississauga, ON, Canada",
@@ -3714,6 +3703,17 @@
     "link": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097",
     "date_posted": "2026-11-06",
     "date_found": "2026-11-06",
+    "status": "closed",
+    "date_closed": "2026-12-04"
+  },
+  {
+    "company": "Blackberry",
+    "role": "Open Source Software Developer Co-op",
+    "location": "Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260370",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
     "status": "closed",
     "date_closed": "2026-12-04"
   },
