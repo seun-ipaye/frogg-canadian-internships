@@ -1,5 +1,137 @@
 [
   {
+    "company": "Altera",
+    "role": "Technical Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Undergrad-Intern-Technical_R03351",
+    "date_posted": "2026-10-26",
+    "date_found": "2026-10-26",
+    "status": "closed",
+    "date_closed": "2026-11-04"
+  },
+  {
+    "company": "Blackberry",
+    "role": "Software Developer Student Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Software-Developer-Student_20260342",
+    "date_posted": "2026-11-03",
+    "date_found": "2026-11-03",
+    "status": "closed",
+    "date_closed": "2026-11-04"
+  },
+  {
+    "company": "Blackberry",
+    "role": "Software Development Co-op",
+    "location": "Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Software-Development-Student_20260343",
+    "date_posted": "2026-11-03",
+    "date_found": "2026-11-03",
+    "status": "closed",
+    "date_closed": "2026-11-04"
+  },
+  {
+    "company": "CAE",
+    "role": "Software Engineering Intern - AI, Automation and Business Intelligence",
+    "location": "Montreal, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-FIN-275-Software-Engineering-Intern--AI--Automation-and-Business-Intelligence_123477-1",
+    "date_posted": "2026-09-02",
+    "date_found": "2026-10-09",
+    "status": "closed",
+    "date_closed": "2026-11-04"
+  },
+  {
+    "company": "Chainlink Labs",
+    "role": "Research Intern",
+    "location": "Boston, MA; Seattle, WA; Remote in USA; NYC; Remote in Canada; Remote in Switzerland",
+    "term": "Unspecified",
+    "link": "https://jobs.ashbyhq.com/chainlink-labs/c71ed144-8eb4-4acf-9bf3-137b1b067ed8/application?embed=true",
+    "date_posted": "2026-06-24",
+    "date_found": "2026-10-18",
+    "status": "closed",
+    "date_closed": "2026-11-04"
+  },
+  {
+    "company": "Electronic Arts",
+    "role": "Technical Artist Co-op",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Co-op/216406",
+    "date_posted": "2026-10-13",
+    "date_found": "2026-10-13",
+    "status": "closed",
+    "date_closed": "2026-11-04"
+  },
+  {
+    "company": "Marvell",
+    "role": "Analog and Mixed Signal Layout Engineer Intern Co-op",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Toronto-Canada/AMS-Layout-Engineer-Intern---BS---2027-Co-Op_2604790",
+    "date_posted": "2026-09-24",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-11-04"
+  },
+  {
+    "company": "Pomerleau",
+    "role": "GIS Data Analyst Intern",
+    "location": "Montreal, QC, Canada; Québec City, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://pomerleau.avature.net/en_US/Jobs/JobDetail/3695",
+    "date_posted": "2026-09-09",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-11-04"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "Sensors Subsystem Engineering Intern - Low-Power AI - Audio",
+    "location": "Markham, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721109229",
+    "date_posted": "2026-09-15",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-11-04"
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Data Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter---GRM--Data-Analyst-Intern--4-Months-_R-0000188376",
+    "date_posted": "2026-11-03",
+    "date_found": "2026-11-03",
+    "status": "closed",
+    "date_closed": "2026-11-04"
+  },
+  {
+    "company": "Sun Life",
+    "role": "Data Analyst Co-op",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Data-Analyst--Winter-Summer-Fall-2027-_JR00129284",
+    "date_posted": "2026-10-29",
+    "date_found": "2026-10-29",
+    "status": "closed",
+    "date_closed": "2026-11-04"
+  },
+  {
+    "company": "Videotron",
+    "role": "Engineering Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.smartrecruiters.com/Videotron/744000157818080",
+    "date_posted": "2026-10-26",
+    "date_found": "2026-10-27",
+    "status": "closed",
+    "date_closed": "2026-11-04"
+  },
+  {
     "company": "Canadian Tire",
     "role": "Product Strategy Student Intern",
     "location": "Oakville, ON, Canada",
