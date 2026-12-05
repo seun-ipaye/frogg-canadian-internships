@@ -3113,17 +3113,6 @@
     "date_closed": null
   },
   {
-    "company": "Super",
-    "role": "Data Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807/application?embed=true",
-    "date_posted": "2026-09-04",
-    "date_found": "2026-11-24",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Atlassian",
     "role": "Software Engineer Intern",
     "location": "Burnaby, BC, Canada; Vancouver, BC, Canada; Richmond, BC, Canada",
@@ -3736,6 +3725,17 @@
     "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081663-1",
     "date_posted": "2026-10-12",
     "date_found": "2026-10-12",
+    "status": "closed",
+    "date_closed": "2026-12-05"
+  },
+  {
+    "company": "Super",
+    "role": "Data Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807/application?embed=true",
+    "date_posted": "2026-09-04",
+    "date_found": "2026-11-24",
     "status": "closed",
     "date_closed": "2026-12-05"
   },
