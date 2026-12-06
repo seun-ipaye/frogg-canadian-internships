@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**336 open** · 406 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**336 open** · 387 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -747,22 +747,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Qualcomm | 🔒 Digital Design Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-09-18 | Summer 2027 |
 | Qualcomm | 🔒 MSIP Digital Design Verification Engineering Intern - HW | Toronto, ON, Canada | 🔒 Closed | 2026-09-18 | Summer 2027 |
 | Qualcomm | 🔒 Sensors Subsystem Engineering Intern - Multiple Teams | Markham, ON, Canada | 🔒 Closed | 2026-09-15 | Summer 2027 |
-| AMD | 🔒 Senior Systems Design Engineer Intern | Markham, ON, Canada | 🔒 Closed | 2026-11-04 | – |
-| AMI | 🔒 Computer Vision Scientist Intern - Geometry and 3D Vision | Montreal, QC, Canada, Paris, France, NYC | 🔒 Closed | 2026-08-27 | Fall 2026 |
-| Aon | 🔒 Actuarial Intern - Client Consulting | Toronto, ON, Canada | 🔒 Closed | 2026-10-22 | Winter 2027 |
-| BDO Canada | 🔒 Data & Analytics Co-op Intern | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada +4 more | 🔒 Closed | 2026-09-14 | Winter 2027 |
-| Ciena | 🔒 Embedded Software Developer Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-10-15 | Winter 2027 |
-| Entrust | 🔒 Software Development Intern - Citizen Remote Identity Verification | Ottawa, ON, Canada | 🔒 Closed | 2026-09-23 | Winter 2027 |
-| Geotab | 🔒 Embedded Developer Intern - Engine Data Reliability | Oakville, ON, Canada | 🔒 Closed | 2026-09-10 | Winter 2027 |
-| Geotab | 🔒 Software Developer Intern | Toronto, ON, Canada, Oakville, ON, Canada, Waterloo, ON, Canada | 🔒 Closed | 2026-09-03 | Winter 2027 |
-| L3Harris Technologies | 🔒 Software Engineering Co-op | Waterdown, Hamilton, ON, Canada | 🔒 Closed | 2026-09-15 | – |
-| NUVACORE | 🔒 CPU Software Intern | Markham, ON, Canada | 🔒 Closed | 2026-10-28 | – |
-| Rockwell Automation | 🔒 Robotics Research Co-op - Data Engineering | Waterloo, ON, Canada | 🔒 Closed | 2026-09-18 | – |
-| Rockwell Automation | 🔒 Robotics Research Co-op - Data Engineering | Waterloo, ON, Canada | 🔒 Closed | 2026-09-18 | – |
-| Sardine | 🔒 Engineering Intern | Remote in USA, Remote in Canada | 🔒 Closed | 2026-10-23 | – |
-| Semtech | 🔒 Analog Design Engineer Intern | Calgary, AB, Canada | 🔒 Closed | 2026-09-24 | Summer 2027 |
-| Semtech | 🔒 Analog Design Engineer Intern | Calgary, AB, Canada | 🔒 Closed | 2026-09-24 | Summer 2027 |
-| Semtech | 🔒 Analog Design Engineer Intern - Signal Integrity Products Group | Burlington, ON, Canada | 🔒 Closed | 2026-09-24 | Summer 2027 |
-| Semtech | 🔒 Digital IC Design Engineering Intern - Signal Integrity Products Group | Burlington, ON, Canada | 🔒 Closed | 2026-09-24 | – |
-| Semtech | 🔒 Validation Engineering Intern - Signal Integrity Products Group | Burlington, ON, Canada | 🔒 Closed | 2026-09-24 | Summer 2027 |
-| Sun Life | 🔒 Quality Engineering Analyst Intern | Waterloo, ON, Canada | 🔒 Closed | 2026-10-27 | Winter 2027 |
