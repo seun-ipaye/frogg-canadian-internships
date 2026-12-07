@@ -2805,17 +2805,6 @@
     "date_closed": null
   },
   {
-    "company": "Skyworks",
-    "role": "Product Engineering Co-op",
-    "location": "Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://careers.skyworksinc.com/job/Ottawa-Product-Engineering-Co-Op-(Jan-Dec-2027)-ON-K2K-3G7/1432258100/?ats=successfactors",
-    "date_posted": "2026-09-21",
-    "date_found": "2026-12-06",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Amazon",
     "role": "Software Development Engineer Intern - Summer 2027",
     "location": "Vancouver, BC, Canada",
@@ -3769,6 +3758,17 @@
     "link": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Validation-Engineering-Intern_REQ3618",
     "date_posted": "2026-09-24",
     "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
+    "company": "Skyworks",
+    "role": "Product Engineering Co-op",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://careers.skyworksinc.com/job/Ottawa-Product-Engineering-Co-Op-(Jan-Dec-2027)-ON-K2K-3G7/1432258100/?ats=successfactors",
+    "date_posted": "2026-09-21",
+    "date_found": "2026-12-06",
     "status": "closed",
     "date_closed": "2026-12-07"
   },
