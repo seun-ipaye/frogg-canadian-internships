@@ -1463,17 +1463,6 @@
     "date_closed": null
   },
   {
-    "company": "Textron",
-    "role": "Information Technology Intern - Information Technology",
-    "location": "Mirabel, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=345269",
-    "date_posted": "2026-11-02",
-    "date_found": "2026-11-02",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Spaceium",
     "role": "Electrical Intern",
     "location": "Ottawa, ON, Canada",
@@ -3769,6 +3758,17 @@
     "link": "https://apply.workable.com/tecsys/j/B6D2B7128A/apply",
     "date_posted": "2026-11-25",
     "date_found": "2026-11-25",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
+    "company": "Textron",
+    "role": "Information Technology Intern - Information Technology",
+    "location": "Mirabel, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=345269",
+    "date_posted": "2026-11-02",
+    "date_found": "2026-11-02",
     "status": "closed",
     "date_closed": "2026-12-07"
   },
