@@ -1166,17 +1166,6 @@
     "date_closed": null
   },
   {
-    "company": "Kensington",
-    "role": "BI/Data Analyst Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://job-boards.greenhouse.io/kensingtontours/jobs/5289223007",
-    "date_posted": "2026-11-09",
-    "date_found": "2026-11-09",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "NVIDIA",
     "role": "Product Management Space Compute MBA Intern",
     "location": "Canada; Santa Clara, CA; United States",
@@ -3659,6 +3648,17 @@
     "link": "https://jobs.lever.co/kabam/3c37f284-4ba4-4f74-93f7-d224b910e5c9/apply",
     "date_posted": "2026-11-03",
     "date_found": "2026-11-03",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
+    "company": "Kensington",
+    "role": "BI/Data Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://job-boards.greenhouse.io/kensingtontours/jobs/5289223007",
+    "date_posted": "2026-11-09",
+    "date_found": "2026-11-09",
     "status": "closed",
     "date_closed": "2026-12-07"
   },
