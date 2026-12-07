@@ -165,17 +165,6 @@
     "date_closed": null
   },
   {
-    "company": "Huawei",
-    "role": "Researcher Intern - Physical AI",
-    "location": "Montreal, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1",
-    "date_posted": "2026-12-03",
-    "date_found": "2026-12-03",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Manulife Financial",
     "role": "Business Intelligence Analyst Co-op",
     "location": "Waterloo, ON, Canada",
@@ -737,17 +726,6 @@
     "date_closed": null
   },
   {
-    "company": "Flare",
-    "role": "Software Developer Intern",
-    "location": "Montreal, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://flare.bamboohr.com/careers/29/",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "HME",
     "role": "Development Intern",
     "location": "St-Bruno-de-Montarville, QC, Canada",
@@ -1052,17 +1030,6 @@
     "link": "https://qualcomm.eightfold.ai/careers/job/446722176432",
     "date_posted": "2026-11-17",
     "date_found": "2026-11-17",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Avanade",
-    "role": "Data Engineering Intern",
-    "location": "Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Winter-Internship---Canada-2027_R00371984",
-    "date_posted": "2026-11-13",
-    "date_found": "2026-12-01",
     "status": "open",
     "date_closed": null
   },
@@ -3102,17 +3069,6 @@
     "date_closed": null
   },
   {
-    "company": "Skyworks",
-    "role": "RFIC Design Co-op",
-    "location": "Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://careers.skyworksinc.com/job/Ottawa-RFIC-Design-Co-Op-(Jan-Dec-2027)-ON-K2K-3G7/1423727700/?ats=successfactors",
-    "date_posted": "2026-08-26",
-    "date_found": "2026-12-06",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Google",
     "role": "Software Developer Intern",
     "location": "Montreal, QC, Canada; Toronto, ON, Canada; Waterloo, ON, Canada",
@@ -3641,6 +3597,17 @@
     "date_closed": "2026-12-07"
   },
   {
+    "company": "Avanade",
+    "role": "Data Engineering Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Winter-Internship---Canada-2027_R00371984",
+    "date_posted": "2026-11-13",
+    "date_found": "2026-12-01",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
     "company": "Canadian Tire",
     "role": "Software Development Student Intern",
     "location": "Toronto, ON, Canada",
@@ -3670,6 +3637,28 @@
     "link": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Technology--Application-Development--Summer-Analyst--Mississauga--Canada--2027_261003301",
     "date_posted": "2026-10-23",
     "date_found": "2026-10-23",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
+    "company": "Flare",
+    "role": "Software Developer Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://flare.bamboohr.com/careers/29/",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
+    "company": "Huawei",
+    "role": "Researcher Intern - Physical AI",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
     "status": "closed",
     "date_closed": "2026-12-07"
   },
@@ -3757,6 +3746,17 @@
     "term": "Winter 2027",
     "link": "https://careers.skyworksinc.com/job/Ottawa-Product-Engineering-Co-Op-(Jan-Dec-2027)-ON-K2K-3G7/1432258100/?ats=successfactors",
     "date_posted": "2026-09-21",
+    "date_found": "2026-12-06",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
+    "company": "Skyworks",
+    "role": "RFIC Design Co-op",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://careers.skyworksinc.com/job/Ottawa-RFIC-Design-Co-Op-(Jan-Dec-2027)-ON-K2K-3G7/1423727700/?ats=successfactors",
+    "date_posted": "2026-08-26",
     "date_found": "2026-12-06",
     "status": "closed",
     "date_closed": "2026-12-07"
