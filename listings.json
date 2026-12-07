@@ -1,5 +1,16 @@
 [
   {
+    "company": "Saputo",
+    "role": "Business Intelligence Analyst Intern - Finance & HR Solutions",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Montral-QC/Intern--Business-Intelligence-Analyst-Finance---HR-Solutions_JR68380",
+    "date_posted": "2026-12-07",
+    "date_found": "2026-12-07",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Bank of Montreal",
     "role": "Workforce Analyst Co-op Intern",
     "location": "Toronto, ON, Canada",
@@ -2718,17 +2729,6 @@
   },
   {
     "company": "Semtech",
-    "role": "Analog Design Intern",
-    "location": "Ottawa, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Analog-Design-Intern_REQ3625",
-    "date_posted": "2026-09-24",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Semtech",
     "role": "Applications Engineering Intern",
     "location": "Burlington, ON, Canada",
     "term": "Unspecified",
@@ -2744,17 +2744,6 @@
     "location": "Ottawa, ON, Canada",
     "term": "Summer 2027",
     "link": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Digital-IC-Design-Engineering-Intern_REQ3620",
-    "date_posted": "2026-09-24",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Semtech",
-    "role": "Firmware Intern",
-    "location": "Ottawa, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Firmware-Design-Intern_REQ3617",
     "date_posted": "2026-09-24",
     "date_found": "2026-10-05",
     "status": "open",
@@ -3769,6 +3758,28 @@
     "link": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Software-Development-Student--4-Months----Winter-2027_JR168222",
     "date_posted": "2026-11-23",
     "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
+    "company": "Semtech",
+    "role": "Analog Design Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Analog-Design-Intern_REQ3625",
+    "date_posted": "2026-09-24",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
+    "company": "Semtech",
+    "role": "Firmware Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Firmware-Design-Intern_REQ3617",
+    "date_posted": "2026-09-24",
+    "date_found": "2026-10-05",
     "status": "closed",
     "date_closed": "2026-12-07"
   },
