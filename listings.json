@@ -935,6 +935,17 @@
     "date_closed": null
   },
   {
+    "company": "Canadian Strategic Missions",
+    "role": "Engineering Intern - Labs",
+    "location": "Waterloo, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://csmc.bamboohr.com/careers/51/",
+    "date_posted": "2026-11-18",
+    "date_found": "2026-11-18",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Huawei",
     "role": "Researcher Intern - Recursive Self-Improvement",
     "location": "Montreal, QC, Canada",
@@ -1974,17 +1985,6 @@
     "location": "Toronto, ON, Canada",
     "term": "Summer 2027",
     "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982",
-    "date_posted": "2026-10-19",
-    "date_found": "2026-10-19",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Qualcomm",
-    "role": "QDSP Hardware Physical Design Intern",
-    "location": "Markham, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://qualcomm.eightfold.ai/careers/job/446721636316",
     "date_posted": "2026-10-19",
     "date_found": "2026-10-19",
     "status": "open",
@@ -3674,6 +3674,17 @@
     "date_closed": "2026-12-07"
   },
   {
+    "company": "Qualcomm",
+    "role": "QDSP Hardware Physical Design Intern",
+    "location": "Markham, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721636316",
+    "date_posted": "2026-10-19",
+    "date_found": "2026-10-19",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
     "company": "Semtech",
     "role": "Analog Design Intern",
     "location": "Ottawa, ON, Canada",
@@ -5188,17 +5199,6 @@
     "link": "https://apply.workable.com/botpress/j/16C68A50A7/apply",
     "date_posted": "2026-11-03",
     "date_found": "2026-11-03",
-    "status": "closed",
-    "date_closed": "2026-11-24"
-  },
-  {
-    "company": "Canadian Strategic Missions",
-    "role": "Engineering Intern - Labs",
-    "location": "Waterloo, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://csmc.bamboohr.com/careers/51/",
-    "date_posted": "2026-11-18",
-    "date_found": "2026-11-18",
     "status": "closed",
     "date_closed": "2026-11-24"
   },
