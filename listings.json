@@ -1,5 +1,16 @@
 [
   {
+    "company": "Kepler Communications",
+    "role": "FPGA Digital Design Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply",
+    "date_posted": "2026-12-08",
+    "date_found": "2026-12-08",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Validus Risk Management",
     "role": "Macro Strategies Intern Co-op",
     "location": "Toronto, ON, Canada",
@@ -578,17 +589,6 @@
     "term": "Summer 2027",
     "link": "https://intercept.bamboohr.com/careers/49/",
     "date_posted": "2026-11-27",
-    "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "CAE",
-    "role": "Business Intelligence and Applied AI Intern - Sustainable Procurement",
-    "location": "Montreal, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528",
-    "date_posted": "2026-11-26",
     "date_found": "2026-11-27",
     "status": "open",
     "date_closed": null
@@ -1523,17 +1523,6 @@
     "location": "Toronto, ON, Canada",
     "term": "Summer 2027",
     "link": "https://qualcomm.eightfold.ai/careers/job/446721862429",
-    "date_posted": "2026-10-29",
-    "date_found": "2026-10-29",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Qualcomm",
-    "role": "AI Software Systems Co-op Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://qualcomm.eightfold.ai/careers/job/446721862430",
     "date_posted": "2026-10-29",
     "date_found": "2026-10-29",
     "status": "open",
@@ -3465,6 +3454,17 @@
     "date_closed": "2026-12-08"
   },
   {
+    "company": "CAE",
+    "role": "Business Intelligence and Applied AI Intern - Sustainable Procurement",
+    "location": "Montreal, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528",
+    "date_posted": "2026-11-26",
+    "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-12-08"
+  },
+  {
     "company": "Canadian Strategic Missions",
     "role": "Engineering Intern - Labs",
     "location": "Waterloo, ON, Canada",
@@ -3505,6 +3505,17 @@
     "link": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
     "date_posted": "2026-10-01",
     "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-08"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "AI Software Systems Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721862430",
+    "date_posted": "2026-10-29",
+    "date_found": "2026-10-29",
     "status": "closed",
     "date_closed": "2026-12-08"
   },
