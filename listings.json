@@ -1980,17 +1980,6 @@
     "date_closed": null
   },
   {
-    "company": "Picton Mahoney Asset Management",
-    "role": "Data Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://pictonmahoney.bamboohr.com/careers/387/",
-    "date_posted": "2026-10-20",
-    "date_found": "2026-10-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Steel",
     "role": "Software Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -3531,17 +3520,6 @@
     "date_closed": null
   },
   {
-    "company": "Cohere",
-    "role": "Research Internship",
-    "location": "Montreal, QC, Canada; London, UK; Toronto, ON, Canada; SF",
-    "term": "Fall 2026",
-    "link": "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785/application",
-    "date_posted": "2026-05-01",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Huawei",
     "role": "Intern Researcher - AI Foundation Model Training",
     "location": "Markham, ON, Canada",
@@ -3641,6 +3619,17 @@
     "date_closed": "2026-12-07"
   },
   {
+    "company": "Cohere",
+    "role": "Research Internship",
+    "location": "Montreal, QC, Canada; London, UK; Toronto, ON, Canada; SF",
+    "term": "Fall 2026",
+    "link": "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785/application",
+    "date_posted": "2026-05-01",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
     "company": "Flare",
     "role": "Software Developer Intern",
     "location": "Montreal, QC, Canada",
@@ -3703,6 +3692,17 @@
     "link": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Data---Analytics-Student_R26_00739",
     "date_posted": "2026-12-01",
     "date_found": "2026-12-01",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
+    "company": "Picton Mahoney Asset Management",
+    "role": "Data Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://pictonmahoney.bamboohr.com/careers/387/",
+    "date_posted": "2026-10-20",
+    "date_found": "2026-10-20",
     "status": "closed",
     "date_closed": "2026-12-07"
   },
