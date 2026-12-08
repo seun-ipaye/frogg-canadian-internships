@@ -2453,17 +2453,6 @@
     "date_closed": null
   },
   {
-    "company": "TobogganLabs",
-    "role": "Data Science Intern",
-    "location": "Québec City, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://job-boards.greenhouse.io/tobogganlabs/jobs/8012583003",
-    "date_posted": "2026-10-04",
-    "date_found": "2026-10-29",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Marvell",
     "role": "Firmware Engineer Intern",
     "location": "Ottawa, ON, Canada",
@@ -3527,6 +3516,17 @@
     "link": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Information-Governance-Specialist-Student_R26_00712",
     "date_posted": "2026-11-30",
     "date_found": "2026-11-30",
+    "status": "closed",
+    "date_closed": "2026-12-08"
+  },
+  {
+    "company": "TobogganLabs",
+    "role": "Data Science Intern",
+    "location": "Québec City, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://job-boards.greenhouse.io/tobogganlabs/jobs/8012583003",
+    "date_posted": "2026-10-04",
+    "date_found": "2026-10-29",
     "status": "closed",
     "date_closed": "2026-12-08"
   },
