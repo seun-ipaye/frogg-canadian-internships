@@ -1419,17 +1419,6 @@
     "date_closed": null
   },
   {
-    "company": "Arlo Technologies",
-    "role": "Hardware Engineer Co-op",
-    "location": "Richmond, BC, Canada",
-    "term": "Unspecified",
-    "link": "https://arlo.wd12.myworkdayjobs.com/External_Careers/job/Richmond-BC-Canada/Hardware-Engineer-Co-op_JR100446",
-    "date_posted": "2026-11-03",
-    "date_found": "2026-11-03",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Ciena",
     "role": "Hardware Engineering Co-op",
     "location": "Ottawa, ON, Canada",
@@ -3538,6 +3527,17 @@
     "link": "https://job-boards.greenhouse.io/aon3d/jobs/4504702009",
     "date_posted": "2026-11-20",
     "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
+    "company": "Arlo Technologies",
+    "role": "Hardware Engineer Co-op",
+    "location": "Richmond, BC, Canada",
+    "term": "Unspecified",
+    "link": "https://arlo.wd12.myworkdayjobs.com/External_Careers/job/Richmond-BC-Canada/Hardware-Engineer-Co-op_JR100446",
+    "date_posted": "2026-11-03",
+    "date_found": "2026-11-03",
     "status": "closed",
     "date_closed": "2026-12-07"
   },
