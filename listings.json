@@ -1,5 +1,27 @@
 [
   {
+    "company": "Cboe",
+    "role": "Data Analyst Co-op Intern - Equities Execution Consulting",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895",
+    "date_posted": "2026-12-07",
+    "date_found": "2026-12-07",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Huawei",
+    "role": "Researcher Intern - Embodied AI",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4",
+    "date_posted": "2026-12-07",
+    "date_found": "2026-12-07",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Saputo",
     "role": "Business Intelligence Analyst Intern - Finance & HR Solutions",
     "location": "Montreal, QC, Canada",
@@ -159,6 +181,17 @@
     "location": "Rimouski, QC, Canada",
     "term": "Unspecified",
     "link": "https://harriscomputer.wd3.myworkdayjobs.com/1/job/Office---Rimouski---SCF/Stagiaire-agent-de-soutien-en-informatique_R0475158",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Huawei",
+    "role": "Researcher Intern - Physical AI",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1",
     "date_posted": "2026-12-03",
     "date_found": "2026-12-03",
     "status": "open",
@@ -1452,17 +1485,6 @@
     "date_closed": null
   },
   {
-    "company": "Tecsys",
-    "role": "Developer Intern",
-    "location": "Montreal, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://apply.workable.com/tecsys/j/D61D5FB9AB/apply",
-    "date_posted": "2026-11-02",
-    "date_found": "2026-11-02",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Spaceium",
     "role": "Electrical Intern",
     "location": "Ottawa, ON, Canada",
@@ -1600,17 +1622,6 @@
     "location": "Vancouver, BC, Canada",
     "term": "Summer 2027",
     "link": "https://qualcomm.eightfold.ai/careers/job/446721829439",
-    "date_posted": "2026-10-28",
-    "date_found": "2026-10-28",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Qualcomm",
-    "role": "Deep Learning Research Intern - Interim Engineering Intern - Systems",
-    "location": "Markham, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://qualcomm.eightfold.ai/careers/job/446721828828",
     "date_posted": "2026-10-28",
     "date_found": "2026-10-28",
     "status": "open",
@@ -2662,17 +2673,6 @@
     "date_closed": null
   },
   {
-    "company": "L3Harris Technologies",
-    "role": "Software Engineer Co-op",
-    "location": "Waterdown, Hamilton, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://jobs.l3harris.com/job/Waterdown-Software-Engineering-Co-Op-(Waterdown,-CAN)-ON-L9H-0C5/1432400300/?ats=successfactors",
-    "date_posted": "2026-09-22",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Multimatic",
     "role": "Application Engineering Co-op",
     "location": "East Gwillimbury, ON, Canada",
@@ -3630,17 +3630,6 @@
     "date_closed": "2026-12-07"
   },
   {
-    "company": "Huawei",
-    "role": "Researcher Intern - Physical AI",
-    "location": "Montreal, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1",
-    "date_posted": "2026-12-03",
-    "date_found": "2026-12-03",
-    "status": "closed",
-    "date_closed": "2026-12-07"
-  },
-  {
     "company": "Kabam",
     "role": "Operations Product Manager Co-op",
     "location": "Vancouver, BC, Canada",
@@ -3663,6 +3652,17 @@
     "date_closed": "2026-12-07"
   },
   {
+    "company": "L3Harris Technologies",
+    "role": "Software Engineer Co-op",
+    "location": "Waterdown, Hamilton, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.l3harris.com/job/Waterdown-Software-Engineering-Co-Op-(Waterdown,-CAN)-ON-L9H-0C5/1432400300/?ats=successfactors",
+    "date_posted": "2026-09-22",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
     "company": "Mackenzie Investments",
     "role": "AI Program Intern",
     "location": "Toronto, ON, Canada",
@@ -3670,6 +3670,17 @@
     "link": "https://careersen-mackenzieinvestments.icims.com/jobs/6446/job?mobile=true&needsRedirect=false",
     "date_posted": "2026-11-20",
     "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "Deep Learning Research Intern - Interim Engineering Intern - Systems",
+    "location": "Markham, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721828828",
+    "date_posted": "2026-10-28",
+    "date_found": "2026-10-28",
     "status": "closed",
     "date_closed": "2026-12-07"
   },
@@ -3769,6 +3780,17 @@
     "link": "https://apply.workable.com/tecsys/j/B6D2B7128A/apply",
     "date_posted": "2026-11-25",
     "date_found": "2026-11-25",
+    "status": "closed",
+    "date_closed": "2026-12-07"
+  },
+  {
+    "company": "Tecsys",
+    "role": "Developer Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://apply.workable.com/tecsys/j/D61D5FB9AB/apply",
+    "date_posted": "2026-11-02",
+    "date_found": "2026-11-02",
     "status": "closed",
     "date_closed": "2026-12-07"
   },
