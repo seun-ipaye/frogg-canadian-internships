@@ -693,17 +693,6 @@
     "date_closed": null
   },
   {
-    "company": "Altera",
-    "role": "Embedded Solutions Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
-    "date_posted": "2026-11-24",
-    "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "KPMG",
     "role": "Junior Risk Analyst Intern",
     "location": "Toronto, ON, Canada; Victoria, BC, Canada; Saskatoon, SK, Canada; Calgary, AB, Canada; Vaughan, ON, Canada; Hamilton, ON, Canada; Edmonton, AB, Canada; St. John's, NL, Canada; Regina, SK, Canada; London, ON, Canada; Ottawa, ON, Canada; Vancouver, BC, Canada; Prince George, BC, Canada; Fredericton, NB, Canada",
@@ -3496,6 +3485,17 @@
     "date_found": "2026-10-28",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Altera",
+    "role": "Embedded Solutions Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
+    "date_posted": "2026-11-24",
+    "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-12-08"
   },
   {
     "company": "Canadian Strategic Missions",
