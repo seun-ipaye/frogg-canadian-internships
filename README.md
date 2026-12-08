@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**318 open** · 405 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**319 open** · 405 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,6 +24,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| Validus Risk Management | Macro Strategies Intern Co-op | Toronto, ON, Canada | [Apply](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) | 2026-12-08 | Winter 2027 |
 | Cboe | Data Analyst Co-op Intern - Equities Execution Consulting | Toronto, ON, Canada | [Apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) | 2026-12-07 | Winter 2027 |
 | GE Aerospace | Information Technology Intern | Bromont, QC, Canada | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-Informatique_R5044222-1) | 2026-12-07 | – |
 | Huawei | Researcher Intern - Embodied AI | Montreal, QC, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4) | 2026-12-07 | – |
