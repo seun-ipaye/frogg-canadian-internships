@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**325 open** · 400 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**324 open** · 401 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -339,7 +339,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Nuclear Promise X | Software Developer Intern - Digital Transformation | Canada | [Apply](https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634/application) | 2026-05-19 | Fall 2026 |
 | Brookfield | Artificial Intelligence Intern - Renewable Power & Transition | Toronto, ON, Canada, NYC | [Apply](https://brookfield.wd5.myworkdayjobs.com/brookfieldprivate/job/New-York-New-York/Artificial-Intelligence-Intern--Renewable-Power---Transition_R2048741) | 2026-05-16 | – |
 | Corpay | Software Developer Co-op | Vancouver, BC, Canada | [Apply](https://corpay.wd103.myworkdayjobs.com/en-US/ext_001/job/Vancouver---Parking/Software-Developer--Co-op-_R05866) | 2026-05-16 | – |
-| Cohere | Machine Learning Intern/Co-op | Canada, United Kingdom, United States | [Apply](https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b/application) | 2026-05-13 | Fall 2026 |
 | Acceldata | Field Engineering Co-op | Kitchener, ON, Canada | [Apply](https://jobs.lever.co/acceldata/d69a1a62-284c-47d1-b74f-ea02dffad32f/apply) | 2026-05-09 | Fall 2026 |
 | Acceldata | Software Engineering Co-op | Kitchener, ON, Canada | [Apply](https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4/apply) | 2026-05-09 | – |
 | Huawei | Engineer-Mobile AI Co-op | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-mobile-ai) | 2026-05-08 | – |
@@ -355,6 +354,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Canadian Tire | 🔒 Software Development Student Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-23 | Winter 2027 |
 | Ciena | 🔒 ASIC Engineer Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-09-22 | Winter 2027 |
 | Citi | 🔒 Technology Analyst Intern - Application Development | Mississauga, ON, Canada | 🔒 Closed | 2026-10-23 | Summer 2027 |
+| Cohere | 🔒 Machine Learning Intern/Co-op | Canada, United Kingdom, United States | 🔒 Closed | 2026-05-13 | Fall 2026 |
 | Flare | 🔒 Software Developer Intern | Montreal, QC, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |
 | Kabam | 🔒 Operations Product Manager Co-op | Vancouver, BC, Canada | 🔒 Closed | 2026-11-03 | Winter 2027 |
 | Kensington | 🔒 BI/Data Analyst Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-09 | – |
