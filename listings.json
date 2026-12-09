@@ -3256,17 +3256,6 @@
     "date_closed": null
   },
   {
-    "company": "Nuclear Promise X",
-    "role": "Software Developer Intern - Digital Transformation",
-    "location": "Canada",
-    "term": "Fall 2026",
-    "link": "https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634/application",
-    "date_posted": "2026-05-19",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Brookfield",
     "role": "Artificial Intelligence Intern - Renewable Power & Transition",
     "location": "Toronto, ON, Canada; NYC",
@@ -3375,6 +3364,17 @@
     "date_found": "2026-10-28",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Nuclear Promise X",
+    "role": "Software Developer Intern - Digital Transformation",
+    "location": "Canada",
+    "term": "Fall 2026",
+    "link": "https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634/application",
+    "date_posted": "2026-05-19",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-09"
   },
   {
     "company": "Altera",
@@ -7984,27 +7984,5 @@
     "date_found": "2026-11-03",
     "status": "closed",
     "date_closed": "2026-11-09"
-  },
-  {
-    "company": "Pebl",
-    "role": "Software Engineering Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://jobs.ashbyhq.com/pebl/49d8b355-620b-4dde-be4b-5489abf4c9cf/application?embed=true",
-    "date_posted": "2026-10-13",
-    "date_found": "2026-10-13",
-    "status": "closed",
-    "date_closed": "2026-11-08"
-  },
-  {
-    "company": "Workday",
-    "role": "Product Manager Intern",
-    "location": "Vancouver, BC, Canada",
-    "term": "Winter 2027",
-    "link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Product-Manager-Intern_JR-0110808",
-    "date_posted": "2026-10-09",
-    "date_found": "2026-10-09",
-    "status": "closed",
-    "date_closed": "2026-11-08"
   }
 ]
