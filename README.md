@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**305 open** · 423 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**303 open** · 425 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -61,7 +61,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Klick | Associate Data Solutions Consultant Intern | Toronto, ON, Canada | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) | 2026-12-02 | Summer 2027 |
 | NVIDIA | Software Engineer Intern - AI Inference Systems | Canada, Remote in Canada | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | 2026-12-02 | Summer 2027 |
 | SOTI | Software Developer Intern - Full-Stack Development | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748) | 2026-12-02 | – |
-| TMX Group | Developer Intern | Toronto, ON, Canada | [Apply](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770) | 2026-12-02 | Winter 2027 |
 | Wayve | Intern | London, UK, Sunnyvale, CA, Vancouver, BC, Canada | [Apply](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1/application?embed=true) | 2026-12-02 | – |
 | WSP | Electrical Engineering Intern - Multiple Teams | Sherbrooke, QC, Canada | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100185) | 2026-12-02 | – |
 | Bruce Power | Data Analytics Development Student Intern | Ontario, Canada | [Apply](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343) | 2026-12-01 | – |
@@ -104,7 +103,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Honeywell Aerospace | Embedded Engineer Intern | Kanata, Ottawa, ON, Canada | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127880) | 2026-11-20 | – |
 | Huawei | Researcher Intern - Mathematical Foundations of Differentiable World Models | Ottawa, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-mathematical-foundations-of-differentiable-world-models) | 2026-11-20 | – |
 | MDA Space | Engineering Intern - Test Procedure Engineering | Sainte-Anne-de-Bellevue, QC, Canada | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=23ba7a5c-469f-40f6-b33c-6e7bcbcf5355) | 2026-11-20 | Winter 2027 |
-| Meridian Credit Union | Data and Artificial Intelligence Student Intern | Etobicoke, ON, Canada, St. Catharines, ON, Canada | [Apply](https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=ea375757-76a7-4b9e-81d0-478ed7beb2e1) | 2026-11-20 | – |
 | Method | Engineering Resident Intern | Remote in USA, Santa Clara, CA, Charlotte, NC +2 more | [Apply](https://job-boards.greenhouse.io/method/jobs/8208724003) | 2026-11-20 | – |
 | Method | Product Management Intern | Remote in USA, Santa Clara, CA, Charlotte, NC +2 more | [Apply](https://job-boards.greenhouse.io/method/jobs/8207585003) | 2026-11-20 | Summer 2027 |
 | Microsoft | Research Intern - AI Serving Systems and Hardware | Vancouver, BC, Canada | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557076203) | 2026-11-20 | – |
@@ -331,9 +329,11 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | CCLIM - Quantitative Equity | Quantitative Equity Alpha Research Intern | Vancouver, BC, Canada | [Apply](https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223842009) | 2026-04-21 | Winter 2027 |
 | Ciena | 🔒 Automation Engineer – Global Technical Support Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-11-27 | Winter 2027 |
 | GE Aerospace | 🔒 Information Technology Intern | Bromont, QC, Canada | 🔒 Closed | 2026-12-07 | – |
+| Meridian Credit Union | 🔒 Data and Artificial Intelligence Student Intern | Etobicoke, ON, Canada, St. Catharines, ON, Canada | 🔒 Closed | 2026-11-20 | – |
 | Nuclear Promise X | 🔒 Software Developer Intern - Digital Transformation | Canada | 🔒 Closed | 2026-05-19 | Fall 2026 |
 | NVIDIA | 🔒 Software Engineer Intern - Simulation Technology | Canada, Santa Clara, CA, United States | 🔒 Closed | 2026-11-25 | Summer 2027 |
 | The Home Depot | 🔒 AI Machine Learning Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-01 | Winter 2027 |
+| TMX Group | 🔒 Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-02 | Winter 2027 |
 | Altera | 🔒 Embedded Solutions Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-24 | – |
 | Arlo Technologies | 🔒 Firmware Developer Co-op | Richmond, BC, Canada | 🔒 Closed | 2026-11-03 | – |
 | Bank of Montreal | 🔒 Treasury & Payment Solutions Strategy Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-10 | Winter 2027 |

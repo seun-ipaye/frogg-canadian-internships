@@ -407,17 +407,6 @@
     "date_closed": null
   },
   {
-    "company": "TMX Group",
-    "role": "Developer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770",
-    "date_posted": "2026-12-02",
-    "date_found": "2026-12-02",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Wayve",
     "role": "Intern",
     "location": "London, UK; Sunnyvale, CA; Vancouver, BC, Canada",
@@ -874,17 +863,6 @@
     "location": "Sainte-Anne-de-Bellevue, QC, Canada",
     "term": "Winter 2027",
     "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=23ba7a5c-469f-40f6-b33c-6e7bcbcf5355",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Meridian Credit Union",
-    "role": "Data and Artificial Intelligence Student Intern",
-    "location": "Etobicoke, ON, Canada; St. Catharines, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=ea375757-76a7-4b9e-81d0-478ed7beb2e1",
     "date_posted": "2026-11-20",
     "date_found": "2026-11-20",
     "status": "open",
@@ -3377,6 +3355,17 @@
     "date_closed": "2026-12-09"
   },
   {
+    "company": "Meridian Credit Union",
+    "role": "Data and Artificial Intelligence Student Intern",
+    "location": "Etobicoke, ON, Canada; St. Catharines, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=ea375757-76a7-4b9e-81d0-478ed7beb2e1",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-09"
+  },
+  {
     "company": "Nuclear Promise X",
     "role": "Software Developer Intern - Digital Transformation",
     "location": "Canada",
@@ -3406,6 +3395,17 @@
     "link": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
     "date_posted": "2026-10-01",
     "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-09"
+  },
+  {
+    "company": "TMX Group",
+    "role": "Developer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770",
+    "date_posted": "2026-12-02",
+    "date_found": "2026-12-02",
     "status": "closed",
     "date_closed": "2026-12-09"
   },
