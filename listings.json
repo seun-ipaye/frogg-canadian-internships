@@ -2816,17 +2816,6 @@
     "date_closed": null
   },
   {
-    "company": "Kinaxis",
-    "role": "Developer Intern - AI Solutions",
-    "location": "Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://careers-kinaxis.icims.com/jobs/35343/job?mobile=true&needsRedirect=false",
-    "date_posted": "2026-09-09",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Skyworks",
     "role": "Test Engineering Co-op",
     "location": "Ottawa, ON, Canada",
@@ -3131,17 +3120,6 @@
     "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000691719",
     "date_posted": "2026-07-04",
     "date_found": "2026-10-18",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Human Computer Lab",
-    "role": "Controls Engineer Intern",
-    "location": "Toronto, ON, Canada; SF",
-    "term": "Fall 2026",
-    "link": "https://jobs.ashbyhq.com/human-computer-lab/3ceb956a-f231-4238-bb2e-365515b930a7/application?embed=true",
-    "date_posted": "2026-07-01",
-    "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
   },
@@ -3466,6 +3444,17 @@
   },
   {
     "company": "Human Computer Lab",
+    "role": "Controls Engineer Intern",
+    "location": "Toronto, ON, Canada; SF",
+    "term": "Fall 2026",
+    "link": "https://jobs.ashbyhq.com/human-computer-lab/3ceb956a-f231-4238-bb2e-365515b930a7/application?embed=true",
+    "date_posted": "2026-07-01",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-08"
+  },
+  {
+    "company": "Human Computer Lab",
     "role": "Electrical Engineer Intern",
     "location": "Toronto, ON, Canada; SF",
     "term": "Fall 2026",
@@ -3482,6 +3471,17 @@
     "term": "Fall 2026",
     "link": "https://jobs.ashbyhq.com/human-computer-lab/7d13ae27-1f02-4d9b-8d39-e3d9d67df705/application",
     "date_posted": "2026-07-01",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-08"
+  },
+  {
+    "company": "Kinaxis",
+    "role": "Developer Intern - AI Solutions",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://careers-kinaxis.icims.com/jobs/35343/job?mobile=true&needsRedirect=false",
+    "date_posted": "2026-09-09",
     "date_found": "2026-10-05",
     "status": "closed",
     "date_closed": "2026-12-08"
