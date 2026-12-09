@@ -1,5 +1,27 @@
 [
   {
+    "company": "Amazon",
+    "role": "Robotics Software Development Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
+    "date_posted": "2026-12-09",
+    "date_found": "2026-12-09",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Marvell",
+    "role": "Digital IC Design Intern Co-op - BS/MS",
+    "location": "Ottawa, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648",
+    "date_posted": "2026-12-09",
+    "date_found": "2026-12-09",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Multiverse Computing",
     "role": "Machine Learning Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -1474,17 +1496,6 @@
     "date_closed": null
   },
   {
-    "company": "Qualcomm",
-    "role": "Camera Systems Intern",
-    "location": "Vancouver, BC, Canada",
-    "term": "Summer 2027",
-    "link": "https://qualcomm.eightfold.ai/careers/job/446721876037",
-    "date_posted": "2026-10-30",
-    "date_found": "2026-10-30",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Stripe",
     "role": "Machine Learning Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -1545,17 +1556,6 @@
     "location": "Mississauga, ON, Canada",
     "term": "Summer 2027",
     "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10611",
-    "date_posted": "2026-10-29",
-    "date_found": "2026-10-29",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "TMX Group",
-    "role": "Analyst – Market Insights Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern---Analyst--Market-Insights--WinterTerm-_R-6586",
     "date_posted": "2026-10-29",
     "date_found": "2026-10-29",
     "status": "open",
@@ -3388,6 +3388,17 @@
     "date_closed": "2026-12-09"
   },
   {
+    "company": "Qualcomm",
+    "role": "Camera Systems Intern",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721876037",
+    "date_posted": "2026-10-30",
+    "date_found": "2026-10-30",
+    "status": "closed",
+    "date_closed": "2026-12-09"
+  },
+  {
     "company": "The Home Depot",
     "role": "AI Machine Learning Developer Intern",
     "location": "Toronto, ON, Canada",
@@ -3395,6 +3406,17 @@
     "link": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
     "date_posted": "2026-10-01",
     "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-09"
+  },
+  {
+    "company": "TMX Group",
+    "role": "Analyst – Market Insights Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern---Analyst--Market-Insights--WinterTerm-_R-6586",
+    "date_posted": "2026-10-29",
+    "date_found": "2026-10-29",
     "status": "closed",
     "date_closed": "2026-12-09"
   },
