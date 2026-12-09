@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**311 open** · 417 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**309 open** · 419 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -310,8 +310,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Orennia | Analytics Intern | Calgary, AB, Canada | [Apply](https://boards.greenhouse.io/orennia/jobs/5277706008) | 2026-07-07 | Fall 2026 |
 | Aptiv | Engineer Intern | Kanata, Ottawa, ON, Canada, Kitchener, ON, Canada | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000691719) | 2026-07-04 | Fall 2026 |
 | Human Computer Lab | Controls Engineer Intern | Toronto, ON, Canada, SF | [Apply](https://jobs.ashbyhq.com/human-computer-lab/3ceb956a-f231-4238-bb2e-365515b930a7/application?embed=true) | 2026-07-01 | Fall 2026 |
-| Human Computer Lab | Electrical Engineer Intern | Toronto, ON, Canada, SF | [Apply](https://jobs.ashbyhq.com/human-computer-lab/004ff3a2-7e38-4959-8bd7-48489cbc78f4/application?embed=true) | 2026-07-01 | Fall 2026 |
-| Human Computer Lab | Software/ML Engineering Intern | Toronto, ON, Canada, SF | [Apply](https://jobs.ashbyhq.com/human-computer-lab/7d13ae27-1f02-4d9b-8d39-e3d9d67df705/application) | 2026-07-01 | Fall 2026 |
 | Huawei | Embodied AI Researcher Intern - Embodied AI | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-1) | 2026-06-23 | – |
 | Huawei | Engineer Intern - AI | Vancouver, BC, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ai) | 2026-06-22 | – |
 | Cadence Design Systems | Analog/Mixed-Signal IC Design Co-op/Intern | Montreal, QC, Canada | [Apply](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/MOUNT-ROYAL-Montreal/Analog-Mixed-Signal-IC-Design-Co-Op-Intern---Summer-2026----Stage-Co-Op-en-Conception-de-CI-Analogiques-Signal-Mixte--t--2026-_R53993) | 2026-06-20 | – |
@@ -341,6 +339,8 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Bank of Montreal | 🔒 Treasury & Payment Solutions Strategy Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-10 | Winter 2027 |
 | CAE | 🔒 Business Intelligence and Applied AI Intern - Sustainable Procurement | Montreal, QC, Canada | 🔒 Closed | 2026-11-26 | Winter 2027 |
 | Canadian Strategic Missions | 🔒 Engineering Intern - Labs | Waterloo, ON, Canada | 🔒 Closed | 2026-11-18 | – |
+| Human Computer Lab | 🔒 Electrical Engineer Intern | Toronto, ON, Canada, SF | 🔒 Closed | 2026-07-01 | Fall 2026 |
+| Human Computer Lab | 🔒 Software/ML Engineering Intern | Toronto, ON, Canada, SF | 🔒 Closed | 2026-07-01 | Fall 2026 |
 | Kinaxis | 🔒 Full Stack Developer Intern - C# | Ottawa, ON, Canada | 🔒 Closed | 2026-10-23 | Winter 2027 |
 | MDA Space | 🔒 Engineering Student Co-op - AI/ML Specialist | Richmond, BC, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |
 | OLG | 🔒 Information Governance Specialist Student Intern | Toronto, ON, Canada, Sault Ste. Marie, ON, Canada | 🔒 Closed | 2026-11-30 | Winter 2027 |
