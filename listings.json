@@ -1353,17 +1353,6 @@
     "date_closed": null
   },
   {
-    "company": "Arlo Technologies",
-    "role": "Firmware Developer Co-op",
-    "location": "Richmond, BC, Canada",
-    "term": "Unspecified",
-    "link": "https://arlo.wd12.myworkdayjobs.com/External_Careers/job/Richmond-BC-Canada/Firmware-Developer-Co-op_JR100445",
-    "date_posted": "2026-11-03",
-    "date_found": "2026-11-03",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Ciena",
     "role": "Hardware Engineering Co-op",
     "location": "Ottawa, ON, Canada",
@@ -1514,17 +1503,6 @@
     "link": "https://huaweicanada.recruitee.com/o/intern-researcher-ai-agents-1",
     "date_posted": "2026-10-29",
     "date_found": "2026-11-12",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Qualcomm",
-    "role": "AI Software Engineering Co-op Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://qualcomm.eightfold.ai/careers/job/446721862429",
-    "date_posted": "2026-10-29",
-    "date_found": "2026-10-29",
     "status": "open",
     "date_closed": null
   },
@@ -3432,6 +3410,17 @@
     "date_closed": "2026-12-08"
   },
   {
+    "company": "Arlo Technologies",
+    "role": "Firmware Developer Co-op",
+    "location": "Richmond, BC, Canada",
+    "term": "Unspecified",
+    "link": "https://arlo.wd12.myworkdayjobs.com/External_Careers/job/Richmond-BC-Canada/Firmware-Developer-Co-op_JR100445",
+    "date_posted": "2026-11-03",
+    "date_found": "2026-11-03",
+    "status": "closed",
+    "date_closed": "2026-12-08"
+  },
+  {
     "company": "Bank of Montreal",
     "role": "Treasury & Payment Solutions Strategy Intern",
     "location": "Toronto, ON, Canada",
@@ -3505,6 +3494,17 @@
     "link": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
     "date_posted": "2026-10-01",
     "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-08"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "AI Software Engineering Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721862429",
+    "date_posted": "2026-10-29",
+    "date_found": "2026-10-29",
     "status": "closed",
     "date_closed": "2026-12-08"
   },
