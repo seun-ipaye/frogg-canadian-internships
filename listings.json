@@ -924,17 +924,6 @@
     "date_closed": null
   },
   {
-    "company": "MDA Space",
-    "role": "Engineering Intern - Test Procedure Engineering",
-    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=23ba7a5c-469f-40f6-b33c-6e7bcbcf5355",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Method",
     "role": "Engineering Resident Intern",
     "location": "Remote in USA; Santa Clara, CA; Charlotte, NC; NYC; Remote in Canada",
@@ -1314,17 +1303,6 @@
     "location": "Remote in Canada",
     "term": "Fall 2026",
     "link": "https://job-boards.greenhouse.io/brave/jobs/8360001",
-    "date_posted": "2026-11-06",
-    "date_found": "2026-11-06",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "DataRobot",
-    "role": "Software Design Engineer Intern",
-    "location": "Boston, MA; Seattle, WA; SF; Ontario, Canada",
-    "term": "Unspecified",
-    "link": "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
     "date_posted": "2026-11-06",
     "date_found": "2026-11-06",
     "status": "open",
@@ -1811,17 +1789,6 @@
     "link": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
     "date_posted": "2026-10-22",
     "date_found": "2026-10-22",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "KRAFTON",
-    "role": "UI Programming Intern",
-    "location": "Montreal, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://job-boards.greenhouse.io/studiokraftonboard/jobs/8906470002",
-    "date_posted": "2026-10-22",
-    "date_found": "2026-10-24",
     "status": "open",
     "date_closed": null
   },
@@ -3399,6 +3366,17 @@
     "date_closed": "2026-12-10"
   },
   {
+    "company": "DataRobot",
+    "role": "Software Design Engineer Intern",
+    "location": "Boston, MA; Seattle, WA; SF; Ontario, Canada",
+    "term": "Unspecified",
+    "link": "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
+    "date_posted": "2026-11-06",
+    "date_found": "2026-11-06",
+    "status": "closed",
+    "date_closed": "2026-12-10"
+  },
+  {
     "company": "Generac",
     "role": "Software Engineer Co-op",
     "location": "Toronto, ON, Canada",
@@ -3421,6 +3399,17 @@
     "date_closed": "2026-12-10"
   },
   {
+    "company": "KRAFTON",
+    "role": "UI Programming Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://job-boards.greenhouse.io/studiokraftonboard/jobs/8906470002",
+    "date_posted": "2026-10-22",
+    "date_found": "2026-10-24",
+    "status": "closed",
+    "date_closed": "2026-12-10"
+  },
+  {
     "company": "Lumerate",
     "role": "Data Associate Intern",
     "location": "Canada; Remote in Canada",
@@ -3428,6 +3417,17 @@
     "link": "https://lumerate.breezy.hr/p/baf2283496ad/apply",
     "date_posted": "2026-10-27",
     "date_found": "2026-10-27",
+    "status": "closed",
+    "date_closed": "2026-12-10"
+  },
+  {
+    "company": "MDA Space",
+    "role": "Engineering Intern - Test Procedure Engineering",
+    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=23ba7a5c-469f-40f6-b33c-6e7bcbcf5355",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-20",
     "status": "closed",
     "date_closed": "2026-12-10"
   },
