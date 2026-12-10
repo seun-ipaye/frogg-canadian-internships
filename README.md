@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**312 open** · 426 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**311 open** · 427 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -34,7 +34,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Motorola Solutions | Software Engineer Co-op | Gatineau, QC, Canada | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169) | 2026-12-09 | – |
 | Multiverse Computing | Machine Learning Engineer Intern | Toronto, ON, Canada | [Apply](https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor) | 2026-12-09 | – |
 | Royal Bank of Canada | Data Analyst Intern - Personal Banking | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713) | 2026-12-09 | Summer 2027 |
-| TD Bank | Data Science Intern/Co-op | Toronto, ON, Canada | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/TD-Terrace---160-Front-Street-West-Corporate-Toronto-Ontario/AI2-Data-Science-Intern-Co-op--SUMMER-2027-_R_1508772) | 2026-12-09 | Summer 2027 |
 | World Mechanics | Fellow | Montreal, QC, Canada, Berkeley, CA | [Apply](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) | 2026-12-09 | – |
 | Generac | Software Engineer Co-op | Toronto, ON, Canada | [Apply](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063) | 2026-12-08 | – |
 | Kepler Communications | FPGA Digital Design Engineer Intern | Toronto, ON, Canada | [Apply](https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply) | 2026-12-08 | Summer 2027 |
@@ -342,6 +341,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Nuclear Promise X | 🔒 Software Developer Intern - Digital Transformation | Canada | 🔒 Closed | 2026-05-19 | Fall 2026 |
 | NVIDIA | 🔒 Software Engineer Intern - Simulation Technology | Canada, Santa Clara, CA, United States | 🔒 Closed | 2026-11-25 | Summer 2027 |
 | Qualcomm | 🔒 Camera Systems Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-10-30 | Summer 2027 |
+| TD Bank | 🔒 Data Science Intern/Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-12-09 | Summer 2027 |
 | The Home Depot | 🔒 AI Machine Learning Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-01 | Winter 2027 |
 | TMX Group | 🔒 Analyst – Market Insights Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-29 | Winter 2027 |
 | TMX Group | 🔒 Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-02 | Winter 2027 |

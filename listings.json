@@ -110,17 +110,6 @@
     "date_closed": null
   },
   {
-    "company": "TD Bank",
-    "role": "Data Science Intern/Co-op",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/TD-Terrace---160-Front-Street-West-Corporate-Toronto-Ontario/AI2-Data-Science-Intern-Co-op--SUMMER-2027-_R_1508772",
-    "date_posted": "2026-12-09",
-    "date_found": "2026-12-09",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "World Mechanics",
     "role": "Fellow",
     "location": "Montreal, QC, Canada; Berkeley, CA",
@@ -3494,6 +3483,17 @@
     "link": "https://qualcomm.eightfold.ai/careers/job/446721876037",
     "date_posted": "2026-10-30",
     "date_found": "2026-10-30",
+    "status": "closed",
+    "date_closed": "2026-12-09"
+  },
+  {
+    "company": "TD Bank",
+    "role": "Data Science Intern/Co-op",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/TD-Terrace---160-Front-Street-West-Corporate-Toronto-Ontario/AI2-Data-Science-Intern-Co-op--SUMMER-2027-_R_1508772",
+    "date_posted": "2026-12-09",
+    "date_found": "2026-12-09",
     "status": "closed",
     "date_closed": "2026-12-09"
   },
