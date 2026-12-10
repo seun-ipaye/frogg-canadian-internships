@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**309 open** · 426 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**311 open** · 426 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,6 +24,8 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| DFX5 | AI Engineer Intern | Toronto, ON, Canada | [Apply](https://dfx5hq.bamboohr.com/careers/67/) | 2026-12-10 | – |
+| DFX5 | AWS Developer Intern | Toronto, ON, Canada | [Apply](https://dfx5hq.bamboohr.com/careers/69/) | 2026-12-10 | – |
 | Amazon | Robotics Software Development Engineer Intern | Toronto, ON, Canada | [Apply](https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) | 2026-12-09 | – |
 | Blackberry | Marketing AI & Automation Student Developer Intern | Waterloo, ON, Canada | [Apply](https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344) | 2026-12-09 | Winter 2027 |
 | Halyard | AI Operator Co-op | Toronto, ON, Canada | [Apply](https://halyard.bamboohr.com/careers/171/) | 2026-12-09 | – |
