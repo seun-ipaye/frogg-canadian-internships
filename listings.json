@@ -1133,17 +1133,6 @@
     "date_closed": null
   },
   {
-    "company": "Fonds de solidarité FTQ",
-    "role": "Business Intelligence and M365 Solutions Intern",
-    "location": "Montreal, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://fondsftq.wd10.myworkdayjobs.com/sitecarriere_externe/job/Fonds-de-solidarit-FTQ--Sige-social---Montral-Canada/Stagiaire-en-intelligence-d-affaires-et-solutions-M365_DP5874",
-    "date_posted": "2026-11-13",
-    "date_found": "2026-11-13",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "W.W. Grainger",
     "role": "Customer Experience Intern",
     "location": "Thornhill, Vaughan, ON, Canada",
@@ -2321,17 +2310,6 @@
     "date_closed": null
   },
   {
-    "company": "CAE",
-    "role": "Full Stack Developer Intern - Training Center Operations Experience",
-    "location": "Montreal, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Dveloppeur-Full-Stack_123907-1",
-    "date_posted": "2026-10-06",
-    "date_found": "2026-10-06",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Tenstorrent",
     "role": "Hardware Intern - AI HW & System on a Chip",
     "location": "Toronto, ON, Canada; Ottawa, ON, Canada",
@@ -3344,6 +3322,17 @@
     "date_closed": "2026-12-10"
   },
   {
+    "company": "CAE",
+    "role": "Full Stack Developer Intern - Training Center Operations Experience",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Dveloppeur-Full-Stack_123907-1",
+    "date_posted": "2026-10-06",
+    "date_found": "2026-10-06",
+    "status": "closed",
+    "date_closed": "2026-12-10"
+  },
+  {
     "company": "Ciena",
     "role": "Software Developer Co-op Intern",
     "location": "Remote in Canada; Québec City, QC, Canada",
@@ -3362,6 +3351,17 @@
     "link": "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
     "date_posted": "2026-11-06",
     "date_found": "2026-11-06",
+    "status": "closed",
+    "date_closed": "2026-12-10"
+  },
+  {
+    "company": "Fonds de solidarité FTQ",
+    "role": "Business Intelligence and M365 Solutions Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://fondsftq.wd10.myworkdayjobs.com/sitecarriere_externe/job/Fonds-de-solidarit-FTQ--Sige-social---Montral-Canada/Stagiaire-en-intelligence-d-affaires-et-solutions-M365_DP5874",
+    "date_posted": "2026-11-13",
+    "date_found": "2026-11-13",
     "status": "closed",
     "date_closed": "2026-12-10"
   },
