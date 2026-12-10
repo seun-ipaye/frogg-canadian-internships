@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**304 open** · 417 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**303 open** · 418 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -58,7 +58,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Analysis Group | Data Science Intern | Montreal, QC, Canada | [Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job?mobile=true&needsRedirect=false) | 2026-12-03 | – |
 | Analysis Group | Senior Data Science Intern | Montreal, QC, Canada | [Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3290/job?mobile=true&needsRedirect=false) | 2026-12-03 | – |
 | Canadian Tire | Business Analyst Student Intern - Months | Mississauga, ON, Canada | [Apply](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743) | 2026-12-03 | Winter 2027 |
-| Harris Computer | Stagiaire agent de soutien en informatique Intern | Rimouski, QC, Canada | [Apply](https://harriscomputer.wd3.myworkdayjobs.com/1/job/Office---Rimouski---SCF/Stagiaire-agent-de-soutien-en-informatique_R0475158) | 2026-12-03 | – |
 | Huawei | Researcher Intern - Physical AI | Montreal, QC, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) | 2026-12-03 | – |
 | Manulife Financial | Business Intelligence Analyst Co-op | Waterloo, ON, Canada | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126) | 2026-12-03 | – |
 | NVIDIA | PhD Research Intern - User Simulation and Advanced Synthetic Data Generation | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933) | 2026-12-03 | Summer 2027 |
@@ -333,6 +332,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | DataRobot | 🔒 Software Design Engineer Intern | Boston, MA, Seattle, WA, SF +1 more | 🔒 Closed | 2026-11-06 | – |
 | Generac | 🔒 Software Engineer Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-12-08 | – |
 | Halyard | 🔒 AI Operator Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-12-09 | – |
+| Harris Computer | 🔒 Stagiaire agent de soutien en informatique Intern | Rimouski, QC, Canada | 🔒 Closed | 2026-12-03 | – |
 | KRAFTON | 🔒 UI Programming Intern | Montreal, QC, Canada | 🔒 Closed | 2026-10-22 | – |
 | Lumerate | 🔒 Data Associate Intern | Canada, Remote in Canada | 🔒 Closed | 2026-10-27 | Winter 2027 |
 | MDA Space | 🔒 Engineering Intern - Test Procedure Engineering | Sainte-Anne-de-Bellevue, QC, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |

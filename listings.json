@@ -374,17 +374,6 @@
     "date_closed": null
   },
   {
-    "company": "Harris Computer",
-    "role": "Stagiaire agent de soutien en informatique Intern",
-    "location": "Rimouski, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://harriscomputer.wd3.myworkdayjobs.com/1/job/Office---Rimouski---SCF/Stagiaire-agent-de-soutien-en-informatique_R0475158",
-    "date_posted": "2026-12-03",
-    "date_found": "2026-12-03",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Huawei",
     "role": "Researcher Intern - Physical AI",
     "location": "Montreal, QC, Canada",
@@ -3395,6 +3384,17 @@
     "link": "https://halyard.bamboohr.com/careers/171/",
     "date_posted": "2026-12-09",
     "date_found": "2026-12-09",
+    "status": "closed",
+    "date_closed": "2026-12-10"
+  },
+  {
+    "company": "Harris Computer",
+    "role": "Stagiaire agent de soutien en informatique Intern",
+    "location": "Rimouski, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://harriscomputer.wd3.myworkdayjobs.com/1/job/Office---Rimouski---SCF/Stagiaire-agent-de-soutien-en-informatique_R0475158",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
     "status": "closed",
     "date_closed": "2026-12-10"
   },
