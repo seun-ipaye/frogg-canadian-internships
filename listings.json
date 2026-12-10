@@ -1485,17 +1485,6 @@
     "date_closed": null
   },
   {
-    "company": "Ciena",
-    "role": "Software Developer Co-op Intern",
-    "location": "Remote in Canada; Québec City, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
-    "date_posted": "2026-11-03",
-    "date_found": "2026-11-03",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Huawei",
     "role": "Researcher Computer Vision Intern",
     "location": "Markham, ON, Canada",
@@ -3419,6 +3408,17 @@
     "date_found": "2026-10-28",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Ciena",
+    "role": "Software Developer Co-op Intern",
+    "location": "Remote in Canada; Québec City, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
+    "date_posted": "2026-11-03",
+    "date_found": "2026-11-03",
+    "status": "closed",
+    "date_closed": "2026-12-10"
   },
   {
     "company": "Ciena",
