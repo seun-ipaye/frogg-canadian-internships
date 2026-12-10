@@ -738,17 +738,6 @@
   },
   {
     "company": "NVIDIA",
-    "role": "Developer Technology Intern",
-    "location": "Canada; Santa Clara, CA; United States",
-    "term": "Summer 2027",
-    "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178",
-    "date_posted": "2026-11-25",
-    "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "NVIDIA",
     "role": "Finance AI Engineer Intern",
     "location": "Canada; Santa Clara, CA; United States",
     "term": "Summer 2027",
@@ -3417,6 +3406,17 @@
     "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
     "date_posted": "2026-11-03",
     "date_found": "2026-11-03",
+    "status": "closed",
+    "date_closed": "2026-12-10"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Developer Technology Intern",
+    "location": "Canada; Santa Clara, CA; United States",
+    "term": "Summer 2027",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178",
+    "date_posted": "2026-11-25",
+    "date_found": "2026-11-27",
     "status": "closed",
     "date_closed": "2026-12-10"
   },
