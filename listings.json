@@ -1,5 +1,16 @@
 [
   {
+    "company": "Capital One",
+    "role": "Data Analytics Engineering Intern - Summer 2027",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "DFX5",
     "role": "AI Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -18,6 +29,17 @@
     "link": "https://dfx5hq.bamboohr.com/careers/69/",
     "date_posted": "2026-12-10",
     "date_found": "2026-12-09",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Wealth Management Technology/Developer Intern",
+    "location": "Toronto, ON, Canada; Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
     "status": "open",
     "date_closed": null
   },
@@ -49,17 +71,6 @@
     "location": "Waterloo, ON, Canada",
     "term": "Winter 2027",
     "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344",
-    "date_posted": "2026-12-09",
-    "date_found": "2026-12-09",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Halyard",
-    "role": "AI Operator Co-op",
-    "location": "Toronto, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://halyard.bamboohr.com/careers/171/",
     "date_posted": "2026-12-09",
     "date_found": "2026-12-09",
     "status": "open",
@@ -1628,17 +1639,6 @@
     "date_closed": null
   },
   {
-    "company": "Lumerate",
-    "role": "Data Associate Intern",
-    "location": "Canada; Remote in Canada",
-    "term": "Winter 2027",
-    "link": "https://lumerate.breezy.hr/p/baf2283496ad/apply",
-    "date_posted": "2026-10-27",
-    "date_found": "2026-10-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Uber",
     "role": "Software Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -2416,6 +2416,17 @@
     "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007",
     "date_posted": "2026-10-06",
     "date_found": "2026-10-06",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Capital One",
+    "role": "Data Scientist Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1",
+    "date_posted": "2026-10-05",
+    "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
   },
@@ -3406,6 +3417,28 @@
     "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
     "date_posted": "2026-11-03",
     "date_found": "2026-11-03",
+    "status": "closed",
+    "date_closed": "2026-12-10"
+  },
+  {
+    "company": "Halyard",
+    "role": "AI Operator Co-op",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://halyard.bamboohr.com/careers/171/",
+    "date_posted": "2026-12-09",
+    "date_found": "2026-12-09",
+    "status": "closed",
+    "date_closed": "2026-12-10"
+  },
+  {
+    "company": "Lumerate",
+    "role": "Data Associate Intern",
+    "location": "Canada; Remote in Canada",
+    "term": "Winter 2027",
+    "link": "https://lumerate.breezy.hr/p/baf2283496ad/apply",
+    "date_posted": "2026-10-27",
+    "date_found": "2026-10-27",
     "status": "closed",
     "date_closed": "2026-12-10"
   },
