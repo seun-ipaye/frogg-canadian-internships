@@ -110,6 +110,17 @@
     "date_closed": null
   },
   {
+    "company": "Proofpoint",
+    "role": "AI Integration Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Rockwell Automation",
     "role": "Robotics Integration & Development Co-op",
     "location": "Waterloo, ON, Canada",
@@ -122,10 +133,98 @@
   },
   {
     "company": "Rockwell Automation",
+    "role": "Robotics Integration & Development Co-op",
+    "location": "Waterloo, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Rockwell Automation",
     "role": "Robotics Research Co-op - Computer Vision",
     "location": "Waterloo, ON, Canada",
     "term": "Summer 2027",
     "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Rockwell Automation",
+    "role": "Robotics Research Co-op - Computer Vision",
+    "location": "Waterloo, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111-1",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Machine Learning Software Engineer Co-op",
+    "location": "Toronto, ON, Canada; Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Software Developer Co-op",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Software Developer Co-op",
+    "location": "Montreal, QC, Canada; Toronto, ON, Canada; Calgary, AB, Canada; Vancouver, BC, Canada; Halifax Regional Municipality, NS, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Technology & Operations Co-op - Technical Systems Analyst",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Technology & Operations Intern",
+    "location": "Toronto, ON, Canada; Halifax Regional Municipality, NS, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Wealth Management Data Analyst Intern",
+    "location": "Toronto, ON, Canada; Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759",
     "date_posted": "2026-12-10",
     "date_found": "2026-12-10",
     "status": "open",
