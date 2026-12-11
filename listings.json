@@ -330,17 +330,6 @@
     "date_closed": null
   },
   {
-    "company": "Kepler Communications",
-    "role": "FPGA Digital Design Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply",
-    "date_posted": "2026-12-08",
-    "date_found": "2026-12-08",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "NVIDIA",
     "role": "Product Management MBA Intern - Gaming - Content Creation And PC AI",
     "location": "Canada; Santa Clara, CA; United States",
@@ -3604,6 +3593,17 @@
     "link": "https://harriscomputer.wd3.myworkdayjobs.com/1/job/Office---Rimouski---SCF/Stagiaire-agent-de-soutien-en-informatique_R0475158",
     "date_posted": "2026-12-03",
     "date_found": "2026-12-03",
+    "status": "closed",
+    "date_closed": "2026-12-10"
+  },
+  {
+    "company": "Kepler Communications",
+    "role": "FPGA Digital Design Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply",
+    "date_posted": "2026-12-08",
+    "date_found": "2026-12-08",
     "status": "closed",
     "date_closed": "2026-12-10"
   },

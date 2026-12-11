@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**319 open** · 421 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**318 open** · 422 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -54,7 +54,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Multiverse Computing | Machine Learning Engineer Intern | Toronto, ON, Canada | [Apply](https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor) | 2026-12-09 | – |
 | Royal Bank of Canada | Data Analyst Intern - Personal Banking | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713) | 2026-12-09 | Summer 2027 |
 | World Mechanics | Fellow | Montreal, QC, Canada, Berkeley, CA | [Apply](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) | 2026-12-09 | – |
-| Kepler Communications | FPGA Digital Design Engineer Intern | Toronto, ON, Canada | [Apply](https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply) | 2026-12-08 | Summer 2027 |
 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) | 2026-12-08 | Summer 2027 |
 | RBC | 2027 Capital Markets, Global Investment Banking Summer Associate (MBA, Co-op) | Toronto, Ontario, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--Global-Investment-Banking-Summer-Associate--MBA--Co-op-_R-0000194315) | 2026-12-08 | – |
 | Validus Risk Management | Macro Strategies Intern Co-op | Toronto, ON, Canada | [Apply](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) | 2026-12-08 | Winter 2027 |
@@ -352,6 +351,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Generac | 🔒 Software Engineer Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-12-08 | – |
 | Halyard | 🔒 AI Operator Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-12-09 | – |
 | Harris Computer | 🔒 Stagiaire agent de soutien en informatique Intern | Rimouski, QC, Canada | 🔒 Closed | 2026-12-03 | – |
+| Kepler Communications | 🔒 FPGA Digital Design Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-08 | Summer 2027 |
 | KRAFTON | 🔒 UI Programming Intern | Montreal, QC, Canada | 🔒 Closed | 2026-10-22 | – |
 | Lumerate | 🔒 Data Associate Intern | Canada, Remote in Canada | 🔒 Closed | 2026-10-27 | Winter 2027 |
 | MDA Space | 🔒 Engineering Intern - Test Procedure Engineering | Sainte-Anne-de-Bellevue, QC, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |
