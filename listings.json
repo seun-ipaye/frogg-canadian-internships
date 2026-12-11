@@ -1595,17 +1595,6 @@
     "date_closed": null
   },
   {
-    "company": "Ciena",
-    "role": "Hardware Engineering Co-op",
-    "location": "Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware-Engineering-Co-op--Winter-2027-_R032054",
-    "date_posted": "2026-11-03",
-    "date_found": "2026-11-03",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Huawei",
     "role": "Researcher Computer Vision Intern",
     "location": "Markham, ON, Canada",
@@ -2152,17 +2141,6 @@
     "link": "https://www.tower-research.ca/postes-vacants/?gh_jid=8286965",
     "date_posted": "2026-10-15",
     "date_found": "2026-10-29",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Nokia",
-    "role": "Embedded C/C++ Software Developer Co-op Intern",
-    "location": "Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41311",
-    "date_posted": "2026-10-15",
-    "date_found": "2026-10-15",
     "status": "open",
     "date_closed": null
   },
@@ -3532,6 +3510,17 @@
   },
   {
     "company": "Ciena",
+    "role": "Hardware Engineering Co-op",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware-Engineering-Co-op--Winter-2027-_R032054",
+    "date_posted": "2026-11-03",
+    "date_found": "2026-11-03",
+    "status": "closed",
+    "date_closed": "2026-12-10"
+  },
+  {
+    "company": "Ciena",
     "role": "Software Developer Co-op Intern",
     "location": "Remote in Canada; Québec City, QC, Canada",
     "term": "Winter 2027",
@@ -3637,6 +3626,17 @@
     "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=23ba7a5c-469f-40f6-b33c-6e7bcbcf5355",
     "date_posted": "2026-11-20",
     "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-10"
+  },
+  {
+    "company": "Nokia",
+    "role": "Embedded C/C++ Software Developer Co-op Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41311",
+    "date_posted": "2026-10-15",
+    "date_found": "2026-10-15",
     "status": "closed",
     "date_closed": "2026-12-10"
   },
