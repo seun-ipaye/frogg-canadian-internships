@@ -429,17 +429,6 @@
     "date_closed": null
   },
   {
-    "company": "Bank of Montreal",
-    "role": "Workforce Analyst Co-op Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Workforce-Analyst--Winter-2027--Co-op-Internship----8-Months_R260031954",
-    "date_posted": "2026-12-04",
-    "date_found": "2026-12-04",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Hammond Power Solutions",
     "role": "HRIS & Data Analytics Co-op",
     "location": "Guelph, ON, Canada",
@@ -3463,6 +3452,17 @@
     "date_found": "2026-10-28",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Bank of Montreal",
+    "role": "Workforce Analyst Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Workforce-Analyst--Winter-2027--Co-op-Internship----8-Months_R260031954",
+    "date_posted": "2026-12-04",
+    "date_found": "2026-12-04",
+    "status": "closed",
+    "date_closed": "2026-12-11"
   },
   {
     "company": "CIBC",
