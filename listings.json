@@ -363,17 +363,6 @@
     "date_closed": null
   },
   {
-    "company": "Motorola Solutions",
-    "role": "Software Engineer Co-op",
-    "location": "Gatineau, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169",
-    "date_posted": "2026-12-09",
-    "date_found": "2026-12-09",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Royal Bank of Canada",
     "role": "Data Analyst Intern - Personal Banking",
     "location": "Toronto, ON, Canada",
@@ -3355,17 +3344,6 @@
     "date_closed": null
   },
   {
-    "company": "Magna",
-    "role": "Junior Full Stack Developer Co-op",
-    "location": "Oakville, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Milton-Ontario-CA/Junior-Full-Stack-Developer-Coop_R00244793",
-    "date_posted": "2026-05-30",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Spaceium",
     "role": "Electrical Engineer Intern",
     "location": "Ottawa, ON, Canada",
@@ -3527,6 +3505,28 @@
     "link": "https://euna.bamboohr.com/careers/822/",
     "date_posted": "2026-11-19",
     "date_found": "2026-11-19",
+    "status": "closed",
+    "date_closed": "2026-12-11"
+  },
+  {
+    "company": "Magna",
+    "role": "Junior Full Stack Developer Co-op",
+    "location": "Oakville, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Milton-Ontario-CA/Junior-Full-Stack-Developer-Coop_R00244793",
+    "date_posted": "2026-05-30",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-11"
+  },
+  {
+    "company": "Motorola Solutions",
+    "role": "Software Engineer Co-op",
+    "location": "Gatineau, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169",
+    "date_posted": "2026-12-09",
+    "date_found": "2026-12-09",
     "status": "closed",
     "date_closed": "2026-12-11"
   },
