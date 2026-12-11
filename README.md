@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**318 open** · 416 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**322 open** · 417 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,8 +24,13 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| Alayacare | Fullstack Developer Intern | Montreal, QC, Canada | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) | 2026-12-11 | Summer 2027 |
 | Dana | Electrical Design and Embedded Software Engineer Intern | Boucherville, QC, Canada | [Apply](https://jobs.dana.com/job/Boucherville-Electrical-Design-and-Embedded-Software-Engineering-Intern-Queb-Canada/1444676400/?ats=successfactors) | 2026-12-11 | – |
 | Dana | Electrical Design and Embedded Software Intern | Boucherville, QC, Canada | [Apply](https://jobs.dana.com/job/Boucherville-Stagiaire-Design-%C3%89lectrique-et-Logiciel-embarqu%C3%A9-Qu%C3%A9b-Canada/1444676300/?ats=successfactors) | 2026-12-11 | – |
+| Huawei | Engineer Intern - AI Evaluation | Waterloo, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) | 2026-12-11 | – |
+| Huawei | Engineer Intern - GPU Performance | Waterloo, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance) | 2026-12-11 | – |
+| Huawei | Engineer Intern - Inference Runtime | Waterloo, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) | 2026-12-11 | – |
+| Huawei | Engineer Intern - ML Infrastructure | Waterloo, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) | 2026-12-11 | – |
 | Capital One | Data Analytics Engineering Intern - Summer 2027 | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1) | 2026-12-10 | Summer 2027 |
 | DFX5 | AI Engineer Intern | Toronto, ON, Canada | [Apply](https://dfx5hq.bamboohr.com/careers/67/) | 2026-12-10 | – |
 | DFX5 | AWS Developer Intern | Toronto, ON, Canada | [Apply](https://dfx5hq.bamboohr.com/careers/69/) | 2026-12-10 | – |
@@ -53,7 +58,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Amazon | Robotics Software Development Engineer Intern | Toronto, ON, Canada | [Apply](https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) | 2026-12-09 | – |
 | Marvell | Digital IC Design Intern Co-op - BS/MS | Ottawa, ON, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648) | 2026-12-09 | Summer 2027 |
 | Motorola Solutions | Software Engineer Co-op | Gatineau, QC, Canada | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169) | 2026-12-09 | – |
-| Multiverse Computing | Machine Learning Engineer Intern | Toronto, ON, Canada | [Apply](https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor) | 2026-12-09 | – |
 | Royal Bank of Canada | Data Analyst Intern - Personal Banking | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713) | 2026-12-09 | Summer 2027 |
 | World Mechanics | Fellow | Montreal, QC, Canada, Berkeley, CA | [Apply](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) | 2026-12-09 | – |
 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) | 2026-12-08 | Summer 2027 |
@@ -344,6 +348,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | CCLIM - Quantitative Equity | Quantitative Equity Alpha Research Intern | Vancouver, BC, Canada | [Apply](https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223842009) | 2026-04-21 | Winter 2027 |
 | Bank of Montreal | 🔒 Workforce Analyst Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-04 | Winter 2027 |
 | CIBC | 🔒 Payments Associate Intern - Master’s Student - Alternate Solutions Group | Toronto, ON, Canada | 🔒 Closed | 2026-12-04 | Summer 2027 |
+| Multiverse Computing | 🔒 Machine Learning Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-09 | – |
 | Blackberry | 🔒 Marketing AI & Automation Student Developer Intern | Waterloo, ON, Canada | 🔒 Closed | 2026-12-09 | Winter 2027 |
 | CAE | 🔒 Full Stack Developer Intern - Training Center Operations Experience | Montreal, QC, Canada | 🔒 Closed | 2026-10-06 | – |
 | Ciena | 🔒 Hardware Design and Verification Intern - PCBA | Ottawa, ON, Canada | 🔒 Closed | 2026-09-29 | Winter 2027 |

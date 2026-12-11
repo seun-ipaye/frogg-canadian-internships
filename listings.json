@@ -1,5 +1,16 @@
 [
   {
+    "company": "Alayacare",
+    "role": "Fullstack Developer Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Summer 2027",
+    "link": "https://alayacare.com/open-positions?gh_jid=8982651002",
+    "date_posted": "2026-12-11",
+    "date_found": "2026-12-11",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Dana",
     "role": "Electrical Design and Embedded Software Engineer Intern",
     "location": "Boucherville, QC, Canada",
@@ -16,6 +27,50 @@
     "location": "Boucherville, QC, Canada",
     "term": "Unspecified",
     "link": "https://jobs.dana.com/job/Boucherville-Stagiaire-Design-%C3%89lectrique-et-Logiciel-embarqu%C3%A9-Qu%C3%A9b-Canada/1444676300/?ats=successfactors",
+    "date_posted": "2026-12-11",
+    "date_found": "2026-12-11",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Huawei",
+    "role": "Engineer Intern - AI Evaluation",
+    "location": "Waterloo, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation",
+    "date_posted": "2026-12-11",
+    "date_found": "2026-12-11",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Huawei",
+    "role": "Engineer Intern - GPU Performance",
+    "location": "Waterloo, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance",
+    "date_posted": "2026-12-11",
+    "date_found": "2026-12-11",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Huawei",
+    "role": "Engineer Intern - Inference Runtime",
+    "location": "Waterloo, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime",
+    "date_posted": "2026-12-11",
+    "date_found": "2026-12-11",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Huawei",
+    "role": "Engineer Intern - ML Infrastructure",
+    "location": "Waterloo, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure",
     "date_posted": "2026-12-11",
     "date_found": "2026-12-11",
     "status": "open",
@@ -313,17 +368,6 @@
     "location": "Gatineau, QC, Canada",
     "term": "Unspecified",
     "link": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169",
-    "date_posted": "2026-12-09",
-    "date_found": "2026-12-09",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Multiverse Computing",
-    "role": "Machine Learning Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor",
     "date_posted": "2026-12-09",
     "date_found": "2026-12-09",
     "status": "open",
@@ -3516,6 +3560,17 @@
     "link": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549",
     "date_posted": "2026-12-04",
     "date_found": "2026-12-04",
+    "status": "closed",
+    "date_closed": "2026-12-11"
+  },
+  {
+    "company": "Multiverse Computing",
+    "role": "Machine Learning Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor",
+    "date_posted": "2026-12-09",
+    "date_found": "2026-12-09",
     "status": "closed",
     "date_closed": "2026-12-11"
   },
