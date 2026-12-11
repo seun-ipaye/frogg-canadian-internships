@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**318 open** · 421 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**317 open** · 422 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -113,7 +113,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | NVIDIA | AI and Quant Devtech Engineering Intern | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517) | 2026-11-25 | Summer 2027 |
 | NVIDIA | Finance AI Engineer Intern | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131) | 2026-11-25 | Summer 2027 |
 | NVIDIA | Product Management MBA Intern - GenAI Data Strategy | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) | 2026-11-25 | Summer 2027 |
-| Zynga | Technical Art Intern | Toronto, ON, Canada | [Apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004) | 2026-11-25 | – |
 | KPMG | Junior Risk Analyst Intern | Toronto, ON, Canada, Victoria, BC, Canada, Saskatoon, SK, Canada +11 more | [Apply](https://careers.kpmg.ca/jobs/38148?icims=1&lang=en-us) | 2026-11-24 | – |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10735) | 2026-11-24 | – |
 | Brave | Software Development Intern - Web3 Core | Remote in Canada | [Apply](https://job-boards.greenhouse.io/brave/jobs/8412532) | 2026-11-23 | – |
@@ -349,6 +348,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Multiverse Computing | 🔒 Machine Learning Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-09 | – |
 | NVIDIA | 🔒 ASIC Verification Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-19 | Summer 2027 |
 | Zynga | 🔒 Product Manager Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-25 | – |
+| Zynga | 🔒 Technical Art Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-25 | – |
 | Blackberry | 🔒 Marketing AI & Automation Student Developer Intern | Waterloo, ON, Canada | 🔒 Closed | 2026-12-09 | Winter 2027 |
 | CAE | 🔒 Full Stack Developer Intern - Training Center Operations Experience | Montreal, QC, Canada | 🔒 Closed | 2026-10-06 | – |
 | Ciena | 🔒 Hardware Design and Verification Intern - PCBA | Ottawa, ON, Canada | 🔒 Closed | 2026-09-29 | Winter 2027 |
