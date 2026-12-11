@@ -1210,17 +1210,6 @@
     "date_closed": null
   },
   {
-    "company": "EUNA Solutions",
-    "role": "Associate AI-Enablement Developer Co-op",
-    "location": "Oakville, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://euna.bamboohr.com/careers/822/",
-    "date_posted": "2026-11-19",
-    "date_found": "2026-11-19",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Georgian Partners Growth",
     "role": "Physical AI and Robotics Intern",
     "location": "Toronto, ON, Canada",
@@ -3560,6 +3549,17 @@
     "link": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549",
     "date_posted": "2026-12-04",
     "date_found": "2026-12-04",
+    "status": "closed",
+    "date_closed": "2026-12-11"
+  },
+  {
+    "company": "EUNA Solutions",
+    "role": "Associate AI-Enablement Developer Co-op",
+    "location": "Oakville, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://euna.bamboohr.com/careers/822/",
+    "date_posted": "2026-11-19",
+    "date_found": "2026-11-19",
     "status": "closed",
     "date_closed": "2026-12-11"
   },
