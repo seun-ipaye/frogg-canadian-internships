@@ -980,17 +980,6 @@
   },
   {
     "company": "Zynga",
-    "role": "Product Manager Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264895004",
-    "date_posted": "2026-11-25",
-    "date_found": "2026-11-30",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Zynga",
     "role": "Technical Art Intern",
     "location": "Toronto, ON, Canada",
     "term": "Unspecified",
@@ -2106,17 +2095,6 @@
     "location": "Toronto, ON, Canada",
     "term": "Winter 2027",
     "link": "https://boards.greenhouse.io/embed/job_app?token=8285180",
-    "date_posted": "2026-10-19",
-    "date_found": "2026-10-19",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "NVIDIA",
-    "role": "ASIC Verification Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982",
     "date_posted": "2026-10-19",
     "date_found": "2026-10-19",
     "status": "open",
@@ -3571,6 +3549,28 @@
     "link": "https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor",
     "date_posted": "2026-12-09",
     "date_found": "2026-12-09",
+    "status": "closed",
+    "date_closed": "2026-12-11"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "ASIC Verification Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982",
+    "date_posted": "2026-10-19",
+    "date_found": "2026-10-19",
+    "status": "closed",
+    "date_closed": "2026-12-11"
+  },
+  {
+    "company": "Zynga",
+    "role": "Product Manager Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264895004",
+    "date_posted": "2026-11-25",
+    "date_found": "2026-11-30",
     "status": "closed",
     "date_closed": "2026-12-11"
   },
