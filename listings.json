@@ -1430,17 +1430,6 @@
     "date_closed": null
   },
   {
-    "company": "Ciena",
-    "role": "Layout Design Co-op",
-    "location": "Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Layout-Design-Co-op--Winter-2027-_R032103",
-    "date_posted": "2026-11-11",
-    "date_found": "2026-11-11",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "NVIDIA",
     "role": "Performance Engineering Intern - Platform Performance and Power",
     "location": "Canada; Santa Clara, CA; United States",
@@ -3549,6 +3538,17 @@
     "link": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549",
     "date_posted": "2026-12-04",
     "date_found": "2026-12-04",
+    "status": "closed",
+    "date_closed": "2026-12-11"
+  },
+  {
+    "company": "Ciena",
+    "role": "Layout Design Co-op",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Layout-Design-Co-op--Winter-2027-_R032103",
+    "date_posted": "2026-11-11",
+    "date_found": "2026-11-11",
     "status": "closed",
     "date_closed": "2026-12-11"
   },
