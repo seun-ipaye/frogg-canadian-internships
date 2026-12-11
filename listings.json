@@ -440,17 +440,6 @@
     "date_closed": null
   },
   {
-    "company": "CIBC",
-    "role": "Payments Associate Intern - Master’s Student - Alternate Solutions Group",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549",
-    "date_posted": "2026-12-04",
-    "date_found": "2026-12-04",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Hammond Power Solutions",
     "role": "HRIS & Data Analytics Co-op",
     "location": "Guelph, ON, Canada",
@@ -3474,6 +3463,17 @@
     "date_found": "2026-10-28",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "CIBC",
+    "role": "Payments Associate Intern - Master’s Student - Alternate Solutions Group",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549",
+    "date_posted": "2026-12-04",
+    "date_found": "2026-12-04",
+    "status": "closed",
+    "date_closed": "2026-12-11"
   },
   {
     "company": "Blackberry",
