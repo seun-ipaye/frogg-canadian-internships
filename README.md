@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**316 open** · 424 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**317 open** · 425 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -32,6 +32,8 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | Engineer Intern - Inference Runtime | Waterloo, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) | 2026-12-11 | – |
 | Huawei | Engineer Intern - ML Infrastructure | Waterloo, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) | 2026-12-11 | – |
 | Mastercard | Software Engineer Intern | Toronto, ON, Canada | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) | 2026-12-11 | Summer 2027 |
+| University of Ottawa | Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA | Ottawa, ON, Canada | [Apply](https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657) | 2026-12-11 | – |
+| Asana | Software Engineer Intern | Vancouver, BC, Canada | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | 2026-12-10 | Summer 2027 |
 | Capital One | Data Analytics Engineering Intern - Summer 2027 | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1) | 2026-12-10 | Summer 2027 |
 | DFX5 | AI Engineer Intern | Toronto, ON, Canada | [Apply](https://dfx5hq.bamboohr.com/careers/67/) | 2026-12-10 | – |
 | DFX5 | AWS Developer Intern | Toronto, ON, Canada | [Apply](https://dfx5hq.bamboohr.com/careers/69/) | 2026-12-10 | – |
@@ -278,7 +280,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Tower Research Capital | Software Developer Intern | Montreal, QC, Canada | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8212179) | 2026-09-17 | Summer 2027 |
 | NVIDIA | Quantum and Chemistry Research Intern - Quantum and AI for Chemistry | Toronto, ON, Canada | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997) | 2026-09-16 | Summer 2027 |
 | DoorDash | Software Engineer Intern | Toronto, ON, Canada | [Apply](https://job-boards.greenhouse.io/doordashcanada/jobs/8170944) | 2026-09-15 | Summer 2027 |
-| Equitable Bank | Credit Risk Intern | Toronto, ON, Canada | [Apply](https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3/apply) | 2026-09-15 | Winter 2027 |
 | L3Harris Technologies | Full Stack Developer Co-op | Waterdown, Hamilton, ON, Canada | [Apply](https://jobs.l3harris.com/job/Niagara-on-the-Lake-Full-Stack-Developer-Co-op-1-ON/1430141300/?ats=successfactors) | 2026-09-15 | – |
 | Skyworks | RFIC Design Co-op | Ottawa, ON, Canada | [Apply](https://careers.skyworksinc.com/job/Ottawa-RFIC-Design-12-month-Co-op-%28May-'27-April-'28%29-ON-K2K-3G7/1430374900/?ats=successfactors) | 2026-09-15 | Summer 2027 |
 | BDO Canada | Full-Stack Developer Co-op Intern | Toronto, ON, Canada, Oakville, ON, Canada, Ottawa, ON, Canada | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Full-Stack-Developer--January-2027-_JR7057) | 2026-09-14 | Winter 2027 |
@@ -343,6 +344,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Bank of Montreal | 🔒 Workforce Analyst Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-04 | Winter 2027 |
 | CIBC | 🔒 Payments Associate Intern - Master’s Student - Alternate Solutions Group | Toronto, ON, Canada | 🔒 Closed | 2026-12-04 | Summer 2027 |
 | Ciena | 🔒 Layout Design Co-op | Ottawa, ON, Canada | 🔒 Closed | 2026-11-11 | Winter 2027 |
+| Equitable Bank | 🔒 Credit Risk Intern | Toronto, ON, Canada | 🔒 Closed | 2026-09-15 | Winter 2027 |
 | EUNA Solutions | 🔒 Associate AI-Enablement Developer Co-op | Oakville, ON, Canada | 🔒 Closed | 2026-11-19 | Winter 2027 |
 | Magna | 🔒 Junior Full Stack Developer Co-op | Oakville, ON, Canada | 🔒 Closed | 2026-05-30 | – |
 | Motorola Solutions | 🔒 Software Engineer Co-op | Gatineau, QC, Canada | 🔒 Closed | 2026-12-09 | – |

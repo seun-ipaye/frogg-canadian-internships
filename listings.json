@@ -88,6 +88,28 @@
     "date_closed": null
   },
   {
+    "company": "University of Ottawa",
+    "role": "Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA",
+    "location": "Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657",
+    "date_posted": "2026-12-11",
+    "date_found": "2026-12-11",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Asana",
+    "role": "Software Engineer Intern",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-11",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Capital One",
     "role": "Data Analytics Engineering Intern - Summer 2027",
     "location": "Toronto, ON, Canada",
@@ -2794,17 +2816,6 @@
     "date_closed": null
   },
   {
-    "company": "Equitable Bank",
-    "role": "Credit Risk Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3/apply",
-    "date_posted": "2026-09-15",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "L3Harris Technologies",
     "role": "Full Stack Developer Co-op",
     "location": "Waterdown, Hamilton, ON, Canada",
@@ -3505,6 +3516,17 @@
     "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Layout-Design-Co-op--Winter-2027-_R032103",
     "date_posted": "2026-11-11",
     "date_found": "2026-11-11",
+    "status": "closed",
+    "date_closed": "2026-12-11"
+  },
+  {
+    "company": "Equitable Bank",
+    "role": "Credit Risk Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3/apply",
+    "date_posted": "2026-09-15",
+    "date_found": "2026-10-05",
     "status": "closed",
     "date_closed": "2026-12-11"
   },
