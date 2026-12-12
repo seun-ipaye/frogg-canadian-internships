@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**321 open** · 425 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**320 open** · 426 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -170,7 +170,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | BiblioCommons | Junior Full-Stack Engineer Intern | Ontario, Canada | [Apply](https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72454) | 2026-11-05 | – |
 | BiblioCommons | Junior Full-Stack Engineer Intern | Ontario, Canada | [Apply](https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72456) | 2026-11-05 | – |
 | DataVisor | Software Engineer Intern | Remote in Canada | [Apply](https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/apply) | 2026-11-05 | Winter 2027 |
-| Equitable Bank | Product Management Intern - Digital Banking | Toronto, ON, Canada | [Apply](https://jobs.lever.co/eqbank/e4ed38f2-5de1-405f-a02d-c21f421bc7c1/apply) | 2026-11-05 | Winter 2027 |
 | Qualcomm | Driver and Tools Developer Intern - Telemetry Firmware | Markham, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721989047) | 2026-11-05 | Summer 2027 |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650) | 2026-11-05 | Summer 2027 |
 | NVIDIA | Deep Learning Scientist Intern - LLM, Multimodal and Agentic AI | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548) | 2026-11-04 | Summer 2027 |
@@ -349,6 +348,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | CIBC | 🔒 Payments Associate Intern - Master’s Student - Alternate Solutions Group | Toronto, ON, Canada | 🔒 Closed | 2026-12-04 | Summer 2027 |
 | Ciena | 🔒 Layout Design Co-op | Ottawa, ON, Canada | 🔒 Closed | 2026-11-11 | Winter 2027 |
 | Equitable Bank | 🔒 Credit Risk Intern | Toronto, ON, Canada | 🔒 Closed | 2026-09-15 | Winter 2027 |
+| Equitable Bank | 🔒 Product Management Intern - Digital Banking | Toronto, ON, Canada | 🔒 Closed | 2026-11-05 | Winter 2027 |
 | EUNA Solutions | 🔒 Associate AI-Enablement Developer Co-op | Oakville, ON, Canada | 🔒 Closed | 2026-11-19 | Winter 2027 |
 | Magna | 🔒 Junior Full Stack Developer Co-op | Oakville, ON, Canada | 🔒 Closed | 2026-05-30 | – |
 | Motorola Solutions | 🔒 Software Engineer Co-op | Gatineau, QC, Canada | 🔒 Closed | 2026-12-09 | – |
