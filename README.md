@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**339 open** · 385 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**347 open** · 385 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -107,6 +107,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Analysis Group | Data Science Intern | Montreal, QC, Canada | [Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job?mobile=true&needsRedirect=false) | 2026-12-03 | – |
 | Analysis Group | Senior Data Science Intern | Montreal, QC, Canada | [Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3290/job?mobile=true&needsRedirect=false) | 2026-12-03 | – |
 | Canadian Tire | Business Analyst Student Intern - Months | Mississauga, ON, Canada | [Apply](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743) | 2026-12-03 | Winter 2027 |
+| Give and Go | Data Analyst Intern | Etobicoke, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6745) | 2026-12-03 | – |
 | Huawei | Researcher Intern - Physical AI | Montreal, QC, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) | 2026-12-03 | – |
 | Manulife Financial | Business Intelligence Analyst Co-op | Waterloo, ON, Canada | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126) | 2026-12-03 | – |
 | NVIDIA | PhD Research Intern - User Simulation and Advanced Synthetic Data Generation | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933) | 2026-12-03 | Summer 2027 |
@@ -235,10 +236,17 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Hewlett Packard Enterprise | Software Development Intern - AI-Assisted Development | Saint-Laurent, Montreal, QC, Canada | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294-1) | 2026-10-21 | Summer 2027 |
 | NVIDIA | PhD Research Intern - AI for Climate and Weather Simulation | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2026949) | 2026-10-21 | Summer 2027 |
 | NVIDIA | Product Management MBA Intern - Gaming, Content Creation, And PC AI | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962) | 2026-10-21 | Summer 2027 |
+| Eclipse Automation | Automation Service Solutions Co-op | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220) | 2026-10-20 | – |
+| Eclipse Automation | Electrical Engineering Hardware Design Co-op | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4248) | 2026-10-20 | – |
+| Eclipse Automation | Software Design Co-op - Nuclear | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4245) | 2026-10-20 | – |
+| Eclipse Automation | Software Developer Co-op | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225) | 2026-10-20 | – |
 | Hitachi | AI Intern Supply Chain | Toronto, ON, Canada | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/AI-Intern--Supply-Chain--Winter-2027--12months-_R0145043) | 2026-10-20 | Winter 2027 |
 | Steel | Software Engineer Intern | Toronto, ON, Canada | [Apply](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application?embed=true) | 2026-10-20 | Summer 2027 |
 | Citco | Software Engineer Intern | Toronto, ON, Canada | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964) | 2026-10-19 | – |
+| Eclipse Automation | Hardware Design Co-op | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4201) | 2026-10-19 | – |
 | FanDuel | Product Co-op | Toronto, ON, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=8285180) | 2026-10-19 | Winter 2027 |
+| Eclipse Automation | Software Design Co-op - Nuclear | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199) | 2026-10-17 | – |
+| Eclipse Automation | Software Developer Co-op | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4184) | 2026-10-16 | – |
 | Moment Energy | Test Engineering Co-op | Surrey, BC, Canada | [Apply](https://job-boards.greenhouse.io/momentenergy/jobs/4455115009) | 2026-10-16 | – |
 | Qualcomm | Automotive Engineering Intern | Markham, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721615591) | 2026-10-16 | Summer 2027 |
 | SiTime | ASIC Digital Verification Engineer Co-op | Ottawa, ON, Canada | [Apply](https://job-boards.greenhouse.io/sitimecorporation/jobs/4452852009) | 2026-10-16 | Winter 2027 |

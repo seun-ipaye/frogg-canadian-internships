@@ -913,6 +913,17 @@
     "date_closed": null
   },
   {
+    "company": "Give and Go",
+    "role": "Data Analyst Intern",
+    "location": "Etobicoke, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6745",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Huawei",
     "role": "Researcher Intern - Physical AI",
     "location": "Montreal, QC, Canada",
@@ -2321,6 +2332,50 @@
     "date_closed": null
   },
   {
+    "company": "Eclipse Automation",
+    "role": "Automation Service Solutions Co-op",
+    "location": "Cambridge, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220",
+    "date_posted": "2026-10-20",
+    "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Eclipse Automation",
+    "role": "Electrical Engineering Hardware Design Co-op",
+    "location": "Cambridge, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4248",
+    "date_posted": "2026-10-20",
+    "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Eclipse Automation",
+    "role": "Software Design Co-op - Nuclear",
+    "location": "Cambridge, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4245",
+    "date_posted": "2026-10-20",
+    "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Eclipse Automation",
+    "role": "Software Developer Co-op",
+    "location": "Cambridge, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225",
+    "date_posted": "2026-10-20",
+    "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Hitachi",
     "role": "AI Intern Supply Chain",
     "location": "Toronto, ON, Canada",
@@ -2354,6 +2409,17 @@
     "date_closed": null
   },
   {
+    "company": "Eclipse Automation",
+    "role": "Hardware Design Co-op",
+    "location": "Cambridge, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4201",
+    "date_posted": "2026-10-19",
+    "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "FanDuel",
     "role": "Product Co-op",
     "location": "Toronto, ON, Canada",
@@ -2361,6 +2427,28 @@
     "link": "https://boards.greenhouse.io/embed/job_app?token=8285180",
     "date_posted": "2026-10-19",
     "date_found": "2026-10-19",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Eclipse Automation",
+    "role": "Software Design Co-op - Nuclear",
+    "location": "Cambridge, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199",
+    "date_posted": "2026-10-17",
+    "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Eclipse Automation",
+    "role": "Software Developer Co-op",
+    "location": "Cambridge, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4184",
+    "date_posted": "2026-10-16",
+    "date_found": "2026-12-14",
     "status": "open",
     "date_closed": null
   },
