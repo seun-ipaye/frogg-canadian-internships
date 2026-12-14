@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**345 open** · 390 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**353 open** · 391 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,8 +24,16 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| Capital One | Backend Software Engineer Intern - Customer Acquisitions App Experience | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) | 2026-12-14 | Summer 2027 |
+| Capital One | Backend Software Engineer Intern - Team BackToTheCRedit | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271) | 2026-12-14 | Summer 2027 |
+| Capital One | Full Stack Software Engineer Intern | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273) | 2026-12-14 | Summer 2027 |
+| Capital One | Full Stack Software Engineer Intern - Team Integrated Storefront | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) | 2026-12-14 | Summer 2027 |
+| Capital One | Full Stack Software Engineer Intern - Team Pickle | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269) | 2026-12-14 | Summer 2027 |
+| Capital One | Full Stack Software Engineer Intern - Team Sprout | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268) | 2026-12-14 | Summer 2027 |
 | City of Woodstock | GIS Co-op | Woodstock, ON, Canada | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) | 2026-12-14 | Summer 2027 |
 | Mastercard | Software Engineer Intern | Vancouver, BC, Canada | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620) | 2026-12-14 | Summer 2027 |
+| Orennia | Analytics Intern | Calgary, AB, Canada | [Apply](https://boards.greenhouse.io/orennia/jobs/5510007008) | 2026-12-14 | – |
+| ProCogia | Product Management Intern | Vancouver, BC, Canada | [Apply](https://procogia.com/about-us/careers/?gh_jid=5510009008) | 2026-12-14 | Winter 2027 |
 | Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) | 2026-12-14 | Summer 2027 |
 | Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1) | 2026-12-14 | Summer 2027 |
 | Royal Bank of Canada | AI Engineer Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) | 2026-12-14 | Summer 2027 |
@@ -54,6 +62,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Royal Bank of Canada | Wealth Management Data Analyst Intern | Toronto, ON, Canada, Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1) | 2026-12-14 | Summer 2027 |
 | Royal Bank of Canada | Wealth Management Intern - Technology/Developer | Toronto, ON, Canada, Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2) | 2026-12-14 | Summer 2027 |
 | Scotiabank | Analyst Intern Co-op - GWO | Toronto, ON, Canada | [Apply](https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608919017/?ats=successfactors) | 2026-12-14 | Fall 2027 |
+| Scotiabank | Canadian Banking – Technology & Analysis Co-op Intern | Toronto, ON, Canada | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors) | 2026-12-14 | Summer 2027 |
 | Scotiabank | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | [Apply](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) | 2026-12-14 | Summer 2027 |
 | Scotiabank | Wealth Management Data Analytics Internship/Co-op | Toronto, ON, Canada | [Apply](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors) | 2026-12-14 | Summer 2027 |
 | Alayacare | Fullstack Developer Intern | Montreal, QC, Canada | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) | 2026-12-11 | Summer 2027 |
@@ -65,7 +74,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | McGill University | IT Assistant C – Web Development Intern | Montreal, QC, Canada | [Apply](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Stewart-Biology-Bldg/IT-Assistant-C--Web-Development-Intern-_JR0000083960) | 2026-12-11 | Fall 2026 |
 | Royal Bank of Canada | Creditor Insurance Product Analyst Intern | Mississauga, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819) | 2026-12-11 | Summer 2027 |
 | Royal Bank of Canada | Data Analyst Intern - Commercial Banking | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011) | 2026-12-11 | Summer 2027 |
-| Royal Bank of Canada | Product Manager Intern - Product Delivery and Growth - Commercial Banking | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028) | 2026-12-11 | Summer 2027 |
 | University of Ottawa | Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA | Ottawa, ON, Canada | [Apply](https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657) | 2026-12-11 | – |
 | Asana | Software Engineer Intern | Vancouver, BC, Canada | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | 2026-12-10 | Summer 2027 |
 | Capital One | Data Analytics Engineering Intern - Summer 2027 | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1) | 2026-12-10 | Summer 2027 |
@@ -379,6 +387,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | ResponsiveAds | 🔒 Full-Stack Developer Intern - ResponsiveAds - Studio 4 | Vancouver, BC, Canada | 🔒 Closed | 2026-08-11 | Fall 2026 |
 | Royal Bank of Canada | 🔒 Data Analyst Intern - Personal Banking | Toronto, ON, Canada | 🔒 Closed | 2026-12-09 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Machine Learning Software Engineer Co-op | Toronto, ON, Canada, Vancouver, BC, Canada | 🔒 Closed | 2026-12-10 | Summer 2027 |
+| Royal Bank of Canada | 🔒 Product Manager Intern - Product Delivery and Growth - Commercial Banking | Toronto, ON, Canada | 🔒 Closed | 2026-12-11 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Software Developer Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-12-10 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Software Developer Co-op | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada +2 more | 🔒 Closed | 2026-12-10 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Technology & Operations Co-op - Technical Systems Analyst | Toronto, ON, Canada | 🔒 Closed | 2026-12-10 | Summer 2027 |
