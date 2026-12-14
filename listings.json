@@ -319,6 +319,39 @@
     "date_closed": null
   },
   {
+    "company": "Scotiabank",
+    "role": "Analyst Intern Co-op - GWO",
+    "location": "Toronto, ON, Canada",
+    "term": "Fall 2027",
+    "link": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-(12-Month)-Fall-2027-ON/608919017/?ats=successfactors",
+    "date_posted": "2026-12-14",
+    "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Scotiabank",
+    "role": "Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors",
+    "date_posted": "2026-12-14",
+    "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Scotiabank",
+    "role": "Wealth Management Data Analytics Internship/Co-op",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors",
+    "date_posted": "2026-12-14",
+    "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Alayacare",
     "role": "Fullstack Developer Intern",
     "location": "Montreal, QC, Canada",
@@ -1435,17 +1468,6 @@
     "location": "Ottawa, ON, Canada",
     "term": "Unspecified",
     "link": "https://huaweicanada.recruitee.com/o/intern-researcher-mathematical-foundations-of-differentiable-world-models",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Method",
-    "role": "Product Management Intern",
-    "location": "Remote in USA; Santa Clara, CA; Charlotte, NC; NYC; Remote in Canada",
-    "term": "Summer 2027",
-    "link": "https://job-boards.greenhouse.io/method/jobs/8207585003",
     "date_posted": "2026-11-20",
     "date_found": "2026-11-20",
     "status": "open",
@@ -3564,17 +3586,6 @@
     "date_closed": null
   },
   {
-    "company": "Orennia",
-    "role": "Analytics Intern",
-    "location": "Calgary, AB, Canada",
-    "term": "Fall 2026",
-    "link": "https://boards.greenhouse.io/orennia/jobs/5277706008",
-    "date_posted": "2026-07-07",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Aptiv",
     "role": "Engineer Intern",
     "location": "Kanata, Ottawa, ON, Canada; Kitchener, ON, Canada",
@@ -3846,6 +3857,28 @@
     "link": "https://job-boards.greenhouse.io/method/jobs/8208724003",
     "date_posted": "2026-11-20",
     "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-14"
+  },
+  {
+    "company": "Method",
+    "role": "Product Management Intern",
+    "location": "Remote in USA; Santa Clara, CA; Charlotte, NC; NYC; Remote in Canada",
+    "term": "Summer 2027",
+    "link": "https://job-boards.greenhouse.io/method/jobs/8207585003",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-14"
+  },
+  {
+    "company": "Orennia",
+    "role": "Analytics Intern",
+    "location": "Calgary, AB, Canada",
+    "term": "Fall 2026",
+    "link": "https://boards.greenhouse.io/orennia/jobs/5277706008",
+    "date_posted": "2026-07-07",
+    "date_found": "2026-10-05",
     "status": "closed",
     "date_closed": "2026-12-14"
   },
