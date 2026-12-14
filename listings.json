@@ -199,17 +199,6 @@
   },
   {
     "company": "Dana",
-    "role": "Electrical Design and Embedded Software Engineer Intern",
-    "location": "Boucherville, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://jobs.dana.com/job/Boucherville-Electrical-Design-and-Embedded-Software-Engineering-Intern-Queb-Canada/1444676400/?ats=successfactors",
-    "date_posted": "2026-12-11",
-    "date_found": "2026-12-11",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Dana",
     "role": "Electrical Design and Embedded Software Intern",
     "location": "Boucherville, QC, Canada",
     "term": "Unspecified",
@@ -3628,6 +3617,17 @@
     "date_found": "2026-10-28",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Dana",
+    "role": "Electrical Design and Embedded Software Engineer Intern",
+    "location": "Boucherville, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dana.com/job/Boucherville-Electrical-Design-and-Embedded-Software-Engineering-Intern-Queb-Canada/1444676400/?ats=successfactors",
+    "date_posted": "2026-12-11",
+    "date_found": "2026-12-11",
+    "status": "closed",
+    "date_closed": "2026-12-14"
   },
   {
     "company": "ResponsiveAds",
