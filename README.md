@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**347 open** · 388 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**345 open** · 390 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -195,7 +195,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Qualcomm | Driver and Tools Developer Intern - Telemetry Firmware | Markham, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721989047) | 2026-11-05 | Summer 2027 |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650) | 2026-11-05 | Summer 2027 |
 | NVIDIA | Deep Learning Scientist Intern - LLM, Multimodal and Agentic AI | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548) | 2026-11-04 | Summer 2027 |
-| NVIDIA | VLSI Timing Methodology Intern | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798) | 2026-11-04 | Summer 2027 |
 | Huawei | Researcher Computer Vision Intern | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-computer-vision-3) | 2026-11-03 | – |
 | Xanadu | Photonics Test Engineer Intern | Toronto, ON, Canada | [Apply](https://xanadu.careers.hibob.com/jobs/fa179125-845b-4a10-a648-75c1cc20bda4) | 2026-11-03 | – |
 | NVIDIA | Math Libraries Intern | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449) | 2026-11-02 | Summer 2027 |
@@ -357,7 +356,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | Researcher Intern - AI/ML Technology Insight and Planning | Vancouver, BC, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-aiml-technology-insight-and-planning) | 2026-06-15 | – |
 | Cadence Design Systems | Analog/Mixed-Signal IC Design Co-Op/Intern | Montreal, QC, Canada | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/MOUNT-ROYAL-Montreal/Analog-Mixed-Signal-IC-Design-Co-Op-Intern---Summer-2026----Stage-Co-Op-en-Conception-de-CI-Analogiques-Signal-Mixte--t--2026-_R53993-2) | 2026-06-13 | – |
 | Block | Applied Research Intern Co-op | Toronto, ON, Canada | [Apply](http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008) | 2026-06-09 | Fall 2026 |
-| TribalScale | Agile Software Engineer Co-op | Toronto, ON, Canada | [Apply](https://job-boards.greenhouse.io/tribalscale/jobs/4687337006) | 2026-06-09 | – |
 | Huawei | Engineer Intern - RL Post-Training for LLMs | Vancouver, BC, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-rl-post-training-for-llms) | 2026-06-08 | – |
 | Huawei | Intern Engineer - Game Engine System | Edmonton, AB, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-game-engine-system) | 2026-06-03 | – |
 | Spaceium | Electrical Engineer Intern | Ottawa, ON, Canada | [Apply](https://job-boards.greenhouse.io/spaceium/jobs/4258525009) | 2026-05-25 | – |
@@ -376,6 +374,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Dana | 🔒 Electrical Design and Embedded Software Intern | Boucherville, QC, Canada | 🔒 Closed | 2026-12-11 | – |
 | Method | 🔒 Engineering Resident Intern | Remote in USA, Santa Clara, CA, Charlotte, NC +2 more | 🔒 Closed | 2026-11-20 | – |
 | Method | 🔒 Product Management Intern | Remote in USA, Santa Clara, CA, Charlotte, NC +2 more | 🔒 Closed | 2026-11-20 | Summer 2027 |
+| NVIDIA | 🔒 VLSI Timing Methodology Intern | Canada, Santa Clara, CA, United States | 🔒 Closed | 2026-11-04 | Summer 2027 |
 | Orennia | 🔒 Analytics Intern | Calgary, AB, Canada | 🔒 Closed | 2026-07-07 | Fall 2026 |
 | ResponsiveAds | 🔒 Full-Stack Developer Intern - ResponsiveAds - Studio 4 | Vancouver, BC, Canada | 🔒 Closed | 2026-08-11 | Fall 2026 |
 | Royal Bank of Canada | 🔒 Data Analyst Intern - Personal Banking | Toronto, ON, Canada | 🔒 Closed | 2026-12-09 | Summer 2027 |
@@ -384,6 +383,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Royal Bank of Canada | 🔒 Software Developer Co-op | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada +2 more | 🔒 Closed | 2026-12-10 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Technology & Operations Co-op - Technical Systems Analyst | Toronto, ON, Canada | 🔒 Closed | 2026-12-10 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Technology & Operations Intern | Toronto, ON, Canada, Halifax Regional Municipality, NS, Canada | 🔒 Closed | 2026-12-10 | Summer 2027 |
+| TribalScale | 🔒 Agile Software Engineer Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-06-09 | – |
 | Bank of Montreal | 🔒 Workforce Analyst Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-04 | Winter 2027 |
 | CIBC | 🔒 Payments Associate Intern - Master’s Student - Alternate Solutions Group | Toronto, ON, Canada | 🔒 Closed | 2026-12-04 | Summer 2027 |
 | Ciena | 🔒 Layout Design Co-op | Ottawa, ON, Canada | 🔒 Closed | 2026-11-11 | Winter 2027 |
