@@ -1420,17 +1420,6 @@
   },
   {
     "company": "Method",
-    "role": "Engineering Resident Intern",
-    "location": "Remote in USA; Santa Clara, CA; Charlotte, NC; NYC; Remote in Canada",
-    "term": "Unspecified",
-    "link": "https://job-boards.greenhouse.io/method/jobs/8208724003",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Method",
     "role": "Product Management Intern",
     "location": "Remote in USA; Santa Clara, CA; Charlotte, NC; NYC; Remote in Canada",
     "term": "Summer 2027",
@@ -3747,6 +3736,17 @@
     "link": "https://jobs.dana.com/job/Boucherville-Stagiaire-Design-%C3%89lectrique-et-Logiciel-embarqu%C3%A9-Qu%C3%A9b-Canada/1444676300/?ats=successfactors",
     "date_posted": "2026-12-11",
     "date_found": "2026-12-11",
+    "status": "closed",
+    "date_closed": "2026-12-14"
+  },
+  {
+    "company": "Method",
+    "role": "Engineering Resident Intern",
+    "location": "Remote in USA; Santa Clara, CA; Charlotte, NC; NYC; Remote in Canada",
+    "term": "Unspecified",
+    "link": "https://job-boards.greenhouse.io/method/jobs/8208724003",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-20",
     "status": "closed",
     "date_closed": "2026-12-14"
   },
