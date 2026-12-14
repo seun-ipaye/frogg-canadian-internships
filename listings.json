@@ -375,17 +375,6 @@
   },
   {
     "company": "Royal Bank of Canada",
-    "role": "Technology & Operations Intern",
-    "location": "Toronto, ON, Canada; Halifax Regional Municipality, NS, Canada",
-    "term": "Summer 2027",
-    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764",
-    "date_posted": "2026-12-10",
-    "date_found": "2026-12-10",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Royal Bank of Canada",
     "role": "Wealth Management Data Analyst Intern",
     "location": "Toronto, ON, Canada; Vancouver, BC, Canada",
     "term": "Summer 2027",
@@ -3518,6 +3507,17 @@
     "date_found": "2026-10-28",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Technology & Operations Intern",
+    "location": "Toronto, ON, Canada; Halifax Regional Municipality, NS, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "closed",
+    "date_closed": "2026-12-14"
   },
   {
     "company": "Bank of Montreal",
