@@ -1815,17 +1815,6 @@
     "date_closed": null
   },
   {
-    "company": "Acumatica",
-    "role": "Developer Intern",
-    "location": "Montreal, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://jobs.smartrecruiters.com/Acumatica/744000159911799",
-    "date_posted": "2026-11-05",
-    "date_found": "2026-11-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "BiblioCommons",
     "role": "Junior Full-Stack Engineer Intern",
     "location": "Ontario, Canada",
@@ -3826,6 +3815,17 @@
     "date_found": "2026-10-28",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Acumatica",
+    "role": "Developer Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.smartrecruiters.com/Acumatica/744000159911799",
+    "date_posted": "2026-11-05",
+    "date_found": "2026-11-05",
+    "status": "closed",
+    "date_closed": "2026-12-14"
   },
   {
     "company": "Dana",
