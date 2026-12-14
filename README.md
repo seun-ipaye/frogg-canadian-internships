@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**320 open** · 384 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**320 open** · 375 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -719,12 +719,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Bank of Montreal | 🔒 Workforce Analyst Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-08-19 | Winter 2027 |
 | Ontario Securities Commission | 🔒 Economic Co-op - Market & Analysis | Toronto, ON, Canada | 🔒 Closed | 2026-10-30 | Winter 2027 |
 | WSP | 🔒 Environmental Innovation Intern | Sherbrooke, QC, Canada | 🔒 Closed | 2026-11-02 | – |
-| 1Password | 🔒 Product Management Intern - End User Experience | Remote in USA, Remote in Canada | 🔒 Closed | 2026-10-23 | Winter 2027 |
-| Bank of Montreal | 🔒 Technology Research Associate Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-06 | Winter 2027 |
-| CIBC | 🔒 Project Analyst Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-30 | Winter 2027 |
-| CIBC | 🔒 Project Analyst Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-30 | Winter 2027 |
-| Hootsuite | 🔒 Software Developer Co-op Intern | Toronto, ON, Canada, Vancouver, BC, Canada | 🔒 Closed | 2026-11-06 | Winter 2027 |
-| Investissement Québec | 🔒 Automation and Artificial Intelligence Intern | Montreal, QC, Canada | 🔒 Closed | 2026-11-10 | – |
-| Kinaxis | 🔒 Developer Intern - Back End Technologies | Ottawa, ON, Canada | 🔒 Closed | 2026-09-25 | Winter 2027 |
-| Kinaxis | 🔒 Intern Developer - Back End Technologies | Ottawa, ON, Canada | 🔒 Closed | 2026-10-02 | Winter 2027 |
-| Rivian and Volkswagen Group Technologies | 🔒 Mechatronics Lab Engineering Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-11-06 | Winter 2027 |
