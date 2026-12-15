@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**367 open** · 393 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**366 open** · 394 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -30,7 +30,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Celestica | Engineering AI Development Intern | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors) | 2026-12-15 | Winter 2027 |
 | Celestica | Engineering Data Analytics Intern | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors) | 2026-12-15 | Summer 2027 |
 | Celestica | Student Intern - Analytics Centre of Excellence | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors) | 2026-12-15 | Summer 2027 |
-| Celestica | Supply Chain Management Data Analyst Intern | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors) | 2026-12-15 | Summer 2027 |
 | Mackenzie Investments | Investment Management Intern - AI Fixed Income | Montreal, QC, Canada | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) | 2026-12-15 | Summer 2027 |
 | Capital One | Backend Software Engineer Intern - Customer Acquisitions App Experience | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) | 2026-12-14 | Summer 2027 |
 | Capital One | Backend Software Engineer Intern - Team BackToTheCRedit | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271) | 2026-12-14 | Summer 2027 |
@@ -391,6 +390,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Squarepoint Capital | Software Developer Intern | Montreal, QC, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=7905463) | 2026-05-07 | Fall 2026 |
 | Huawei | Intern Researcher - AI Foundation Model Training | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) | 2026-04-28 | – |
 | CCLIM - Quantitative Equity | Quantitative Equity Alpha Research Intern | Vancouver, BC, Canada | [Apply](https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223842009) | 2026-04-21 | Winter 2027 |
+| Celestica | 🔒 Supply Chain Management Data Analyst Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-15 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Data Analyst Intern - Commercial Banking | Toronto, ON, Canada | 🔒 Closed | 2026-12-11 | Summer 2027 |
 | Sun Life | 🔒 Associate Software Engineer | Waterloo, ON, Canada | 🔒 Closed | 2026-09-03 | – |
 | Acumatica | 🔒 Developer Intern | Montreal, QC, Canada | 🔒 Closed | 2026-11-05 | – |

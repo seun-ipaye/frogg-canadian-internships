@@ -66,17 +66,6 @@
     "date_closed": null
   },
   {
-    "company": "Celestica",
-    "role": "Supply Chain Management Data Analyst Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors",
-    "date_posted": "2026-12-15",
-    "date_found": "2026-12-14",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Mackenzie Investments",
     "role": "Investment Management Intern - AI Fixed Income",
     "location": "Montreal, QC, Canada",
@@ -4035,6 +4024,17 @@
     "date_found": "2026-10-28",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Celestica",
+    "role": "Supply Chain Management Data Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-15"
   },
   {
     "company": "Royal Bank of Canada",
