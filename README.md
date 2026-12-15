@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**364 open** · 393 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**365 open** · 393 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,6 +24,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| Canadian Strategic Missions | Engineering Intern | Waterloo, ON, Canada | [Apply](https://csmc.bamboohr.com/careers/66/) | 2026-12-15 | – |
 | Celestica | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | Ontario, Canada | [Apply](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) | 2026-12-15 | Summer 2027 |
 | Celestica | Engineering AI Development Intern | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors) | 2026-12-15 | Winter 2027 |
 | Celestica | Engineering Data Analytics Intern | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors) | 2026-12-15 | Summer 2027 |
