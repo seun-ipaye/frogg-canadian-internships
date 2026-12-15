@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**366 open** · 394 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**367 open** · 395 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -31,6 +31,8 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Celestica | Engineering Data Analytics Intern | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors) | 2026-12-15 | Summer 2027 |
 | Celestica | Student Intern - Analytics Centre of Excellence | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors) | 2026-12-15 | Summer 2027 |
 | Mackenzie Investments | Investment Management Intern - AI Fixed Income | Montreal, QC, Canada | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) | 2026-12-15 | Summer 2027 |
+| PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) | 2026-12-15 | Summer 2027 |
+| Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | Toronto, ON, Canada | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/?ats=successfactors) | 2026-12-15 | Summer 2027 |
 | Capital One | Backend Software Engineer Intern - Customer Acquisitions App Experience | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) | 2026-12-14 | Summer 2027 |
 | Capital One | Backend Software Engineer Intern - Team BackToTheCRedit | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271) | 2026-12-14 | Summer 2027 |
 | Capital One | Full Stack Software Engineer Intern | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273) | 2026-12-14 | Summer 2027 |
@@ -346,7 +348,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Lyft | Software Engineer Intern - Machine Learning | Toronto, ON, Canada | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) | 2026-09-11 | Summer 2027 |
 | Skyworks | Test Engineering Co-op | Ottawa, ON, Canada | [Apply](https://careers.skyworksinc.com/job/Ottawa-Test-Engineering-Co-op-ON-K2K-3G7/1428189300/?ats=successfactors) | 2026-09-09 | Winter 2027 |
 | Huawei | Researcher Intern - Multimodal AI & Interaction | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-multimodal-ai-interaction) | 2026-09-04 | – |
-| Atlassian | Software Engineer Intern | Burnaby, BC, Canada, Vancouver, BC, Canada, Richmond, BC, Canada | [Apply](https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job) | 2026-09-03 | Summer 2027 |
 | Stripe | Software Engineer Intern - Summer or Winter | Toronto, ON, Canada | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) | 2026-09-01 | Winter 2027 |
 | Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | Montreal, QC, Canada | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7608) | 2026-09-01 | Summer 2027 |
 | GIRO | Software Developer Intern - Algorithms and Operations Research | Montreal, QC, Canada | [Apply](https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel--Algorithmes-et-recherche-oprationnelle-_R-100000314) | 2026-08-31 | Winter 2027 |
@@ -390,6 +391,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Squarepoint Capital | Software Developer Intern | Montreal, QC, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=7905463) | 2026-05-07 | Fall 2026 |
 | Huawei | Intern Researcher - AI Foundation Model Training | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) | 2026-04-28 | – |
 | CCLIM - Quantitative Equity | Quantitative Equity Alpha Research Intern | Vancouver, BC, Canada | [Apply](https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223842009) | 2026-04-21 | Winter 2027 |
+| Atlassian | 🔒 Software Engineer Intern | Burnaby, BC, Canada, Vancouver, BC, Canada, Richmond, BC, Canada | 🔒 Closed | 2026-09-03 | Summer 2027 |
 | Celestica | 🔒 Supply Chain Management Data Analyst Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-15 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Data Analyst Intern - Commercial Banking | Toronto, ON, Canada | 🔒 Closed | 2026-12-11 | Summer 2027 |
 | Sun Life | 🔒 Associate Software Engineer | Waterloo, ON, Canada | 🔒 Closed | 2026-09-03 | – |

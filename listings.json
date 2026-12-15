@@ -77,6 +77,28 @@
     "date_closed": null
   },
   {
+    "company": "PricewaterhouseCoopers (PwC)",
+    "role": "Tax Technology Enabled Delivery Co-op - Non-Cpa",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-15",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Scotiabank",
+    "role": "GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-15",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Capital One",
     "role": "Backend Software Engineer Intern - Customer Acquisitions App Experience",
     "location": "Toronto, ON, Canada",
@@ -3542,17 +3564,6 @@
     "date_closed": null
   },
   {
-    "company": "Atlassian",
-    "role": "Software Engineer Intern",
-    "location": "Burnaby, BC, Canada; Vancouver, BC, Canada; Richmond, BC, Canada",
-    "term": "Summer 2027",
-    "link": "https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job",
-    "date_posted": "2026-09-03",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Stripe",
     "role": "Software Engineer Intern - Summer or Winter",
     "location": "Toronto, ON, Canada",
@@ -4024,6 +4035,17 @@
     "date_found": "2026-10-28",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Atlassian",
+    "role": "Software Engineer Intern",
+    "location": "Burnaby, BC, Canada; Vancouver, BC, Canada; Richmond, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job",
+    "date_posted": "2026-09-03",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-15"
   },
   {
     "company": "Celestica",
