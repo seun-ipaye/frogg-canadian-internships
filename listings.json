@@ -693,17 +693,6 @@
     "date_closed": null
   },
   {
-    "company": "Royal Bank of Canada",
-    "role": "Data Analyst Intern - Commercial Banking",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
-    "date_posted": "2026-12-11",
-    "date_found": "2026-12-11",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "University of Ottawa",
     "role": "Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA",
     "location": "Ottawa, ON, Canada",
@@ -4024,6 +4013,17 @@
     "date_found": "2026-10-28",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Data Analyst Intern - Commercial Banking",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
+    "date_posted": "2026-12-11",
+    "date_found": "2026-12-11",
+    "status": "closed",
+    "date_closed": "2026-12-15"
   },
   {
     "company": "Acumatica",
