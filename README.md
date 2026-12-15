@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**367 open** · 395 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**367 open** · 396 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -32,6 +32,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Celestica | Student Intern - Analytics Centre of Excellence | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors) | 2026-12-15 | Summer 2027 |
 | Mackenzie Investments | Investment Management Intern - AI Fixed Income | Montreal, QC, Canada | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) | 2026-12-15 | Summer 2027 |
 | PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) | 2026-12-15 | Summer 2027 |
+| Royal Bank of Canada | Procurement Analyst Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1) | 2026-12-15 | Summer 2027 |
 | Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | Toronto, ON, Canada | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/?ats=successfactors) | 2026-12-15 | Summer 2027 |
 | Capital One | Backend Software Engineer Intern - Customer Acquisitions App Experience | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) | 2026-12-14 | Summer 2027 |
 | Capital One | Backend Software Engineer Intern - Team BackToTheCRedit | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271) | 2026-12-14 | Summer 2027 |
@@ -244,7 +245,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Aptiv | Engineering Intern | Kanata, Ottawa, ON, Canada | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704367) | 2026-10-23 | – |
 | Boson Ai | MScAC Intern | Toronto, ON, Canada | [Apply](https://jobs.lever.co/bosonai/3b66f322-55eb-4c4b-9b36-028dfcdd85e9/apply) | 2026-10-23 | Summer 2027 |
 | Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | Vancouver, BC, Canada | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec/application?embed=true) | 2026-10-23 | Winter 2027 |
-| SOTI | Associate Product Manager Intern | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--May-2027---12-Months-_R10638) | 2026-10-23 | Winter 2027 |
 | SOTI | Associate Product Manager Intern | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-Connect---May-2027---12-Months-_R10615) | 2026-10-23 | Summer 2027 |
 | SOTI | Associate Product Manager Intern | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-XSight---May-2027---12-Months-_R10614) | 2026-10-23 | Summer 2027 |
 | TELUS Digital | Software Engineering Intern Co-op | Vancouver, BC, Canada | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true) | 2026-10-23 | Summer 2027 |
@@ -394,6 +394,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Atlassian | 🔒 Software Engineer Intern | Burnaby, BC, Canada, Vancouver, BC, Canada, Richmond, BC, Canada | 🔒 Closed | 2026-09-03 | Summer 2027 |
 | Celestica | 🔒 Supply Chain Management Data Analyst Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-15 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Data Analyst Intern - Commercial Banking | Toronto, ON, Canada | 🔒 Closed | 2026-12-11 | Summer 2027 |
+| SOTI | 🔒 Associate Product Manager Intern | Mississauga, ON, Canada | 🔒 Closed | 2026-10-23 | Winter 2027 |
 | Sun Life | 🔒 Associate Software Engineer | Waterloo, ON, Canada | 🔒 Closed | 2026-09-03 | – |
 | Acumatica | 🔒 Developer Intern | Montreal, QC, Canada | 🔒 Closed | 2026-11-05 | – |
 | Dana | 🔒 Electrical Design and Embedded Software Engineer Intern | Boucherville, QC, Canada | 🔒 Closed | 2026-12-11 | – |
