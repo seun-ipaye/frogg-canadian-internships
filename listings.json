@@ -3531,17 +3531,6 @@
     "date_closed": null
   },
   {
-    "company": "Sun Life",
-    "role": "Associate Software Engineer",
-    "location": "Waterloo, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
-    "date_posted": "2026-09-03",
-    "date_found": "2026-12-14",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Stripe",
     "role": "Software Engineer Intern - Summer or Winter",
     "location": "Toronto, ON, Canada",
@@ -4022,6 +4011,17 @@
     "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
     "date_posted": "2026-12-11",
     "date_found": "2026-12-11",
+    "status": "closed",
+    "date_closed": "2026-12-15"
+  },
+  {
+    "company": "Sun Life",
+    "role": "Associate Software Engineer",
+    "location": "Waterloo, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
+    "date_posted": "2026-09-03",
+    "date_found": "2026-12-14",
     "status": "closed",
     "date_closed": "2026-12-15"
   },
