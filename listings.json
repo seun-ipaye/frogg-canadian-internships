@@ -1,5 +1,16 @@
 [
   {
+    "company": "Acumatica",
+    "role": "Developer Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.smartrecruiters.com/Acumatica/744000167242234",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-15",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Canadian Strategic Missions",
     "role": "Engineering Intern",
     "location": "Waterloo, ON, Canada",
@@ -62,6 +73,17 @@
     "link": "https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors",
     "date_posted": "2026-12-15",
     "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Mackenzie Investments",
+    "role": "Investment Management Intern - AI Fixed Income",
+    "location": "Montreal, QC, Canada",
+    "term": "Summer 2027",
+    "link": "https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-15",
     "status": "open",
     "date_closed": null
   },
