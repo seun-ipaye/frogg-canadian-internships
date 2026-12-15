@@ -2695,17 +2695,6 @@
     "date_closed": null
   },
   {
-    "company": "Moment Energy",
-    "role": "Test Engineering Co-op",
-    "location": "Surrey, BC, Canada",
-    "term": "Unspecified",
-    "link": "https://job-boards.greenhouse.io/momentenergy/jobs/4455115009",
-    "date_posted": "2026-10-16",
-    "date_found": "2026-10-15",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Qualcomm",
     "role": "Automotive Engineering Intern",
     "location": "Markham, ON, Canada",
@@ -3488,17 +3477,6 @@
   },
   {
     "company": "Lyft",
-    "role": "Data Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
-    "date_posted": "2026-09-11",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Lyft",
     "role": "Data Science Intern - Algorithms",
     "location": "Toronto, ON, Canada",
     "term": "Summer 2027",
@@ -4092,6 +4070,17 @@
     "date_closed": "2026-12-14"
   },
   {
+    "company": "Lyft",
+    "role": "Data Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
+    "date_posted": "2026-09-11",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-14"
+  },
+  {
     "company": "Method",
     "role": "Engineering Resident Intern",
     "location": "Remote in USA; Santa Clara, CA; Charlotte, NC; NYC; Remote in Canada",
@@ -4110,6 +4099,17 @@
     "link": "https://job-boards.greenhouse.io/method/jobs/8207585003",
     "date_posted": "2026-11-20",
     "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-14"
+  },
+  {
+    "company": "Moment Energy",
+    "role": "Test Engineering Co-op",
+    "location": "Surrey, BC, Canada",
+    "term": "Unspecified",
+    "link": "https://job-boards.greenhouse.io/momentenergy/jobs/4455115009",
+    "date_posted": "2026-10-16",
+    "date_found": "2026-10-15",
     "status": "closed",
     "date_closed": "2026-12-14"
   },
