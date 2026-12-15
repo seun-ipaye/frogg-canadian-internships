@@ -246,7 +246,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Aptiv | Linux Engineer Intern | Kanata, Ottawa, ON, Canada | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Engineering-Intern_J000704371) | 2026-10-22 | – |
 | Aptiv | Linux Intern | Kanata, Ottawa, ON, Canada | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370) | 2026-10-22 | – |
 | Intel | Compiler Engineering Intern | Toronto, ON, Canada | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933) | 2026-10-22 | – |
-| Qualcomm | AI and DSP Applications Engineer Intern | Markham, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721686396) | 2026-10-22 | Summer 2027 |
 | Qualcomm | Applied AI Engineering Intern - Hardware Systems | Vancouver, BC, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721678733) | 2026-10-22 | Summer 2027 |
 | Qualcomm | Camera Design Implementation Intern | Vancouver, BC, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721678727) | 2026-10-22 | Summer 2027 |
 | Veeda AI | Software Engineering Intern | Toronto, ON, Canada | [Apply](https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb/application?embed=true) | 2026-10-22 | – |
@@ -310,6 +309,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Pinterest | Software Engineer Intern | Toronto, ON, Canada | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) | 2026-10-01 | – |
 | Stripe | Data Analyst Intern | Toronto, ON, Canada | [Apply](https://stripe.com/jobs/search?gh_jid=8194287) | 2026-10-01 | Winter 2027 |
 | Stripe | Data Scientist Intern | Toronto, ON, Canada | [Apply](https://stripe.com/jobs/search?gh_jid=8194285) | 2026-10-01 | – |
+| The Home Depot | AI Machine Learning Developer Intern | Toronto, ON, Canada | [Apply](https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010) | 2026-10-01 | Winter 2027 |
 | L3Harris Technologies | Manufacturing Engineering Co-op | Waterdown, Hamilton, ON, Canada | [Apply](https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Co-op-%28Waterdown,-CAN%29-ON-L9H-0C5/1435254600/?ats=successfactors) | 2026-09-30 | – |
 | Electronic Arts | AI Engineer Intern - AI Platform | Vancouver, BC, Canada | [Apply](https://jobs.ea.com/en_US/careers/JobDetail/AI-Engineer-Intern/216223) | 2026-09-29 | – |
 | Marvell | Signal Integrity Intern Co-op | Toronto, ON, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CA-ON---Toronto---TOR/Hardware-Validation-Intern--MS---2027-Co-Op_2603755) | 2026-09-28 | Fall 2027 |
@@ -394,6 +394,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Method | 🔒 Product Management Intern | Remote in USA, Santa Clara, CA, Charlotte, NC +2 more | 🔒 Closed | 2026-11-20 | Summer 2027 |
 | NVIDIA | 🔒 VLSI Timing Methodology Intern | Canada, Santa Clara, CA, United States | 🔒 Closed | 2026-11-04 | Summer 2027 |
 | Orennia | 🔒 Analytics Intern | Calgary, AB, Canada | 🔒 Closed | 2026-07-07 | Fall 2026 |
+| Qualcomm | 🔒 AI and DSP Applications Engineer Intern | Markham, ON, Canada | 🔒 Closed | 2026-10-22 | Summer 2027 |
 | ResponsiveAds | 🔒 Full-Stack Developer Intern - ResponsiveAds - Studio 4 | Vancouver, BC, Canada | 🔒 Closed | 2026-08-11 | Fall 2026 |
 | Royal Bank of Canada | 🔒 Data Analyst Intern - Personal Banking | Toronto, ON, Canada | 🔒 Closed | 2026-12-09 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Machine Learning Software Engineer Co-op | Toronto, ON, Canada, Vancouver, BC, Canada | 🔒 Closed | 2026-12-10 | Summer 2027 |
@@ -439,7 +440,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | NVIDIA | 🔒 Software Engineer Intern - Simulation Technology | Canada, Santa Clara, CA, United States | 🔒 Closed | 2026-11-25 | Summer 2027 |
 | Qualcomm | 🔒 Camera Systems Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-10-30 | Summer 2027 |
 | TD Bank | 🔒 Data Science Intern/Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-12-09 | Summer 2027 |
-| The Home Depot | 🔒 AI Machine Learning Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-01 | Winter 2027 |
 | TMX Group | 🔒 Analyst – Market Insights Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-29 | Winter 2027 |
 | TMX Group | 🔒 Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-02 | Winter 2027 |
 | Altera | 🔒 Embedded Solutions Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-24 | – |

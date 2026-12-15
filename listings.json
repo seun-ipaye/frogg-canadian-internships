@@ -2443,17 +2443,6 @@
   },
   {
     "company": "Qualcomm",
-    "role": "AI and DSP Applications Engineer Intern",
-    "location": "Markham, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://qualcomm.eightfold.ai/careers/job/446721686396",
-    "date_posted": "2026-10-22",
-    "date_found": "2026-10-22",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Qualcomm",
     "role": "Applied AI Engineering Intern - Hardware Systems",
     "location": "Vancouver, BC, Canada",
     "term": "Summer 2027",
@@ -3140,6 +3129,17 @@
     "location": "Toronto, ON, Canada",
     "term": "Unspecified",
     "link": "https://stripe.com/jobs/search?gh_jid=8194285",
+    "date_posted": "2026-10-01",
+    "date_found": "2026-10-05",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "The Home Depot",
+    "role": "AI Machine Learning Developer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
     "date_posted": "2026-10-01",
     "date_found": "2026-10-05",
     "status": "open",
@@ -4070,6 +4070,17 @@
     "date_closed": "2026-12-14"
   },
   {
+    "company": "Qualcomm",
+    "role": "AI and DSP Applications Engineer Intern",
+    "location": "Markham, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721686396",
+    "date_posted": "2026-10-22",
+    "date_found": "2026-10-22",
+    "status": "closed",
+    "date_closed": "2026-12-14"
+  },
+  {
     "company": "ResponsiveAds",
     "role": "Full-Stack Developer Intern - ResponsiveAds - Studio 4",
     "location": "Vancouver, BC, Canada",
@@ -4561,17 +4572,6 @@
     "link": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/TD-Terrace---160-Front-Street-West-Corporate-Toronto-Ontario/AI2-Data-Science-Intern-Co-op--SUMMER-2027-_R_1508772",
     "date_posted": "2026-12-09",
     "date_found": "2026-12-09",
-    "status": "closed",
-    "date_closed": "2026-12-09"
-  },
-  {
-    "company": "The Home Depot",
-    "role": "AI Machine Learning Developer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
-    "date_posted": "2026-10-01",
-    "date_found": "2026-10-05",
     "status": "closed",
     "date_closed": "2026-12-09"
   },
