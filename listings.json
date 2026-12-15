@@ -2068,17 +2068,6 @@
     "date_closed": null
   },
   {
-    "company": "Brave",
-    "role": "Software Engineer Intern",
-    "location": "Remote in Canada",
-    "term": "Fall 2026",
-    "link": "https://job-boards.greenhouse.io/brave/jobs/8360001",
-    "date_posted": "2026-11-06",
-    "date_found": "2026-11-06",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Qualcomm",
     "role": "Digital Design Engineer Intern - Interim Engineering Intern - Systems",
     "location": "Toronto, ON, Canada",
@@ -3147,17 +3136,6 @@
   },
   {
     "company": "Marvell",
-    "role": "Firmware Engineer Intern",
-    "location": "Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Firmware-Engineer-Intern---Winter-2027_2604738",
-    "date_posted": "2026-10-02",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Marvell",
     "role": "IC Validation Engineer Intern Co-op - BS/MS",
     "location": "Ottawa, ON, Canada",
     "term": "Unspecified",
@@ -4048,6 +4026,17 @@
     "date_closed": "2026-12-15"
   },
   {
+    "company": "Brave",
+    "role": "Software Engineer Intern",
+    "location": "Remote in Canada",
+    "term": "Fall 2026",
+    "link": "https://job-boards.greenhouse.io/brave/jobs/8360001",
+    "date_posted": "2026-11-06",
+    "date_found": "2026-11-06",
+    "status": "closed",
+    "date_closed": "2026-12-15"
+  },
+  {
     "company": "Celestica",
     "role": "Supply Chain Management Data Analyst Intern",
     "location": "Toronto, ON, Canada",
@@ -4055,6 +4044,17 @@
     "link": "https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors",
     "date_posted": "2026-12-15",
     "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-15"
+  },
+  {
+    "company": "Marvell",
+    "role": "Firmware Engineer Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Firmware-Engineer-Intern---Winter-2027_2604738",
+    "date_posted": "2026-10-02",
+    "date_found": "2026-10-05",
     "status": "closed",
     "date_closed": "2026-12-15"
   },
