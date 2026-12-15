@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**367 open** · 392 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**366 open** · 393 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -192,7 +192,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Microsoft | Research Intern - Model Foundations for Knowledge & Reasoning | Canada, Vancouver, BC, Canada | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557075474) | 2026-11-18 | – |
 | Qualcomm | GPU Compiler Development Intern - Interim Engineering Intern - HW | Markham, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446722198182) | 2026-11-18 | Summer 2027 |
 | Roblox | Software Engineer Intern - Engine | Vancouver, BC, Canada | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) | 2026-11-18 | Summer 2027 |
-| SSI | Software Developer Co-op | Victoria, BC, Canada | [Apply](https://ssicorporate.bamboohr.com/careers/101/) | 2026-11-18 | – |
 | Angel Host | AI Product Engineer Intern Co-op | Montreal, QC, Canada | [Apply](https://angelhost.bamboohr.com/careers/123/) | 2026-11-17 | Winter 2027 |
 | Birdseye Security Solutions | Software Developer Intern | Mississauga, ON, Canada | [Apply](https://birdseyeaccount.bamboohr.com/careers/286/) | 2026-11-17 | – |
 | Meta | Visiting Researcher Intern - AI Mentorship Program | Montreal, QC, Canada | [Apply](https://www.metacareers.com/jobs/1110284504699535) | 2026-11-17 | Fall 2027 |
@@ -409,6 +408,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Royal Bank of Canada | 🔒 Software Developer Co-op | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada +2 more | 🔒 Closed | 2026-12-10 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Technology & Operations Co-op - Technical Systems Analyst | Toronto, ON, Canada | 🔒 Closed | 2026-12-10 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Technology & Operations Intern | Toronto, ON, Canada, Halifax Regional Municipality, NS, Canada | 🔒 Closed | 2026-12-10 | Summer 2027 |
+| SSI | 🔒 Software Developer Co-op | Victoria, BC, Canada | 🔒 Closed | 2026-11-18 | – |
 | TribalScale | 🔒 Agile Software Engineer Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-06-09 | – |
 | Bank of Montreal | 🔒 Workforce Analyst Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-04 | Winter 2027 |
 | CIBC | 🔒 Payments Associate Intern - Master’s Student - Alternate Solutions Group | Toronto, ON, Canada | 🔒 Closed | 2026-12-04 | Summer 2027 |

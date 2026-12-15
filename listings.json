@@ -1848,17 +1848,6 @@
     "date_closed": null
   },
   {
-    "company": "SSI",
-    "role": "Software Developer Co-op",
-    "location": "Victoria, BC, Canada",
-    "term": "Unspecified",
-    "link": "https://ssicorporate.bamboohr.com/careers/101/",
-    "date_posted": "2026-11-18",
-    "date_found": "2026-11-18",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Angel Host",
     "role": "AI Product Engineer Intern Co-op",
     "location": "Montreal, QC, Canada",
@@ -4231,6 +4220,17 @@
     "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764",
     "date_posted": "2026-12-10",
     "date_found": "2026-12-10",
+    "status": "closed",
+    "date_closed": "2026-12-14"
+  },
+  {
+    "company": "SSI",
+    "role": "Software Developer Co-op",
+    "location": "Victoria, BC, Canada",
+    "term": "Unspecified",
+    "link": "https://ssicorporate.bamboohr.com/careers/101/",
+    "date_posted": "2026-11-18",
+    "date_found": "2026-11-18",
     "status": "closed",
     "date_closed": "2026-12-14"
   },
