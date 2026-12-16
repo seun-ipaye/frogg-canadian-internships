@@ -11,6 +11,17 @@
     "date_closed": null
   },
   {
+    "company": "Amii",
+    "role": "Machine Learning Resident",
+    "location": "Edmonton, AB, Canada",
+    "term": "Unspecified",
+    "link": "https://amii.bamboohr.com/careers/258/",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-15",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Canadian Strategic Missions",
     "role": "Engineering Intern",
     "location": "Waterloo, ON, Canada",
@@ -71,6 +82,17 @@
     "location": "Montreal, QC, Canada",
     "term": "Summer 2027",
     "link": "https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-15",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Applied Physics ML Research Intern - Summer 2027",
+    "location": "Canada; Santa Clara, CA; United States",
+    "term": "Summer 2027",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239",
     "date_posted": "2026-12-15",
     "date_found": "2026-12-15",
     "status": "open",
@@ -3604,6 +3626,17 @@
     "link": "https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4383943009",
     "date_posted": "2026-08-26",
     "date_found": "2026-10-28",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Elk Valley Resources",
+    "role": "Geographic Information Systems Co-op",
+    "location": "Calgary, AB, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896/apply",
+    "date_posted": "2026-08-26",
+    "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
   },
