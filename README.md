@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**362 open** · 403 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**364 open** · 402 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,6 +24,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| Synopsys | AI Engineering Intern | Mississauga, ON, Canada | [Apply](https://synopsys.avature.net/careers/JobDetail/20043) | 2026-12-16 | Summer 2027 |
 | Acumatica | Developer Intern | Montreal, QC, Canada | [Apply](https://jobs.smartrecruiters.com/Acumatica/744000167242234) | 2026-12-15 | Winter 2027 |
 | Amii | Machine Learning Resident | Edmonton, AB, Canada | [Apply](https://amii.bamboohr.com/careers/258/) | 2026-12-15 | – |
 | Canadian Strategic Missions | Engineering Intern | Waterloo, ON, Canada | [Apply](https://csmc.bamboohr.com/careers/66/) | 2026-12-15 | – |
@@ -123,6 +124,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | RBC | 2027 Capital Markets, Global Investment Banking Summer Associate (MBA, Co-op) | Toronto, Ontario, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--Global-Investment-Banking-Summer-Associate--MBA--Co-op-_R-0000194315) | 2026-12-08 | – |
 | Validus Risk Management | Macro Strategies Intern Co-op | Toronto, ON, Canada | [Apply](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) | 2026-12-08 | Winter 2027 |
 | Cboe | Data Analyst Co-op Intern - Equities Execution Consulting | Toronto, ON, Canada | [Apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) | 2026-12-07 | Winter 2027 |
+| GE Aerospace | Information Technology Intern | Bromont, QC, Canada | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-Informatique_R5044222-1) | 2026-12-07 | – |
 | Huawei | Researcher Intern - Embodied AI | Montreal, QC, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4) | 2026-12-07 | – |
 | NVIDIA | Product Management MBA Intern | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | 2026-12-07 | Summer 2027 |
 | Proofpoint | Software Engineer Intern | Toronto, ON, Canada, Pittsburgh, PA, Draper, UT | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) | 2026-12-07 | Summer 2027 |
@@ -451,7 +453,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | NVIDIA | 🔒 Developer Technology Intern | Canada, Santa Clara, CA, United States | 🔒 Closed | 2026-11-25 | Summer 2027 |
 | Zynga | 🔒 Product Management Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-25 | – |
 | Ciena | 🔒 Automation Engineer – Global Technical Support Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-11-27 | Winter 2027 |
-| GE Aerospace | 🔒 Information Technology Intern | Bromont, QC, Canada | 🔒 Closed | 2026-12-07 | – |
 | Meridian Credit Union | 🔒 Data and Artificial Intelligence Student Intern | Etobicoke, ON, Canada, St. Catharines, ON, Canada | 🔒 Closed | 2026-11-20 | – |
 | Nuclear Promise X | 🔒 Software Developer Intern - Digital Transformation | Canada | 🔒 Closed | 2026-05-19 | Fall 2026 |
 | NVIDIA | 🔒 Software Engineer Intern - Simulation Technology | Canada, Santa Clara, CA, United States | 🔒 Closed | 2026-11-25 | Summer 2027 |

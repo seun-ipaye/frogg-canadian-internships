@@ -1,5 +1,16 @@
 [
   {
+    "company": "Synopsys",
+    "role": "AI Engineering Intern",
+    "location": "Mississauga, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://synopsys.avature.net/careers/JobDetail/20043",
+    "date_posted": "2026-12-16",
+    "date_found": "2026-12-16",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Acumatica",
     "role": "Developer Intern",
     "location": "Montreal, QC, Canada",
@@ -1083,6 +1094,17 @@
     "location": "Toronto, ON, Canada",
     "term": "Winter 2027",
     "link": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895",
+    "date_posted": "2026-12-07",
+    "date_found": "2026-12-07",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "GE Aerospace",
+    "role": "Information Technology Intern",
+    "location": "Bromont, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-Informatique_R5044222-1",
     "date_posted": "2026-12-07",
     "date_found": "2026-12-07",
     "status": "open",
@@ -4693,17 +4715,6 @@
     "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186",
     "date_posted": "2026-11-27",
     "date_found": "2026-11-27",
-    "status": "closed",
-    "date_closed": "2026-12-09"
-  },
-  {
-    "company": "GE Aerospace",
-    "role": "Information Technology Intern",
-    "location": "Bromont, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-Informatique_R5044222-1",
-    "date_posted": "2026-12-07",
-    "date_found": "2026-12-07",
     "status": "closed",
     "date_closed": "2026-12-09"
   },
