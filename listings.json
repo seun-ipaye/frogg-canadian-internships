@@ -2629,17 +2629,6 @@
     "date_closed": null
   },
   {
-    "company": "Hitachi",
-    "role": "AI Intern Supply Chain",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/AI-Intern--Supply-Chain--Winter-2027--12months-_R0145043",
-    "date_posted": "2026-10-20",
-    "date_found": "2026-10-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Steel",
     "role": "Software Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -3410,6 +3399,17 @@
     "date_closed": null
   },
   {
+    "company": "L3Harris Technologies",
+    "role": "Software Engineering Co-op",
+    "location": "Waterdown, Hamilton, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.l3harris.com/job/Waterdown-Software-Engineering-Co-Op-(Waterdown,-CAN)-ON-L9H-0C5/1430130200/?ats=successfactors",
+    "date_posted": "2026-09-15",
+    "date_found": "2026-10-05",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Skyworks",
     "role": "RFIC Design Co-op",
     "location": "Ottawa, ON, Canada",
@@ -4044,6 +4044,17 @@
     "link": "https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors",
     "date_posted": "2026-12-15",
     "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-15"
+  },
+  {
+    "company": "Hitachi",
+    "role": "AI Intern Supply Chain",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/AI-Intern--Supply-Chain--Winter-2027--12months-_R0145043",
+    "date_posted": "2026-10-20",
+    "date_found": "2026-10-20",
     "status": "closed",
     "date_closed": "2026-12-15"
   },
