@@ -1672,17 +1672,6 @@
     "date_closed": null
   },
   {
-    "company": "SOTI",
-    "role": "Software Developer Intern",
-    "location": "Mississauga, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027-12-Months-_R10703-2",
-    "date_posted": "2026-11-23",
-    "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Amii",
     "role": "Machine Learning Resident",
     "location": "Edmonton, AB, Canada",
@@ -4046,6 +4035,17 @@
     "date_found": "2026-10-28",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "SOTI",
+    "role": "Software Developer Intern",
+    "location": "Mississauga, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027-12-Months-_R10703-2",
+    "date_posted": "2026-11-23",
+    "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-12-16"
   },
   {
     "company": "Atlassian",
