@@ -3245,17 +3245,6 @@
     "date_closed": null
   },
   {
-    "company": "Multimatic",
-    "role": "Application Engineering Co-op",
-    "location": "East Gwillimbury, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://multimatic.wd10.myworkdayjobs.com/MMEC/job/East-Gwillimbury-Ontario/Application-Engineering-Co-op_JR103259",
-    "date_posted": "2026-09-21",
-    "date_found": "2026-11-12",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Amazon",
     "role": "Software Development Engineer Intern - Summer 2027",
     "location": "Vancouver, BC, Canada",
@@ -4033,6 +4022,17 @@
     "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370",
     "date_posted": "2026-10-22",
     "date_found": "2026-10-22",
+    "status": "closed",
+    "date_closed": "2026-12-16"
+  },
+  {
+    "company": "Multimatic",
+    "role": "Application Engineering Co-op",
+    "location": "East Gwillimbury, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://multimatic.wd10.myworkdayjobs.com/MMEC/job/East-Gwillimbury-Ontario/Application-Engineering-Co-op_JR103259",
+    "date_posted": "2026-09-21",
+    "date_found": "2026-11-12",
     "status": "closed",
     "date_closed": "2026-12-16"
   },
