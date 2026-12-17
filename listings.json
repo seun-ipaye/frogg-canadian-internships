@@ -3201,17 +3201,6 @@
     "date_closed": null
   },
   {
-    "company": "FanDuel",
-    "role": "Product Co-op",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://boards.greenhouse.io/embed/job_app?token=8285180",
-    "date_posted": "2026-10-19",
-    "date_found": "2026-10-19",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Eclipse Automation",
     "role": "Software Design Co-op - Nuclear",
     "location": "Cambridge, ON, Canada",
@@ -4572,6 +4561,17 @@
     "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370",
     "date_posted": "2026-10-22",
     "date_found": "2026-10-22",
+    "status": "closed",
+    "date_closed": "2026-12-16"
+  },
+  {
+    "company": "FanDuel",
+    "role": "Product Co-op",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://boards.greenhouse.io/embed/job_app?token=8285180",
+    "date_posted": "2026-10-19",
+    "date_found": "2026-10-19",
     "status": "closed",
     "date_closed": "2026-12-16"
   },
