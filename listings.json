@@ -1,5 +1,16 @@
 [
   {
+    "company": "FanDuel",
+    "role": "Research & Insights Co-op",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://boards.greenhouse.io/embed/job_app?token=8496320",
+    "date_posted": "2026-12-16",
+    "date_found": "2026-12-16",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Intel",
     "role": "High Speed Serdes Post-Silicon Validation PEY Intern",
     "location": "Toronto, ON, Canada",
@@ -49,6 +60,17 @@
     "location": "Toronto, ON, Canada",
     "term": "Summer 2027",
     "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Insurance--Summer-Data-Analyst--4-months-_R-0000195187",
+    "date_posted": "2026-12-16",
+    "date_found": "2026-12-16",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Summer Markets Data Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326",
     "date_posted": "2026-12-16",
     "date_found": "2026-12-16",
     "status": "open",
@@ -1734,17 +1756,6 @@
     "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
     "date_posted": "2026-12-04",
     "date_found": "2026-12-04",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "4AG Robotics",
-    "role": "Multidisciplinary Data Analyst Co-op",
-    "location": "British Columbia, Canada; Salmon Arm, BC, Canada",
-    "term": "Winter 2027",
-    "link": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
-    "date_posted": "2026-12-03",
-    "date_found": "2026-12-03",
     "status": "open",
     "date_closed": null
   },
@@ -3465,17 +3476,6 @@
     "date_closed": null
   },
   {
-    "company": "Magnet Forensics",
-    "role": "Software Developer Co-op",
-    "location": "Ontario, Canada; Waterloo, ON, Canada; Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52/apply",
-    "date_posted": "2026-10-10",
-    "date_found": "2026-10-09",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Workday",
     "role": "Machine Learning Engineer Intern",
     "location": "Toronto, ON, Canada; Vancouver, BC, Canada",
@@ -4510,6 +4510,17 @@
     "date_closed": null
   },
   {
+    "company": "4AG Robotics",
+    "role": "Multidisciplinary Data Analyst Co-op",
+    "location": "British Columbia, Canada; Salmon Arm, BC, Canada",
+    "term": "Winter 2027",
+    "link": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
+    "status": "closed",
+    "date_closed": "2026-12-16"
+  },
+  {
     "company": "Aptiv",
     "role": "Cloud Engineer Intern",
     "location": "Kanata, Ottawa, ON, Canada",
@@ -4550,6 +4561,17 @@
     "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370",
     "date_posted": "2026-10-22",
     "date_found": "2026-10-22",
+    "status": "closed",
+    "date_closed": "2026-12-16"
+  },
+  {
+    "company": "Magnet Forensics",
+    "role": "Software Developer Co-op",
+    "location": "Ontario, Canada; Waterloo, ON, Canada; Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52/apply",
+    "date_posted": "2026-10-10",
+    "date_found": "2026-10-09",
     "status": "closed",
     "date_closed": "2026-12-16"
   },
