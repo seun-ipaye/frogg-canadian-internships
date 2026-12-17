@@ -1,5 +1,16 @@
 [
   {
+    "company": "Bank of Montreal",
+    "role": "Global Markets Analyst Intern - Quantitative",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-16",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "FanDuel",
     "role": "Research & Insights Co-op",
     "location": "Toronto, ON, Canada",
@@ -27,6 +38,17 @@
     "location": "Ontario, Canada",
     "term": "Summer 2027",
     "link": "https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false",
+    "date_posted": "2026-12-16",
+    "date_found": "2026-12-16",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "NVIDIA",
+    "role": "PhD Research Intern - Agentic Cybersecurity",
+    "location": "Canada; Santa Clara, CA; United States",
+    "term": "Summer 2027",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797",
     "date_posted": "2026-12-16",
     "date_found": "2026-12-16",
     "status": "open",
@@ -2949,17 +2971,6 @@
   },
   {
     "company": "Aptiv",
-    "role": "Cloud Software Engineer Intern",
-    "location": "Kanata, Ottawa, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704366",
-    "date_posted": "2026-10-23",
-    "date_found": "2026-10-24",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Aptiv",
     "role": "Engineering Intern",
     "location": "Kanata, Ottawa, ON, Canada",
     "term": "Unspecified",
@@ -4539,6 +4550,17 @@
     "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704376",
     "date_posted": "2026-10-12",
     "date_found": "2026-10-12",
+    "status": "closed",
+    "date_closed": "2026-12-16"
+  },
+  {
+    "company": "Aptiv",
+    "role": "Cloud Software Engineer Intern",
+    "location": "Kanata, Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704366",
+    "date_posted": "2026-10-23",
+    "date_found": "2026-10-24",
     "status": "closed",
     "date_closed": "2026-12-16"
   },
