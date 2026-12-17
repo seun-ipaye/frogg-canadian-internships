@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**418 open** · 351 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**418 open** · 352 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -150,7 +150,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | McGill University | IT Assistant C – Web Development Intern | Montreal, QC, Canada | [Apply](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Stewart-Biology-Bldg/IT-Assistant-C--Web-Development-Intern-_JR0000083960) | 2026-12-11 | Fall 2026 |
 | Royal Bank of Canada | Creditor Insurance Product Analyst Intern | Mississauga, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819) | 2026-12-11 | Summer 2027 |
 | University of Ottawa | Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA | Ottawa, ON, Canada | [Apply](https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657) | 2026-12-11 | – |
-| Asana | Software Engineer Intern | Vancouver, BC, Canada | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | 2026-12-10 | Summer 2027 |
 | Capital One | Data Analytics Engineering Intern - Summer 2027 | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1) | 2026-12-10 | Summer 2027 |
 | DFX5 | AI Engineer Intern | Toronto, ON, Canada | [Apply](https://dfx5hq.bamboohr.com/careers/67/) | 2026-12-10 | – |
 | DFX5 | AWS Developer Intern | Toronto, ON, Canada | [Apply](https://dfx5hq.bamboohr.com/careers/69/) | 2026-12-10 | – |
@@ -415,6 +414,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | NVIDIA | Software Engineering Intern | Canada, Santa Clara, CA | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | 2026-08-19 | Summer 2027 |
 | Skyworks | Radio Frequency Integrated Circuit Design Co-op | Ottawa, ON, Canada | [Apply](https://careers.skyworksinc.com/job/Ottawa-RFIC-Design-Co-Op-%28May-2027-April-2028%29-ON-K2K-3G7/1421212400/?ats=successfactors) | 2026-08-19 | Summer 2027 |
 | Spaceium | Electrical Intern | Ottawa, ON, Canada | [Apply](https://job-boards.greenhouse.io/spaceium/jobs/4368438009) | 2026-08-13 | – |
+| Epic Games | Machine Learning Intern | Canada, United Kingdom, United States | [Apply](https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004) | 2026-08-07 | Summer 2027 |
 | Epic Games | Machine Learning Intern - Special Projects - Epic Research Group | Montreal, QC, Canada | [Apply](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) | 2026-08-07 | Winter 2027 |
 | Yotta Labs | Research Engineer Intern - AI Systems | Remote in USA, Remote in Canada | [Apply](https://jobs.ashbyhq.com/yotta/09821a51-fbe6-42a7-a566-0d2b5d40fae3/application?embed=true) | 2026-08-02 | Fall 2026 |
 | InstaLILY | Software Engineer 1 Co-op | Toronto, ON, Canada | [Apply](https://job-boards.greenhouse.io/instalilyai/jobs/4342089009) | 2026-07-31 | Fall 2026 |
@@ -443,6 +443,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | Intern Researcher - AI Foundation Model Training | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) | 2026-04-28 | – |
 | CCLIM - Quantitative Equity | Quantitative Equity Alpha Research Intern | Vancouver, BC, Canada | [Apply](https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223842009) | 2026-04-21 | Winter 2027 |
 | Aptiv | 🔒 Cloud Engineer Intern | Kanata, Ottawa, ON, Canada | 🔒 Closed | 2026-10-12 | – |
+| Asana | 🔒 Software Engineer Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-12-10 | Summer 2027 |
 | Canadian Tire | 🔒 Business Analyst Student Intern - Months | Mississauga, ON, Canada | 🔒 Closed | 2026-12-03 | Winter 2027 |
 | 4AG Robotics | 🔒 Multidisciplinary Data Analyst Co-op | British Columbia, Canada, Salmon Arm, BC, Canada | 🔒 Closed | 2026-12-03 | Winter 2027 |
 | Aptiv | 🔒 Cloud Engineer Intern | Kanata, Ottawa, ON, Canada | 🔒 Closed | 2026-10-12 | – |

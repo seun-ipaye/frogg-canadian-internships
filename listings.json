@@ -1386,17 +1386,6 @@
     "date_closed": null
   },
   {
-    "company": "Asana",
-    "role": "Software Engineer Intern",
-    "location": "Vancouver, BC, Canada",
-    "term": "Summer 2027",
-    "link": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
-    "date_posted": "2026-12-10",
-    "date_found": "2026-12-11",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Capital One",
     "role": "Data Analytics Engineering Intern - Summer 2027",
     "location": "Toronto, ON, Canada",
@@ -4302,6 +4291,17 @@
   },
   {
     "company": "Epic Games",
+    "role": "Machine Learning Intern",
+    "location": "Canada; United Kingdom; United States",
+    "term": "Summer 2027",
+    "link": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
+    "date_posted": "2026-08-07",
+    "date_found": "2026-10-05",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Epic Games",
     "role": "Machine Learning Intern - Special Projects - Epic Research Group",
     "location": "Montreal, QC, Canada",
     "term": "Winter 2027",
@@ -4605,6 +4605,17 @@
     "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383",
     "date_posted": "2026-10-12",
     "date_found": "2026-10-12",
+    "status": "closed",
+    "date_closed": "2026-12-17"
+  },
+  {
+    "company": "Asana",
+    "role": "Software Engineer Intern",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-11",
     "status": "closed",
     "date_closed": "2026-12-17"
   },
