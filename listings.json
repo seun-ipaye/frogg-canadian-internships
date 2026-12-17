@@ -1,16 +1,5 @@
 [
   {
-    "company": "Bank of Montreal",
-    "role": "Global Markets Analyst Intern - Quantitative",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168",
-    "date_posted": "2026-12-17",
-    "date_found": "2026-12-16",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Canada Rocket Company",
     "role": "Avionics Intern - Avionics",
     "location": "Toronto, ON, Canada",
@@ -60,6 +49,28 @@
     "location": "Toronto, ON, Canada",
     "term": "Unspecified",
     "link": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-17",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "McGill University",
+    "role": "Back-End Research Assistant Intern",
+    "location": "Québec City, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Back-End-Student-RA_JR0000084350",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-17",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "McGill University",
+    "role": "Front-End Developer Intern",
+    "location": "Québec City, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Front-End-Student-RA_JR0000084345",
     "date_posted": "2026-12-17",
     "date_found": "2026-12-17",
     "status": "open",
@@ -4671,6 +4682,17 @@
     "link": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
     "date_posted": "2026-12-10",
     "date_found": "2026-12-11",
+    "status": "closed",
+    "date_closed": "2026-12-17"
+  },
+  {
+    "company": "Bank of Montreal",
+    "role": "Global Markets Analyst Intern - Quantitative",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-16",
     "status": "closed",
     "date_closed": "2026-12-17"
   },
