@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**406 open** · 413 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**406 open** · 349 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -779,67 +779,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Solink | 🔒 Software Engineer Co-op - Apps | Ottawa, ON, Canada | 🔒 Closed | 2026-10-05 | Winter 2027 |
 | TMX Group | 🔒 Analyst Model Validation Intern | Montreal, QC, Canada | 🔒 Closed | 2026-10-27 | Winter 2027 |
 | Varian | 🔒 Software Developer Co-op | Winnipeg, MB, Canada | 🔒 Closed | 2026-10-07 | – |
-| 4AG Robotics | 🔒 Robotics Software Co-op | Salmon Arm, BC, Canada | 🔒 Closed | 2026-09-17 | Winter 2027 |
-| AB InBev | 🔒 Technology Intern | Toronto, ON, Canada | 🔒 Closed | 2026-08-28 | Summer 2027 |
-| Altera | 🔒 FPGA Development Tools Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-30 | – |
-| Bank of Montreal | 🔒 AI Developer Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-12 | Winter 2027 |
-| BitGo | 🔒 Product Management Intern | Toronto, ON, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
-| BitGo | 🔒 Software Engineer Intern - Custody | Toronto, ON, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
-| BitGo | 🔒 Software Engineer Intern - Prime Trade | Toronto, ON, Canada | 🔒 Closed | 2026-09-03 | Winter 2027 |
-| BitGo | 🔒 Software Engineer Intern - Settlement Systems/Go Network | Toronto, ON, Canada | 🔒 Closed | 2026-09-03 | Winter 2027 |
-| Boston Scientific | 🔒 R&D Product Development Intern | Montreal, QC, Canada | 🔒 Closed | 2026-11-05 | Winter 2027 |
-| Bree | 🔒 Machine Learning Engineering Intern | Toronto, ON, Canada | 🔒 Closed | 2026-07-15 | – |
-| Bree | 🔒 Software Engineer Co-op - Backend | Toronto, ON, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
-| Bree | 🔒 Software Engineer Co-op - Product | Toronto, ON, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
-| CIBC | 🔒 AI and Quantum Scientist Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-21 | – |
-| CIBC | 🔒 AI and Quantum Scientist Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-21 | – |
-| CIBC | 🔒 AI Scientist Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-26 | – |
-| CIBC | 🔒 AI Scientist Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-26 | – |
-| CIBC | 🔒 Analyst Co-op - Enterprise Data and Records | Toronto, ON, Canada | 🔒 Closed | 2026-10-21 | – |
-| CIBC | 🔒 Analyst Co-op - Enterprise Data and Records | Toronto, ON, Canada | 🔒 Closed | 2026-10-21 | – |
-| CIBC | 🔒 Analytics Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-19 | – |
-| CIBC | 🔒 Analytics Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-19 | – |
-| CIBC | 🔒 Application Developer Co-op - Enterprise Technology & Business Management | Toronto, ON, Canada | 🔒 Closed | 2026-10-19 | Winter 2027 |
-| CIBC | 🔒 Application Developer Co-op - Enterprise Technology & Business Management | Toronto, ON, Canada | 🔒 Closed | 2026-10-19 | Winter 2027 |
-| CIBC | 🔒 Application/Software Developer Co-op - Capital Markets Technology | Toronto, ON, Canada | 🔒 Closed | 2026-10-19 | Winter 2027 |
-| CIBC | 🔒 Application/Software Developer Co-op - Capital Markets Technology | Toronto, ON, Canada | 🔒 Closed | 2026-10-19 | Winter 2027 |
-| CIBC | 🔒 Associate Technology Leadership Advancement Program Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-09 | Summer 2027 |
-| CIBC | 🔒 Business Analyst Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-26 | – |
-| CIBC | 🔒 Business Analyst Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-26 | – |
-| CIBC | 🔒 Data Analyst Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-27 | – |
-| CIBC | 🔒 Data Analyst Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-27 | – |
-| CIBC | 🔒 Junior Insights & Analytics Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-27 | – |
-| CIBC | 🔒 Junior Insights & Analytics Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-27 | – |
-| CIBC | 🔒 Machine Learning Engineer Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-22 | – |
-| CIBC | 🔒 Machine Learning Engineer Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-22 | – |
-| Coveo | 🔒 Frontend Developer Intern | Montreal, QC, Canada | 🔒 Closed | 2026-09-28 | Winter 2027 |
-| Coveo | 🔒 Frontend Developer Intern | Québec City, QC, Canada | 🔒 Closed | 2026-09-28 | Winter 2027 |
-| exacare ai | 🔒 Data and Analytics Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-11 | Summer 2027 |
-| General Dynamics UK | 🔒 Software Engineer Co-op - 8 Months | Ottawa, ON, Canada | 🔒 Closed | 2026-09-03 | Winter 2027 |
-| Huawei | 🔒 Engineer Co-op - Compiler | Markham, ON, Canada | 🔒 Closed | 2026-06-15 | – |
-| Huawei | 🔒 Researcher Intern - Agentic AI | Montreal, QC, Canada | 🔒 Closed | 2026-07-07 | – |
-| Later | 🔒 Data Science Co-op | Vancouver, BC, Canada | 🔒 Closed | 2026-10-14 | Winter 2027 |
-| OLG | 🔒 Analytics Engineering & Measurement Student Intern | Toronto, ON, Canada, Sault Ste. Marie, ON, Canada | 🔒 Closed | 2026-11-06 | Winter 2027 |
-| PETRONAS Canada | 🔒 Student Intern - Operation Advancement | Calgary, AB, Canada | 🔒 Closed | 2026-11-06 | Summer 2027 |
-| PETRONAS Canada | 🔒 Student Intern - Technical Assurance and Pipeline Engineering | Calgary, AB, Canada | 🔒 Closed | 2026-11-06 | Summer 2027 |
-| Plusgrade | 🔒 Data Science Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-04 | – |
-| Qualcomm | 🔒 Digital Design Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-02 | Summer 2027 |
-| RBC | 🔒 2027 Capital Markets, Global Equities, AI Engineer (16 Months, Co-op) | Toronto, Ontario, Canada | 🔒 Closed | 2026-11-04 | – |
-| Rodan Energy Solutions | 🔒 Data Operations Engineer AI Co-op - Winter 2027 | Mississauga, ON, Canada | 🔒 Closed | 2026-09-21 | Winter 2027 |
-| Royal Bank of Canada | 🔒 AI Engineer Co-op - Global Equities | Toronto, ON, Canada | 🔒 Closed | 2026-09-14 | Summer 2027 |
-| Royal Bank of Canada | 🔒 AI Engineer Co-op - Global Equities | Toronto, ON, Canada | 🔒 Closed | 2026-11-03 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Data Engineer Intern | Calgary, AB, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Data Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Data Engineer Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Data Engineer Intern | Calgary, AB, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Data Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Data Engineer Intern - Amplify 2027 | Vancouver, BC, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Developer Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Developer Intern | Calgary, AB, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Developer Intern | Montreal, QC, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Developer Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Developer Intern - RBC Amplify | Montreal, QC, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
