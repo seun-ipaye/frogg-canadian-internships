@@ -4642,17 +4642,6 @@
     "date_closed": null
   },
   {
-    "company": "CCLIM - Quantitative Equity",
-    "role": "Quantitative Equity Alpha Research Intern",
-    "location": "Vancouver, BC, Canada",
-    "term": "Winter 2027",
-    "link": "https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223842009",
-    "date_posted": "2026-04-21",
-    "date_found": "2026-10-28",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Aptiv",
     "role": "Cloud Engineer Intern",
     "location": "Kanata, Ottawa, ON, Canada",
@@ -4682,6 +4671,17 @@
     "link": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743",
     "date_posted": "2026-12-03",
     "date_found": "2026-12-03",
+    "status": "closed",
+    "date_closed": "2026-12-17"
+  },
+  {
+    "company": "CCLIM - Quantitative Equity",
+    "role": "Quantitative Equity Alpha Research Intern",
+    "location": "Vancouver, BC, Canada",
+    "term": "Winter 2027",
+    "link": "https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223842009",
+    "date_posted": "2026-04-21",
+    "date_found": "2026-10-28",
     "status": "closed",
     "date_closed": "2026-12-17"
   },
