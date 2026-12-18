@@ -3465,17 +3465,6 @@
     "date_closed": null
   },
   {
-    "company": "Qualcomm",
-    "role": "Automotive Engineering Intern",
-    "location": "Markham, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://qualcomm.eightfold.ai/careers/job/446721615591",
-    "date_posted": "2026-10-16",
-    "date_found": "2026-10-16",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "SiTime",
     "role": "ASIC Digital Verification Engineer Co-op",
     "location": "Ottawa, ON, Canada",
@@ -4737,6 +4726,17 @@
     "link": "https://jobs.ea.com/en_US/careers/JobDetail/AI-Engineer-Intern/216223",
     "date_posted": "2026-09-29",
     "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-17"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "Automotive Engineering Intern",
+    "location": "Markham, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721615591",
+    "date_posted": "2026-10-16",
+    "date_found": "2026-10-16",
     "status": "closed",
     "date_closed": "2026-12-17"
   },
