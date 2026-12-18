@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**416 open** · 349 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**420 open** · 348 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,7 +24,10 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| Eaton | Software Engineering Intern - Research & Development Engineering | Burlington, ON, Canada | [Apply](https://eaton.eightfold.ai/careers/job/687240420337) | 2026-12-18 | Summer 2027 |
+| Marvell | Silicon Photonics & Validation Intern | Ottawa, ON, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620) | 2026-12-18 | – |
 | Proofpoint | AI Engineer Intern | Washington, Toronto, ON, Canada, California +4 more | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) | 2026-12-18 | – |
+| Royal Bank of Canada | Wealth Management Summer Data Analyst Intern | Richmond Hill, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) | 2026-12-18 | Summer 2027 |
 | Canada Rocket Company | Avionics Intern - Avionics | Toronto, ON, Canada | [Apply](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) | 2026-12-17 | Winter 2027 |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, BC, Canada | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) | 2026-12-17 | – |
 | GE Aerospace | Programming Intern | Bromont, QC, Canada | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-en-programmation_R5044249-1) | 2026-12-17 | – |
@@ -397,6 +400,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Lyft | Software Engineer Intern - Machine Learning | Toronto, ON, Canada | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) | 2026-09-11 | Summer 2027 |
 | Skyworks | Test Engineering Co-op | Ottawa, ON, Canada | [Apply](https://careers.skyworksinc.com/job/Ottawa-Test-Engineering-Co-op-ON-K2K-3G7/1428189300/?ats=successfactors) | 2026-09-09 | Winter 2027 |
 | Huawei | Researcher Intern - Multimodal AI & Interaction | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-multimodal-ai-interaction) | 2026-09-04 | – |
+| Sun Life | Associate Software Engineer | Waterloo, ON, Canada | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614) | 2026-09-03 | – |
 | Stripe | Software Engineer Intern - Summer or Winter | Toronto, ON, Canada | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) | 2026-09-01 | Winter 2027 |
 | Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | Montreal, QC, Canada | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7608) | 2026-09-01 | Summer 2027 |
 | GIRO | Software Developer Intern - Algorithms and Operations Research | Montreal, QC, Canada | [Apply](https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel--Algorithmes-et-recherche-oprationnelle-_R-100000314) | 2026-08-31 | Winter 2027 |
@@ -482,7 +486,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | NVIDIA | 🔒 Finance AI Engineer Intern | Canada, Santa Clara, CA, United States | 🔒 Closed | 2026-11-25 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Data Analyst Intern - Commercial Banking | Toronto, ON, Canada | 🔒 Closed | 2026-12-11 | Summer 2027 |
 | SOTI | 🔒 Associate Product Manager Intern | Mississauga, ON, Canada | 🔒 Closed | 2026-10-23 | Winter 2027 |
-| Sun Life | 🔒 Associate Software Engineer | Waterloo, ON, Canada | 🔒 Closed | 2026-09-03 | – |
 | Acumatica | 🔒 Developer Intern | Montreal, QC, Canada | 🔒 Closed | 2026-11-05 | – |
 | Dana | 🔒 Electrical Design and Embedded Software Engineer Intern | Boucherville, QC, Canada | 🔒 Closed | 2026-12-11 | – |
 | Dana | 🔒 Electrical Design and Embedded Software Intern | Boucherville, QC, Canada | 🔒 Closed | 2026-12-11 | – |

@@ -1,10 +1,43 @@
 [
   {
+    "company": "Eaton",
+    "role": "Software Engineering Intern - Research & Development Engineering",
+    "location": "Burlington, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://eaton.eightfold.ai/careers/job/687240420337",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Marvell",
+    "role": "Silicon Photonics & Validation Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Proofpoint",
     "role": "AI Engineer Intern",
     "location": "Washington; Toronto, ON, Canada; California; Texas; Florida; NYC; Illinois",
     "term": "Unspecified",
     "link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Wealth Management Summer Data Analyst Intern",
+    "location": "Richmond Hill, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332",
     "date_posted": "2026-12-18",
     "date_found": "2026-12-18",
     "status": "open",
@@ -4103,6 +4136,17 @@
     "date_closed": null
   },
   {
+    "company": "Sun Life",
+    "role": "Associate Software Engineer",
+    "location": "Waterloo, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
+    "date_posted": "2026-09-03",
+    "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Stripe",
     "role": "Software Engineer Intern - Summer or Winter",
     "location": "Toronto, ON, Canada",
@@ -5034,17 +5078,6 @@
     "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--May-2027---12-Months-_R10638",
     "date_posted": "2026-10-23",
     "date_found": "2026-10-23",
-    "status": "closed",
-    "date_closed": "2026-12-15"
-  },
-  {
-    "company": "Sun Life",
-    "role": "Associate Software Engineer",
-    "location": "Waterloo, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
-    "date_posted": "2026-09-03",
-    "date_found": "2026-12-14",
     "status": "closed",
     "date_closed": "2026-12-15"
   },
