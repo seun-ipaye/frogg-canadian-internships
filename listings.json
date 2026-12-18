@@ -4004,17 +4004,6 @@
     "date_closed": null
   },
   {
-    "company": "Definity Financial",
-    "role": "Technology Business Administration Co-op Intern - IT Business Management",
-    "location": "Toronto, ON, Canada; Waterloo, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9345",
-    "date_posted": "2026-09-14",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Google",
     "role": "Student Researcher - BS/MS",
     "location": "Montreal, QC, Canada",
@@ -4574,6 +4563,17 @@
     "date_found": "2026-11-12",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Definity Financial",
+    "role": "Technology Business Administration Co-op Intern - IT Business Management",
+    "location": "Toronto, ON, Canada; Waterloo, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9345",
+    "date_posted": "2026-09-14",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-18"
   },
   {
     "company": "Dometic",
