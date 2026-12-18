@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**415 open** · 349 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**416 open** · 349 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,6 +24,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| Proofpoint | AI Engineer Intern | Washington, Toronto, ON, Canada, California +4 more | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) | 2026-12-18 | – |
 | Canada Rocket Company | Avionics Intern - Avionics | Toronto, ON, Canada | [Apply](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) | 2026-12-17 | Winter 2027 |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, BC, Canada | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) | 2026-12-17 | – |
 | GE Aerospace | Programming Intern | Bromont, QC, Canada | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-en-programmation_R5044249-1) | 2026-12-17 | – |
