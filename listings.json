@@ -4400,17 +4400,6 @@
     "date_closed": null
   },
   {
-    "company": "InstaLILY",
-    "role": "Software Engineer 1 Co-op",
-    "location": "Toronto, ON, Canada",
-    "term": "Fall 2026",
-    "link": "https://job-boards.greenhouse.io/instalilyai/jobs/4342089009",
-    "date_posted": "2026-07-31",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Georgian Partners Growth",
     "role": "AI/ML Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -4725,6 +4714,17 @@
     "term": "Unspecified",
     "link": "https://jobs.ea.com/en_US/careers/JobDetail/AI-Engineer-Intern/216223",
     "date_posted": "2026-09-29",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-17"
+  },
+  {
+    "company": "InstaLILY",
+    "role": "Software Engineer 1 Co-op",
+    "location": "Toronto, ON, Canada",
+    "term": "Fall 2026",
+    "link": "https://job-boards.greenhouse.io/instalilyai/jobs/4342089009",
+    "date_posted": "2026-07-31",
     "date_found": "2026-10-05",
     "status": "closed",
     "date_closed": "2026-12-17"
