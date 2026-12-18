@@ -3872,17 +3872,6 @@
     "date_closed": null
   },
   {
-    "company": "Semtech",
-    "role": "Digital IC Design Intern",
-    "location": "Ottawa, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Digital-IC-Design-Engineering-Intern_REQ3620",
-    "date_posted": "2026-09-24",
-    "date_found": "2026-10-05",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Analog Devices",
     "role": "Embedded Software Engineer Intern",
     "location": "Toronto, ON, Canada; Vancouver, BC, Canada",
@@ -4647,6 +4636,17 @@
     "location": "Toronto, ON, Canada; Ottawa, ON, Canada",
     "term": "Summer 2027",
     "link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Data-Center-Silicon-Hardware-Engineering-Intern---BS---2027-Co-Op_2604525",
+    "date_posted": "2026-09-24",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-18"
+  },
+  {
+    "company": "Semtech",
+    "role": "Digital IC Design Intern",
+    "location": "Ottawa, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Digital-IC-Design-Engineering-Intern_REQ3620",
     "date_posted": "2026-09-24",
     "date_found": "2026-10-05",
     "status": "closed",
