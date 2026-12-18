@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**423 open** · 357 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**423 open** · 341 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -788,19 +788,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Semtech | 🔒 Applications Engineer Intern | Burlington, ON, Canada | 🔒 Closed | 2026-09-24 | – |
 | Semtech | 🔒 PCB Layout Intern | Burlington, ON, Canada | 🔒 Closed | 2026-10-20 | – |
 | SOTI | 🔒 Software Developer Intern - Server | Mississauga, ON, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| AltaLink | 🔒 Summer Student Intern - CRU Project Support | Calgary, AB, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Ciena | 🔒 Optical New Product Engineering Intern - New Product Introduction – Photonic Test Engineer (Co-op) | Montreal, QC, Canada | 🔒 Closed | 2026-11-02 | – |
-| Ciena | 🔒 Optical Performance Lab Verification and Testing Co-op | Ottawa, ON, Canada | 🔒 Closed | 2026-10-27 | Winter 2027 |
-| Coveo | 🔒 Software Developer Intern - Solutions Engineering Core Team | Montreal, QC, Canada | 🔒 Closed | 2026-10-06 | Winter 2027 |
-| Electronic Arts | 🔒 AI/ML Software Engineer Co-op Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-10-16 | Summer 2027 |
-| Electronic Arts | 🔒 Software Engineer Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-10-09 | Summer 2027 |
-| HeyGen | 🔒 Software Engineer Intern | Toronto, ON, Canada, SF, LA +1 more | 🔒 Closed | 2026-10-19 | Winter 2027 |
-| Kensington | 🔒 Marketing Analytics Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-22 | – |
-| Marvell | 🔒 Analog Layout Engineer Intern Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-11-13 | – |
-| Plusgrade | 🔒 Applied AI Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-04 | – |
-| Royal Bank of Canada | 🔒 Developer Intern | Calgary, AB, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Royal Bank of Canada | 🔒 Quantitative Technology Services Co-op - Software Developer | Montreal, QC, Canada | 🔒 Closed | 2026-11-05 | Winter 2027 |
-| RTX | 🔒 Data Analyst Intern - Global Sales | Saint-Hubert, Longueuil, QC, Canada | 🔒 Closed | 2026-09-02 | Winter 2027 |
-| Solink | 🔒 Software Engineer Co-op - Apps | Ottawa, ON, Canada | 🔒 Closed | 2026-10-05 | Winter 2027 |
-| TMX Group | 🔒 Analyst Model Validation Intern | Montreal, QC, Canada | 🔒 Closed | 2026-10-27 | Winter 2027 |
-| Varian | 🔒 Software Developer Co-op | Winnipeg, MB, Canada | 🔒 Closed | 2026-10-07 | – |
