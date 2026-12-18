@@ -1958,17 +1958,6 @@
     "date_closed": null
   },
   {
-    "company": "Manulife Financial",
-    "role": "Business Intelligence Analyst Co-op",
-    "location": "Waterloo, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126",
-    "date_posted": "2026-12-03",
-    "date_found": "2026-12-03",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "NVIDIA",
     "role": "PhD Research Intern - User Simulation and Advanced Synthetic Data Generation",
     "location": "Canada; Santa Clara, CA; United States",
@@ -4627,6 +4616,17 @@
     "link": "https://edometic.rec.pro.ukg.net/DOM1500DOCO/JobBoard/1883c52c-7f1b-4c5d-97a8-113c61f2f7ad/OpportunityDetail?opportunityId=69fda379-1792-4110-8b62-200e8b7e75fe",
     "date_posted": "2026-11-20",
     "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-18"
+  },
+  {
+    "company": "Manulife Financial",
+    "role": "Business Intelligence Analyst Co-op",
+    "location": "Waterloo, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-03",
     "status": "closed",
     "date_closed": "2026-12-18"
   },
