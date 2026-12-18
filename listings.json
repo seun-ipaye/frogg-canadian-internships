@@ -341,17 +341,6 @@
     "date_closed": null
   },
   {
-    "company": "Acumatica",
-    "role": "Developer Intern",
-    "location": "Montreal, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://jobs.smartrecruiters.com/Acumatica/744000167242234",
-    "date_posted": "2026-12-15",
-    "date_found": "2026-12-15",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Amii",
     "role": "Machine Learning Resident",
     "location": "Edmonton, AB, Canada",
@@ -4640,6 +4629,17 @@
     "date_found": "2026-11-12",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Acumatica",
+    "role": "Developer Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.smartrecruiters.com/Acumatica/744000167242234",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-15",
+    "status": "closed",
+    "date_closed": "2026-12-18"
   },
   {
     "company": "Definity Financial",
