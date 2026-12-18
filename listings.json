@@ -1618,28 +1618,6 @@
   },
   {
     "company": "Rockwell Automation",
-    "role": "Robotics Integration & Development Co-op",
-    "location": "Waterloo, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443",
-    "date_posted": "2026-12-10",
-    "date_found": "2026-12-10",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Rockwell Automation",
-    "role": "Robotics Integration & Development Co-op",
-    "location": "Waterloo, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1",
-    "date_posted": "2026-12-10",
-    "date_found": "2026-12-10",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Rockwell Automation",
     "role": "Robotics Research Co-op - Computer Vision",
     "location": "Waterloo, ON, Canada",
     "term": "Summer 2027",
@@ -4638,6 +4616,28 @@
     "link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Data-Center-Silicon-Hardware-Engineering-Intern---BS---2027-Co-Op_2604525",
     "date_posted": "2026-09-24",
     "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-12-18"
+  },
+  {
+    "company": "Rockwell Automation",
+    "role": "Robotics Integration & Development Co-op",
+    "location": "Waterloo, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "closed",
+    "date_closed": "2026-12-18"
+  },
+  {
+    "company": "Rockwell Automation",
+    "role": "Robotics Integration & Development Co-op",
+    "location": "Waterloo, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
     "status": "closed",
     "date_closed": "2026-12-18"
   },
