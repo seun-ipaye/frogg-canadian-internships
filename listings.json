@@ -2486,17 +2486,6 @@
     "date_closed": null
   },
   {
-    "company": "Dometic",
-    "role": "Product Designer Co-op - Software",
-    "location": "Vancouver, BC, Canada",
-    "term": "Unspecified",
-    "link": "https://edometic.rec.pro.ukg.net/DOM1500DOCO/JobBoard/1883c52c-7f1b-4c5d-97a8-113c61f2f7ad/OpportunityDetail?opportunityId=69fda379-1792-4110-8b62-200e8b7e75fe",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-20",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "HME",
     "role": "Development Intern",
     "location": "St-Bruno-de-Montarville, QC, Canada",
@@ -4651,6 +4640,17 @@
     "date_found": "2026-11-12",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Dometic",
+    "role": "Product Designer Co-op - Software",
+    "location": "Vancouver, BC, Canada",
+    "term": "Unspecified",
+    "link": "https://edometic.rec.pro.ukg.net/DOM1500DOCO/JobBoard/1883c52c-7f1b-4c5d-97a8-113c61f2f7ad/OpportunityDetail?opportunityId=69fda379-1792-4110-8b62-200e8b7e75fe",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-18"
   },
   {
     "company": "Aptiv",
