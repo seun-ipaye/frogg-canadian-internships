@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**417 open** · 356 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**417 open** · 332 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -773,27 +773,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Entrust | 🔒 Software Development Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-09-23 | Winter 2027 |
 | L3Harris Technologies | 🔒 FPGA Software Tool Developer Co-op | Waterdown, Hamilton, ON, Canada | 🔒 Closed | 2026-09-15 | – |
 | SOTI | 🔒 Data Scientist Intern | Mississauga, ON, Canada | 🔒 Closed | 2026-10-05 | Winter 2027 |
-| Alexion | 🔒 Development Operations AI & Automation Enablement Co-op Intern | Mississauga, ON, Canada | 🔒 Closed | 2026-09-29 | Winter 2027 |
-| Apera AI | 🔒 Machine Learning Applied Scientist Co-op | Vancouver, BC, Canada | 🔒 Closed | 2026-09-16 | Winter 2027 |
-| BGIS | 🔒 Asset Management Analyst Intern | Whitchurch-Stouffville, ON, Canada, Toronto, ON, Canada, North York, ON, Canada +4 more | 🔒 Closed | 2026-09-18 | – |
-| Bird Construction | 🔒 Business Intelligence Student | Winnipeg, MB, Canada, Calgary, AB, Canada, Edmonton, AB, Canada +1 more | 🔒 Closed | 2026-09-08 | – |
-| Definity Financial | 🔒 Direct Channel Operations Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-30 | Winter 2027 |
-| Electronic Arts | 🔒 AI Engineer Intern - Creative Innovations - Character Pipelines | Vancouver, BC, Canada | 🔒 Closed | 2026-09-22 | – |
-| Global Relay | 🔒 Java Developer Co-op | Vancouver, BC, Canada | 🔒 Closed | 2026-11-03 | Winter 2027 |
-| Hitachi Energy | 🔒 Hardware Test Engineering Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-02 | Summer 2027 |
-| Huawei | 🔒 Researcher Intern - Multimodal Learning | Montreal, QC, Canada | 🔒 Closed | 2026-06-03 | – |
-| Kensington | 🔒 Analytics Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-14 | – |
-| Kinaxis | 🔒 Developer Co-op Intern - Machine Learning | Toronto, ON, Canada, Ottawa, ON, Canada, Remote in Canada | 🔒 Closed | 2026-09-03 | Winter 2027 |
-| Kinaxis | 🔒 Developer Intern Co-op - Machine Learning | Remote in Canada | 🔒 Closed | 2026-09-03 | Winter 2027 |
-| Marvell | 🔒 Analog Engineer Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-07-04 | Fall 2026 |
-| Marvell | 🔒 Analog Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-06-13 | Fall 2026 |
-| Marvell | 🔒 Analog Engineer Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-07-04 | Fall 2026 |
-| Marvell | 🔒 Analog Engineer Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-06-13 | Fall 2026 |
-| Marvell | 🔒 Analog Engineer Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-06-13 | Fall 2026 |
-| Marvell | 🔒 Analog Engineer Intern - PhD | Toronto, ON, Canada | 🔒 Closed | 2026-06-27 | – |
-| Marvell | 🔒 Silicon Photonics Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-07-04 | Fall 2026 |
-| Marvell | 🔒 Silicon Photonics Intern - PhD - Fall 2026 Start Date | Ottawa, ON, Canada | 🔒 Closed | 2026-06-13 | Fall 2026 |
-| Seaspan | 🔒 Logistics Support Analysis Intern | North Vancouver, BC, Canada | 🔒 Closed | 2026-11-03 | Winter 2027 |
-| Semtech | 🔒 Applications Engineer Intern | Burlington, ON, Canada | 🔒 Closed | 2026-09-24 | – |
-| Semtech | 🔒 PCB Layout Intern | Burlington, ON, Canada | 🔒 Closed | 2026-10-20 | – |
-| SOTI | 🔒 Software Developer Intern - Server | Mississauga, ON, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
