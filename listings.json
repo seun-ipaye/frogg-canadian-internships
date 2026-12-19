@@ -1683,17 +1683,6 @@
     "date_closed": null
   },
   {
-    "company": "Rockwell Automation",
-    "role": "Robotics Research Co-op - Computer Vision",
-    "location": "Waterloo, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111-1",
-    "date_posted": "2026-12-10",
-    "date_found": "2026-12-10",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Royal Bank of Canada",
     "role": "Wealth Management Data Analyst Intern",
     "location": "Toronto, ON, Canada; Vancouver, BC, Canada",
@@ -4735,6 +4724,17 @@
     "location": "Waterloo, ON, Canada",
     "term": "Winter 2027",
     "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "closed",
+    "date_closed": "2026-12-18"
+  },
+  {
+    "company": "Rockwell Automation",
+    "role": "Robotics Research Co-op - Computer Vision",
+    "location": "Waterloo, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111-1",
     "date_posted": "2026-12-10",
     "date_found": "2026-12-10",
     "status": "closed",
