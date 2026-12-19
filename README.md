@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**420 open** · 353 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**418 open** · 355 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -180,7 +180,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Royal Bank of Canada | Wealth Management Data Analyst Intern | Toronto, ON, Canada, Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759) | 2026-12-10 | Summer 2027 |
 | Royal Bank of Canada | Wealth Management Technology/Developer Intern | Toronto, ON, Canada, Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752) | 2026-12-10 | Summer 2027 |
 | Standard Aero | Data Analyst Intern | Winnipeg, MB, Canada | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) | 2026-12-10 | Summer 2027 |
-| Amazon | Robotics Software Development Engineer Intern | Toronto, ON, Canada | [Apply](https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) | 2026-12-09 | – |
 | Marvell | Digital IC Design Intern Co-op - BS/MS | Ottawa, ON, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648) | 2026-12-09 | Summer 2027 |
 | World Mechanics | Fellow | Montreal, QC, Canada, Berkeley, CA | [Apply](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) | 2026-12-09 | – |
 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) | 2026-12-08 | Summer 2027 |
@@ -278,7 +277,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | W.W. Grainger | GCAN Field Operations Analyst Intern | Thornhill, Vaughan, ON, Canada | [Apply](https://jobs.grainger.com/Canada/job/THORNHILL-GCAN-Field-Operations-Analyst-Intern-ON-L3T-7W8/1450732300/?ats=successfactors) | 2026-11-13 | Summer 2027 |
 | Analog Devices | Product Engineer Intern - Product Development | Ottawa, ON, Canada | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447) | 2026-11-12 | Summer 2027 |
 | Huawei | Researcher Intern - Embodied AI | Edmonton, AB, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-3) | 2026-11-12 | – |
-| Ciena | AI/ML Layout Engineering Intern | Ottawa, ON, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102) | 2026-11-11 | Winter 2027 |
 | NVIDIA | Performance Engineering Intern - Platform Performance and Power | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541) | 2026-11-10 | Winter 2027 |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677) | 2026-11-10 | Summer 2027 |
 | Altera | FPGA Design Verification Intern | Toronto, ON, Canada | [Apply](https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440) | 2026-11-09 | – |
@@ -445,6 +443,8 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Squarepoint Capital | Software Developer Intern | Montreal, QC, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=7905463) | 2026-05-07 | Fall 2026 |
 | Huawei | Intern Researcher - AI Foundation Model Training | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) | 2026-04-28 | – |
 | Acumatica | 🔒 Developer Intern | Montreal, QC, Canada | 🔒 Closed | 2026-12-15 | Winter 2027 |
+| Amazon | 🔒 Robotics Software Development Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-09 | – |
+| Ciena | 🔒 AI/ML Layout Engineering Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-11-11 | Winter 2027 |
 | Definity Financial | 🔒 Technology Business Administration Co-op Intern - IT Business Management | Toronto, ON, Canada, Waterloo, ON, Canada | 🔒 Closed | 2026-09-14 | Winter 2027 |
 | Dometic | 🔒 Product Designer Co-op - Software | Vancouver, BC, Canada | 🔒 Closed | 2026-11-20 | – |
 | GE Aerospace | 🔒 Programming Intern | Bromont, QC, Canada | 🔒 Closed | 2026-12-17 | – |
