@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**420 open** · 351 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**421 open** · 352 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,6 +24,8 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Vancouver, BC, Canada | [Apply](https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program) | 2026-12-18 | Summer 2027 |
+| Amii | Machine Learning Resident | Edmonton, AB, Canada | [Apply](https://amii.bamboohr.com/careers/260/) | 2026-12-18 | – |
 | Eaton | Software Engineering Intern - Research & Development Engineering | Burlington, ON, Canada | [Apply](https://eaton.eightfold.ai/careers/job/687240420337) | 2026-12-18 | Summer 2027 |
 | Marvell | Analog Layout Intern Co-op | Vancouver, BC, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Vancouver-Canada/Analog-Layout-Intern---BS---Co-Op-2027_2605773) | 2026-12-18 | Summer 2027 |
 | Marvell | Design Verification Intern | Ottawa, ON, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108) | 2026-12-18 | – |
@@ -33,7 +35,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Royal Bank of Canada | Wealth Management Summer Data Analyst Intern | Richmond Hill, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) | 2026-12-18 | Summer 2027 |
 | Canada Rocket Company | Avionics Intern - Avionics | Toronto, ON, Canada | [Apply](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) | 2026-12-17 | Winter 2027 |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, BC, Canada | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) | 2026-12-17 | – |
-| GE Aerospace | Programming Intern | Bromont, QC, Canada | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-en-programmation_R5044249-1) | 2026-12-17 | – |
 | HUB | Student Programmer Analyst Intern | Edmonton, AB, Canada | [Apply](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105) | 2026-12-17 | – |
 | Intel | High Speed SerDes Logic Design Intern | Toronto, ON, Canada | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103) | 2026-12-17 | – |
 | McGill University | Back-End Research Assistant Intern | Québec City, QC, Canada | [Apply](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Back-End-Student-RA_JR0000084350) | 2026-12-17 | Winter 2027 |
@@ -447,6 +448,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Acumatica | 🔒 Developer Intern | Montreal, QC, Canada | 🔒 Closed | 2026-12-15 | Winter 2027 |
 | Definity Financial | 🔒 Technology Business Administration Co-op Intern - IT Business Management | Toronto, ON, Canada, Waterloo, ON, Canada | 🔒 Closed | 2026-09-14 | Winter 2027 |
 | Dometic | 🔒 Product Designer Co-op - Software | Vancouver, BC, Canada | 🔒 Closed | 2026-11-20 | – |
+| GE Aerospace | 🔒 Programming Intern | Bromont, QC, Canada | 🔒 Closed | 2026-12-17 | – |
 | Manulife Financial | 🔒 Business Intelligence Analyst Co-op | Waterloo, ON, Canada | 🔒 Closed | 2026-12-03 | – |
 | Marvell | 🔒 Data Center Silicon Hardware Engineering Intern Co-op - BS | Toronto, ON, Canada, Ottawa, ON, Canada | 🔒 Closed | 2026-09-24 | Summer 2027 |
 | Marvell | 🔒 IC Validation Engineer Intern Co-op - BS/MS | Ottawa, ON, Canada | 🔒 Closed | 2026-10-01 | – |

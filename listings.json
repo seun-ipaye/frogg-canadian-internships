@@ -1,5 +1,27 @@
 [
   {
+    "company": "Amazon",
+    "role": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Amii",
+    "role": "Machine Learning Resident",
+    "location": "Edmonton, AB, Canada",
+    "term": "Unspecified",
+    "link": "https://amii.bamboohr.com/careers/260/",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Eaton",
     "role": "Software Engineering Intern - Research & Development Engineering",
     "location": "Burlington, ON, Canada",
@@ -93,17 +115,6 @@
     "location": "Vancouver, BC, Canada",
     "term": "Unspecified",
     "link": "https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578",
-    "date_posted": "2026-12-17",
-    "date_found": "2026-12-17",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "GE Aerospace",
-    "role": "Programming Intern",
-    "location": "Bromont, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-en-programmation_R5044249-1",
     "date_posted": "2026-12-17",
     "date_found": "2026-12-17",
     "status": "open",
@@ -4649,6 +4660,17 @@
     "link": "https://edometic.rec.pro.ukg.net/DOM1500DOCO/JobBoard/1883c52c-7f1b-4c5d-97a8-113c61f2f7ad/OpportunityDetail?opportunityId=69fda379-1792-4110-8b62-200e8b7e75fe",
     "date_posted": "2026-11-20",
     "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-12-18"
+  },
+  {
+    "company": "GE Aerospace",
+    "role": "Programming Intern",
+    "location": "Bromont, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-en-programmation_R5044249-1",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-17",
     "status": "closed",
     "date_closed": "2026-12-18"
   },
