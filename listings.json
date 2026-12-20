@@ -1551,6 +1551,17 @@
     "date_closed": null
   },
   {
+    "company": "Asana",
+    "role": "Software Engineer Intern",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-11",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Capital One",
     "role": "Data Analytics Engineering Intern - Summer 2027",
     "location": "Toronto, ON, Canada",
@@ -4825,17 +4836,6 @@
     "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383",
     "date_posted": "2026-10-12",
     "date_found": "2026-10-12",
-    "status": "closed",
-    "date_closed": "2026-12-17"
-  },
-  {
-    "company": "Asana",
-    "role": "Software Engineer Intern",
-    "location": "Vancouver, BC, Canada",
-    "term": "Summer 2027",
-    "link": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
-    "date_posted": "2026-12-10",
-    "date_found": "2026-12-11",
     "status": "closed",
     "date_closed": "2026-12-17"
   },
