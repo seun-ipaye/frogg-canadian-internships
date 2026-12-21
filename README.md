@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**419 open** · 329 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**419 open** · 313 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -756,19 +756,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Hitachi | 🔒 Software Analyst Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-27 | Winter 2027 |
 | Moment Energy | 🔒 Software Engineering Co-op | Surrey, BC, Canada | 🔒 Closed | 2026-10-06 | Winter 2027 |
 | Seaspan | 🔒 Data Engineering Intern | North Vancouver, BC, Canada | 🔒 Closed | 2026-11-13 | Winter 2027 |
-| Altera | 🔒 Software Engineer Intern - Factory Apps | Toronto, ON, Canada | 🔒 Closed | 2026-10-29 | – |
-| Amii | 🔒 Machine Learning Resident | Edmonton, AB, Canada | 🔒 Closed | 2026-11-20 | – |
-| Amii | 🔒 Machine Learning Resident | Edmonton, AB, Canada | 🔒 Closed | 2026-11-20 | – |
-| Bank of Montreal | 🔒 Data Analyst Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-10 | Winter 2027 |
-| Bank of Montreal | 🔒 Quantitative Trading Analyst Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-10-29 | Summer 2027 |
-| CAE | 🔒 Software Developer Intern - Content Creation Tools | Montreal, QC, Canada | 🔒 Closed | 2026-09-21 | – |
-| DRW | 🔒 Software Developer Intern | Montreal, QC, Canada | 🔒 Closed | 2026-07-13 | Summer 2028 |
-| DRW | 🔒 Software Developer Intern | Montreal, QC, Canada | 🔒 Closed | 2026-07-13 | – |
-| Genesys | 🔒 Web Software Developer Intern - WFM | Toronto, ON, Canada | 🔒 Closed | 2026-10-07 | Summer 2027 |
-| Manulife Financial | 🔒 Technology Enablement Analyst Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-11-17 | Winter 2027 |
-| National Bank of Canada | 🔒 Artificial Intelligence Developer Intern | Canada | 🔒 Closed | 2026-10-14 | – |
-| National Bank of Canada | 🔒 Artificial Intelligence Scientist Intern | Canada | 🔒 Closed | 2026-10-14 | – |
-| Qualcomm | 🔒 Display Systems Engineer Intern | Markham, ON, Canada | 🔒 Closed | 2026-10-21 | Summer 2027 |
-| Qualcomm | 🔒 Machine Learning AISW Intern | Markham, ON, Canada | 🔒 Closed | 2026-10-19 | Summer 2027 |
-| Qualcomm | 🔒 Machine Learning Engineering Intern | Markham, ON, Canada | 🔒 Closed | 2026-11-05 | Summer 2027 |
-| Zimmer Biomet Holdings | 🔒 Software Developer Co-op | Montreal, QC, Canada | 🔒 Closed | 2026-11-02 | Winter 2027 |
