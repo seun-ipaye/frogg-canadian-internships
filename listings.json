@@ -1067,17 +1067,6 @@
     "date_closed": null
   },
   {
-    "company": "Rockwell Automation",
-    "role": "Robotics Research Co-op - Physical AI",
-    "location": "Waterloo, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1",
-    "date_posted": "2026-12-14",
-    "date_found": "2026-12-14",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Royal Bank of Canada",
     "role": "AI Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -4607,6 +4596,17 @@
     "date_found": "2026-11-12",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Rockwell Automation",
+    "role": "Robotics Research Co-op - Physical AI",
+    "location": "Waterloo, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1",
+    "date_posted": "2026-12-14",
+    "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-21"
   },
   {
     "company": "Intel",
