@@ -2475,17 +2475,6 @@
     "date_closed": null
   },
   {
-    "company": "Amii",
-    "role": "Machine Learning Resident",
-    "location": "Edmonton, AB, Canada",
-    "term": "Unspecified",
-    "link": "https://amii.bamboohr.com/careers/254/",
-    "date_posted": "2026-11-20",
-    "date_found": "2026-11-19",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "AON3D",
     "role": "Software Developer Intern",
     "location": "Montreal, QC, Canada",
@@ -4541,6 +4530,17 @@
     "date_found": "2026-11-12",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Amii",
+    "role": "Machine Learning Resident",
+    "location": "Edmonton, AB, Canada",
+    "term": "Unspecified",
+    "link": "https://amii.bamboohr.com/careers/254/",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-19",
+    "status": "closed",
+    "date_closed": "2026-12-21"
   },
   {
     "company": "Angel Host",
