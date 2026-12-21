@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**411 open** · 324 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**411 open** · 326 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,7 +24,9 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| Jonas Software | AI Software Engineer Intern | Markham, ON, Canada | [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1) | 2026-12-21 | Winter 2027 |
 | Keyera | Leak Detection Co-op | Calgary, AB, Canada | [Apply](https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Calgary-Suncor-Building/Leak-Detection-Co-op_JR3018) | 2026-12-21 | – |
+| Royal Bank of Canada | Credit Modeling Intern - Credit Modeling & Methodology | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1) | 2026-12-21 | Summer 2027 |
 | Royal Bank of Canada | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1) | 2026-12-21 | Summer 2027 |
 | Royal Bank of Canada | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | 2026-12-21 | Summer 2027 |
 | iA Financial Group | Investment Data Management and Governance Analyst Student Intern | Montreal, QC, Canada, Québec City, QC, Canada | [Apply](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) | 2026-12-20 | – |
@@ -49,7 +51,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | RBC | 2027 Treasury Summer Intern, Term Funding and Securitization (4 Months) | Toronto, Ontario, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Treasury-Summer-Intern--Term-Funding-and-Securitization--4-Months-_R-0000195061) | 2026-12-17 | – |
 | Royal Bank of Canada | AI & Data Scientist Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) | 2026-12-17 | Summer 2027 |
 | TechInsights | Junior Data Analyst Co-op | Ottawa, ON, Canada | [Apply](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) | 2026-12-17 | Winter 2027 |
-| FanDuel | Research & Insights Co-op | Toronto, ON, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=8496320) | 2026-12-16 | Winter 2027 |
 | Mackenzie Investments | AI Program Intern | Ontario, Canada | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false) | 2026-12-16 | Summer 2027 |
 | NVIDIA | PhD Research Intern - Agentic Cybersecurity | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797) | 2026-12-16 | Summer 2027 |
 | Royal Bank of Canada | 2027 Capital Markets Intern - COO Group - Data Analyst | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403) | 2026-12-16 | – |
@@ -354,7 +355,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Databricks | Software Engineer Intern | SF, Bellevue, WA, Mountain View, CA +1 more | [Apply](https://boards.greenhouse.io/embed/job_app?token=6865687002) | 2026-10-12 | Summer 2027 |
 | Workday | Machine Learning Engineer Intern | Toronto, ON, Canada, Vancouver, BC, Canada | [Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806) | 2026-10-09 | Winter 2027 |
 | Workday | Software Development Engineer Intern | Vancouver, BC, Canada | [Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Software-Development-Engineer-Intern_JR-0110807) | 2026-10-09 | Winter 2027 |
-| Equitable Bank | Software Engineer Intern | Toronto, ON, Canada | [Apply](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3/apply) | 2026-10-08 | Winter 2027 |
 | Tenstorrent | AI Software Intern | Toronto, ON, Canada | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007) | 2026-10-08 | – |
 | Astera Labs | Design Verification Engineer Intern | Toronto, ON, Canada | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731392005) | 2026-10-06 | – |
 | Astera Labs | Design-for-Test Engineer Intern | Toronto, ON, Canada, San Jose, CA | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728387005) | 2026-10-06 | – |
@@ -437,6 +437,8 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | Intern Researcher - AI Foundation Model Training | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) | 2026-04-28 | – |
 | Angel Host | 🔒 AI Product Engineer Intern Co-op | Montreal, QC, Canada | 🔒 Closed | 2026-11-17 | Winter 2027 |
 | Canada Rocket Company | 🔒 Avionics Intern - Avionics | Toronto, ON, Canada | 🔒 Closed | 2026-12-17 | Winter 2027 |
+| Equitable Bank | 🔒 Software Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-08 | Winter 2027 |
+| FanDuel | 🔒 Research & Insights Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-12-16 | Winter 2027 |
 | Huawei | 🔒 Researcher Intern - Multimodal AI & Interaction | Markham, ON, Canada | 🔒 Closed | 2026-09-04 | – |
 | Rockwell Automation | 🔒 Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | 🔒 Closed | 2026-12-14 | Summer 2027 |
 | Rockwell Automation | 🔒 Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | 🔒 Closed | 2026-12-14 | Summer 2027 |

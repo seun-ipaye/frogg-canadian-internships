@@ -1,10 +1,32 @@
 [
   {
+    "company": "Jonas Software",
+    "role": "AI Software Engineer Intern",
+    "location": "Markham, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
+    "date_posted": "2026-12-21",
+    "date_found": "2026-12-21",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Keyera",
     "role": "Leak Detection Co-op",
     "location": "Calgary, AB, Canada",
     "term": "Unspecified",
     "link": "https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Calgary-Suncor-Building/Leak-Detection-Co-op_JR3018",
+    "date_posted": "2026-12-21",
+    "date_found": "2026-12-21",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Credit Modeling Intern - Credit Modeling & Methodology",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1",
     "date_posted": "2026-12-21",
     "date_found": "2026-12-21",
     "status": "open",
@@ -271,17 +293,6 @@
     "link": "https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027",
     "date_posted": "2026-12-17",
     "date_found": "2026-12-17",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "FanDuel",
-    "role": "Research & Insights Co-op",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://boards.greenhouse.io/embed/job_app?token=8496320",
-    "date_posted": "2026-12-16",
-    "date_found": "2026-12-16",
     "status": "open",
     "date_closed": null
   },
@@ -3630,17 +3641,6 @@
     "date_closed": null
   },
   {
-    "company": "Equitable Bank",
-    "role": "Software Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3/apply",
-    "date_posted": "2026-10-08",
-    "date_found": "2026-10-08",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Tenstorrent",
     "role": "AI Software Intern",
     "location": "Toronto, ON, Canada",
@@ -4539,6 +4539,28 @@
     "link": "https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a",
     "date_posted": "2026-12-17",
     "date_found": "2026-12-17",
+    "status": "closed",
+    "date_closed": "2026-12-21"
+  },
+  {
+    "company": "Equitable Bank",
+    "role": "Software Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3/apply",
+    "date_posted": "2026-10-08",
+    "date_found": "2026-10-08",
+    "status": "closed",
+    "date_closed": "2026-12-21"
+  },
+  {
+    "company": "FanDuel",
+    "role": "Research & Insights Co-op",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://boards.greenhouse.io/embed/job_app?token=8496320",
+    "date_posted": "2026-12-16",
+    "date_found": "2026-12-16",
     "status": "closed",
     "date_closed": "2026-12-21"
   },
