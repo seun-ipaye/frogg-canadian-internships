@@ -4059,17 +4059,6 @@
     "date_closed": null
   },
   {
-    "company": "Huawei",
-    "role": "Researcher Intern - Multimodal AI & Interaction",
-    "location": "Markham, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://huaweicanada.recruitee.com/o/intern-researcher-multimodal-ai-interaction",
-    "date_posted": "2026-09-04",
-    "date_found": "2026-11-12",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Sun Life",
     "role": "Associate Software Engineer",
     "location": "Waterloo, ON, Canada",
@@ -4550,6 +4539,17 @@
     "link": "https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a",
     "date_posted": "2026-12-17",
     "date_found": "2026-12-17",
+    "status": "closed",
+    "date_closed": "2026-12-21"
+  },
+  {
+    "company": "Huawei",
+    "role": "Researcher Intern - Multimodal AI & Interaction",
+    "location": "Markham, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://huaweicanada.recruitee.com/o/intern-researcher-multimodal-ai-interaction",
+    "date_posted": "2026-09-04",
+    "date_found": "2026-11-12",
     "status": "closed",
     "date_closed": "2026-12-21"
   },
