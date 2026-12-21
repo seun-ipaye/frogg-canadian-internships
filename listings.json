@@ -154,17 +154,6 @@
     "date_closed": null
   },
   {
-    "company": "Canada Rocket Company",
-    "role": "Avionics Intern - Avionics",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a",
-    "date_posted": "2026-12-17",
-    "date_found": "2026-12-17",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Clarius Mobile Health",
     "role": "Software Development Co-op",
     "location": "Vancouver, BC, Canada",
@@ -4552,6 +4541,17 @@
     "date_found": "2026-11-12",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Canada Rocket Company",
+    "role": "Avionics Intern - Avionics",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-17",
+    "status": "closed",
+    "date_closed": "2026-12-21"
   },
   {
     "company": "Rockwell Automation",
