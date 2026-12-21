@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**417 open** · 315 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**416 open** · 316 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -178,7 +178,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Mackenzie Investments | Summer Intern - Multiple Teams | Winnipeg, MB, Canada, Toronto, ON, Canada | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false) | 2026-12-10 | Summer 2027 |
 | NVIDIA | Research Intern - AI Agent Evaluation and Generation | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956) | 2026-12-10 | Summer 2027 |
 | Proofpoint | AI Integration Intern | Toronto, ON, Canada | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131) | 2026-12-10 | Summer 2027 |
-| Royal Bank of Canada | Wealth Management Technology/Developer Intern | Toronto, ON, Canada, Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752) | 2026-12-10 | Summer 2027 |
 | Standard Aero | Data Analyst Intern | Winnipeg, MB, Canada | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) | 2026-12-10 | Summer 2027 |
 | Marvell | Digital IC Design Intern Co-op - BS/MS | Ottawa, ON, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648) | 2026-12-09 | Summer 2027 |
 | World Mechanics | Fellow | Montreal, QC, Canada, Berkeley, CA | [Apply](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) | 2026-12-09 | – |
@@ -443,6 +442,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | Intern Researcher - AI Foundation Model Training | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) | 2026-04-28 | – |
 | Rockwell Automation | 🔒 Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | 🔒 Closed | 2026-12-14 | Summer 2027 |
 | Royal Bank of Canada | 🔒 Wealth Management Data Analyst Intern | Toronto, ON, Canada, Vancouver, BC, Canada | 🔒 Closed | 2026-12-10 | Summer 2027 |
+| Royal Bank of Canada | 🔒 Wealth Management Technology/Developer Intern | Toronto, ON, Canada, Vancouver, BC, Canada | 🔒 Closed | 2026-12-10 | Summer 2027 |
 | Intel | 🔒 High Speed SerDes Logic Design Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-17 | – |
 | Intel | 🔒 High Speed Serdes Post-Silicon Validation PEY Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-16 | – |
 | University of Ottawa | 🔒 Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA | Ottawa, ON, Canada | 🔒 Closed | 2026-12-11 | – |
