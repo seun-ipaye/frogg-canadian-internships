@@ -1,5 +1,16 @@
 [
   {
+    "company": "Keyera",
+    "role": "Leak Detection Co-op",
+    "location": "Calgary, AB, Canada",
+    "term": "Unspecified",
+    "link": "https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Calgary-Suncor-Building/Leak-Detection-Co-op_JR3018",
+    "date_posted": "2026-12-21",
+    "date_found": "2026-12-21",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Royal Bank of Canada",
     "role": "Quantitative Risk Intern - Group Risk Management",
     "location": "Toronto, ON, Canada",
@@ -2662,17 +2673,6 @@
     "date_closed": null
   },
   {
-    "company": "Angel Host",
-    "role": "AI Product Engineer Intern Co-op",
-    "location": "Montreal, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://angelhost.bamboohr.com/careers/123/",
-    "date_posted": "2026-11-17",
-    "date_found": "2026-11-17",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Birdseye Security Solutions",
     "role": "Software Developer Intern",
     "location": "Mississauga, ON, Canada",
@@ -3043,17 +3043,6 @@
     "link": "https://qualcomm.eightfold.ai/careers/job/446721858024",
     "date_posted": "2026-10-29",
     "date_found": "2026-10-29",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Ryan",
-    "role": "Software Engineer Intern",
-    "location": "North York, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/North-York/Summer-2027-Intern--Software-Engineering_R0020807-1",
-    "date_posted": "2026-10-29",
-    "date_found": "2026-11-06",
     "status": "open",
     "date_closed": null
   },
@@ -4532,6 +4521,17 @@
     "date_closed": null
   },
   {
+    "company": "Angel Host",
+    "role": "AI Product Engineer Intern Co-op",
+    "location": "Montreal, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://angelhost.bamboohr.com/careers/123/",
+    "date_posted": "2026-11-17",
+    "date_found": "2026-11-17",
+    "status": "closed",
+    "date_closed": "2026-12-21"
+  },
+  {
     "company": "Canada Rocket Company",
     "role": "Avionics Intern - Avionics",
     "location": "Toronto, ON, Canada",
@@ -4594,6 +4594,17 @@
     "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752",
     "date_posted": "2026-12-10",
     "date_found": "2026-12-10",
+    "status": "closed",
+    "date_closed": "2026-12-21"
+  },
+  {
+    "company": "Ryan",
+    "role": "Software Engineer Intern",
+    "location": "North York, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/North-York/Summer-2027-Intern--Software-Engineering_R0020807-1",
+    "date_posted": "2026-10-29",
+    "date_found": "2026-11-06",
     "status": "closed",
     "date_closed": "2026-12-21"
   },
