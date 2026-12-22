@@ -1,5 +1,27 @@
 [
   {
+    "company": "Encepta",
+    "role": "Data Architecture Co-op",
+    "location": "Burnaby, BC, Canada",
+    "term": "Winter 2027",
+    "link": "https://encepta.bamboohr.com/careers/190/",
+    "date_posted": "2026-12-22",
+    "date_found": "2026-12-22",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Encepta",
+    "role": "Software Developer Co-op",
+    "location": "Burnaby, BC, Canada",
+    "term": "Winter 2027",
+    "link": "https://encepta.bamboohr.com/careers/189/",
+    "date_posted": "2026-12-22",
+    "date_found": "2026-12-22",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "GVF Group",
     "role": "Junior AgInt Specialist Intern",
     "location": "Cambridge, ON, Canada",
@@ -2662,17 +2684,6 @@
     "date_closed": null
   },
   {
-    "company": "Canadian Solar",
-    "role": "Data Engineer Intern",
-    "location": "Kitchener, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
-    "date_posted": "2026-11-19",
-    "date_found": "2026-11-27",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Georgian Partners Growth",
     "role": "Physical AI and Robotics Intern",
     "location": "Toronto, ON, Canada",
@@ -4596,6 +4607,17 @@
     "date_found": "2026-11-12",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Canadian Solar",
+    "role": "Data Engineer Intern",
+    "location": "Kitchener, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
+    "date_posted": "2026-11-19",
+    "date_found": "2026-11-27",
+    "status": "closed",
+    "date_closed": "2026-12-22"
   },
   {
     "company": "GE Aerospace",
