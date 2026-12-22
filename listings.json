@@ -1903,17 +1903,6 @@
     "date_closed": null
   },
   {
-    "company": "Hammond Power Solutions",
-    "role": "Software Developer – AI Co-op",
-    "location": "Guelph, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6",
-    "date_posted": "2026-12-04",
-    "date_found": "2026-12-04",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Huawei",
     "role": "Engineer Intern - Research",
     "location": "Markham, ON, Canada",
@@ -4526,6 +4515,17 @@
     "location": "Guelph, ON, Canada",
     "term": "Winter 2027",
     "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63",
+    "date_posted": "2026-12-04",
+    "date_found": "2026-12-04",
+    "status": "closed",
+    "date_closed": "2026-12-22"
+  },
+  {
+    "company": "Hammond Power Solutions",
+    "role": "Software Developer – AI Co-op",
+    "location": "Guelph, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6",
     "date_posted": "2026-12-04",
     "date_found": "2026-12-04",
     "status": "closed",
