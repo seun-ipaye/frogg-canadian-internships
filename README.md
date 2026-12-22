@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**417 open** · 323 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**418 open** · 323 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -25,6 +25,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
 | GVF Group | Junior AgInt Specialist Intern | Cambridge, ON, Canada | [Apply](https://gvf.bamboohr.com/careers/251/) | 2026-12-22 | – |
+| Huawei | Researcher, Digital Agents Intern | Montreal, QC, Canada, Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1) | 2026-12-22 | – |
 | Rally Assets | Impact Analyst Intern - Two positions available | Toronto, ON, Canada | [Apply](https://rallyassets.bamboohr.com/careers/77/) | 2026-12-22 | Summer 2027 |
 | Royal Bank of Canada | Data Analyst Co-op - AI Analytics, Automation | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) | 2026-12-22 | Summer 2027 |
 | Royal Bank of Canada | Financial Crimes Reporting Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) | 2026-12-22 | Summer 2027 |
