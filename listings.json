@@ -1,5 +1,38 @@
 [
   {
+    "company": "Techo-Bloc",
+    "role": "Data Engineering Intern",
+    "location": "Saint-Hubert, Longueuil, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.smartrecruiters.com/techo-bloc/744000168556881",
+    "date_posted": "2026-12-22",
+    "date_found": "2026-12-22",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Techo-Bloc",
+    "role": "Data Engineering Intern",
+    "location": "Saint-Hubert, Longueuil, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.smartrecruiters.com/techo-bloc/744000168557576",
+    "date_posted": "2026-12-22",
+    "date_found": "2026-12-22",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Techo-Bloc",
+    "role": "Data Management Intern - Operations",
+    "location": "Saint-Hubert, Longueuil, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.smartrecruiters.com/techo-bloc/744000168564360",
+    "date_posted": "2026-12-22",
+    "date_found": "2026-12-22",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Amii",
     "role": "Machine Learning Resident",
     "location": "Edmonton, AB, Canada",
@@ -1820,17 +1853,6 @@
     "location": "Toronto, ON, Canada",
     "term": "Winter 2027",
     "link": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895",
-    "date_posted": "2026-12-07",
-    "date_found": "2026-12-07",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "GE Aerospace",
-    "role": "Information Technology Intern",
-    "location": "Bromont, QC, Canada",
-    "term": "Unspecified",
-    "link": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-Informatique_R5044222-1",
     "date_posted": "2026-12-07",
     "date_found": "2026-12-07",
     "status": "open",
@@ -4508,6 +4530,17 @@
     "date_found": "2026-11-12",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "GE Aerospace",
+    "role": "Information Technology Intern",
+    "location": "Bromont, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-Informatique_R5044222-1",
+    "date_posted": "2026-12-07",
+    "date_found": "2026-12-07",
+    "status": "closed",
+    "date_closed": "2026-12-22"
   },
   {
     "company": "Hammond Power Solutions",
