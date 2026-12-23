@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**420 open** · 331 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**419 open** · 332 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -29,7 +29,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Chubb | Summer Intern - Analytics | Markham, ON, Canada | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) | 2026-12-23 | Summer 2027 |
 | Government of Nova Scotia | Agricultural Data Solutions Intern | Bible Hill, NS, Canada | [Apply](https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors) | 2026-12-23 | Winter 2027 |
 | Intel | High Speed Serdes Design Validation PEY Intern | Toronto, ON, Canada | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102) | 2026-12-23 | – |
-| Kepler Communications | Flight Software Engineer Intern | Toronto, ON, Canada | [Apply](https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply) | 2026-12-23 | Summer 2027 |
 | Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168741929) | 2026-12-23 | Winter 2027 |
 | Thomson Reuters | Research Engineer Intern | Toronto, ON, Canada | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059) | 2026-12-23 | Winter 2027 |
 | Encepta | Data Architecture Co-op | Burnaby, BC, Canada | [Apply](https://encepta.bamboohr.com/careers/190/) | 2026-12-22 | Winter 2027 |
@@ -59,7 +58,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Marvell | Design Verification Intern | Ottawa, ON, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108) | 2026-12-18 | – |
 | Marvell | Silicon Photonics & Validation Intern | Ottawa, ON, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620) | 2026-12-18 | – |
 | Mirego | Software Developer Intern | Montreal, QC, Canada, Québec City, QC, Canada | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) | 2026-12-18 | Summer 2027 |
-| Proofpoint | AI Engineer Intern | Washington, Toronto, ON, Canada, California +4 more | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) | 2026-12-18 | – |
 | RBC | 2027 CFO, Summer Enablement Intern (4 months) | Toronto, Ontario, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Enablement-Intern--4-months-_R-0000195318-1) | 2026-12-18 | – |
 | RBC | Summer 2027, Personal Banking- Client Advisor Student Intern | Edmonton, Alberta, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/EDMONTON-Alberta-Canada/Summer-2027--Personal-Banking--Client-Advisor-Student-Intern_R-0000195751-1) | 2026-12-18 | Summer 2027 |
 | Royal Bank of Canada | Wealth Management Summer Data Analyst Intern | Richmond Hill, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) | 2026-12-18 | Summer 2027 |
@@ -429,6 +427,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | Engineer Intern - AI | Vancouver, BC, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ai) | 2026-06-22 | – |
 | Cadence Design Systems | Analog/Mixed-Signal IC Design Co-op/Intern | Montreal, QC, Canada | [Apply](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/MOUNT-ROYAL-Montreal/Analog-Mixed-Signal-IC-Design-Co-Op-Intern---Summer-2026----Stage-Co-Op-en-Conception-de-CI-Analogiques-Signal-Mixte--t--2026-_R53993) | 2026-06-20 | – |
 | Huawei | Software Engineer Co-op - AI Software Engineering | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-ai-software-engineering) | 2026-06-17 | – |
+| Clio | Software Developer Co-op | Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada | [Apply](https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Toronto/Software-Developer--Co-op_REQ-1577) | 2026-06-16 | Fall 2026 |
 | Huawei | Researcher Intern - AI/ML Technology Insight and Planning | Vancouver, BC, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-aiml-technology-insight-and-planning) | 2026-06-15 | – |
 | Cadence Design Systems | Analog/Mixed-Signal IC Design Co-Op/Intern | Montreal, QC, Canada | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/MOUNT-ROYAL-Montreal/Analog-Mixed-Signal-IC-Design-Co-Op-Intern---Summer-2026----Stage-Co-Op-en-Conception-de-CI-Analogiques-Signal-Mixte--t--2026-_R53993-2) | 2026-06-13 | – |
 | Block | Applied Research Intern Co-op | Toronto, ON, Canada | [Apply](http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008) | 2026-06-09 | Fall 2026 |
@@ -449,8 +448,10 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Hitachi | 🔒 Software Analyst Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-10 | Winter 2027 |
 | Huawei | 🔒 Researcher Intern | Montreal, QC, Canada, Ottawa, ON, Canada | 🔒 Closed | 2026-10-14 | – |
 | Kepler Communications | 🔒 Embedded Software Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-22 | Winter 2027 |
+| Kepler Communications | 🔒 Flight Software Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-23 | Summer 2027 |
 | Mastercard | 🔒 Software Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-11 | Summer 2027 |
 | Mastercard | 🔒 Software Engineer Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-12-14 | Summer 2027 |
+| Proofpoint | 🔒 AI Engineer Intern | Washington, Toronto, ON, Canada, California +4 more | 🔒 Closed | 2026-12-18 | – |
 | Sun Life | 🔒 Associate Software Engineer | Waterloo, ON, Canada | 🔒 Closed | 2026-09-03 | – |
 | Techo-Bloc | 🔒 Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | 🔒 Closed | 2026-12-22 | Winter 2027 |
 | Avnan | 🔒 Electronics Engineering Technologist Co-op | Mississauga, ON, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |
@@ -638,7 +639,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Bank of Montreal | 🔒 Quantitative Analyst Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-06 | Summer 2027 |
 | Blackberry | 🔒 Marketing Data & AI Analyst Intern | Waterloo, ON, Canada | 🔒 Closed | 2026-11-09 | Winter 2027 |
 | Blackberry | 🔒 Open Source Software Developer Co-op | Ottawa, ON, Canada | 🔒 Closed | 2026-12-03 | – |
-| Clio | 🔒 Software Developer Co-op | Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada | 🔒 Closed | 2026-06-16 | Fall 2026 |
 | Foresters Financial | 🔒 Software Engineer Co-op Student | Toronto, ON, Canada | 🔒 Closed | 2026-09-29 | – |
 | GIRO | 🔒 Front-End Web Development Intern | Montreal, QC, Canada | 🔒 Closed | 2026-11-01 | Winter 2027 |
 | GIRO | 🔒 Software Development and Artificial Intelligence Intern | Montreal, QC, Canada | 🔒 Closed | 2026-09-14 | Winter 2027 |

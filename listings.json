@@ -55,17 +55,6 @@
     "date_closed": null
   },
   {
-    "company": "Kepler Communications",
-    "role": "Flight Software Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply",
-    "date_posted": "2026-12-23",
-    "date_found": "2026-12-23",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Techo-Bloc",
     "role": "Data Engineering Intern",
     "location": "Saint-Hubert, Longueuil, QC, Canada",
@@ -379,17 +368,6 @@
     "location": "Montreal, QC, Canada; Québec City, QC, Canada",
     "term": "Summer 2027",
     "link": "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply",
-    "date_posted": "2026-12-18",
-    "date_found": "2026-12-18",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Proofpoint",
-    "role": "AI Engineer Intern",
-    "location": "Washington; Toronto, ON, Canada; California; Texas; Florida; NYC; Illinois",
-    "term": "Unspecified",
-    "link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
     "date_posted": "2026-12-18",
     "date_found": "2026-12-18",
     "status": "open",
@@ -4455,6 +4433,17 @@
     "date_closed": null
   },
   {
+    "company": "Clio",
+    "role": "Software Developer Co-op",
+    "location": "Toronto, ON, Canada; Calgary, AB, Canada; Vancouver, BC, Canada",
+    "term": "Fall 2026",
+    "link": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Toronto/Software-Developer--Co-op_REQ-1577",
+    "date_posted": "2026-06-16",
+    "date_found": "2026-10-07",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Huawei",
     "role": "Researcher Intern - AI/ML Technology Insight and Planning",
     "location": "Vancouver, BC, Canada",
@@ -4675,6 +4664,17 @@
     "date_closed": "2026-12-23"
   },
   {
+    "company": "Kepler Communications",
+    "role": "Flight Software Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply",
+    "date_posted": "2026-12-23",
+    "date_found": "2026-12-23",
+    "status": "closed",
+    "date_closed": "2026-12-23"
+  },
+  {
     "company": "Mastercard",
     "role": "Software Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -4693,6 +4693,17 @@
     "link": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620",
     "date_posted": "2026-12-14",
     "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-23"
+  },
+  {
+    "company": "Proofpoint",
+    "role": "AI Engineer Intern",
+    "location": "Washington; Toronto, ON, Canada; California; Texas; Florida; NYC; Illinois",
+    "term": "Unspecified",
+    "link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18",
     "status": "closed",
     "date_closed": "2026-12-23"
   },
@@ -6750,17 +6761,6 @@
     "link": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260370",
     "date_posted": "2026-12-03",
     "date_found": "2026-12-03",
-    "status": "closed",
-    "date_closed": "2026-12-04"
-  },
-  {
-    "company": "Clio",
-    "role": "Software Developer Co-op",
-    "location": "Toronto, ON, Canada; Calgary, AB, Canada; Vancouver, BC, Canada",
-    "term": "Fall 2026",
-    "link": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Toronto/Software-Developer--Co-op_REQ-1577",
-    "date_posted": "2026-06-16",
-    "date_found": "2026-10-07",
     "status": "closed",
     "date_closed": "2026-12-04"
   },
