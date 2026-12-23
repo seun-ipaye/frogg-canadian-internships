@@ -33,6 +33,28 @@
     "date_closed": null
   },
   {
+    "company": "Kepler Communications",
+    "role": "Flight Software Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply",
+    "date_posted": "2026-12-23",
+    "date_found": "2026-12-23",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Techo-Bloc",
+    "role": "Data Engineering Intern",
+    "location": "Saint-Hubert, Longueuil, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.smartrecruiters.com/techo-bloc/744000168741929",
+    "date_posted": "2026-12-23",
+    "date_found": "2026-12-23",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Encepta",
     "role": "Data Architecture Co-op",
     "location": "Burnaby, BC, Canada",
@@ -4081,17 +4103,6 @@
     "date_closed": null
   },
   {
-    "company": "BDO Canada",
-    "role": "Full-Stack Developer Co-op Intern",
-    "location": "Toronto, ON, Canada; Oakville, ON, Canada; Ottawa, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Full-Stack-Developer--January-2027-_JR7057",
-    "date_posted": "2026-09-14",
-    "date_found": "2026-11-21",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Google",
     "role": "Student Researcher - BS/MS",
     "location": "Montreal, QC, Canada",
@@ -4640,6 +4651,17 @@
     "date_found": "2026-11-12",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "BDO Canada",
+    "role": "Full-Stack Developer Co-op Intern",
+    "location": "Toronto, ON, Canada; Oakville, ON, Canada; Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Full-Stack-Developer--January-2027-_JR7057",
+    "date_posted": "2026-09-14",
+    "date_found": "2026-11-21",
+    "status": "closed",
+    "date_closed": "2026-12-23"
   },
   {
     "company": "Citco",
