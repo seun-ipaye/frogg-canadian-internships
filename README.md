@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**421 open** · 324 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**422 open** · 324 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -26,6 +26,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | --- | --- | --- | --- | --- | --- |
 | Chubb | Summer Intern - Analytics | Markham, ON, Canada | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) | 2026-12-23 | Summer 2027 |
 | Government of Nova Scotia | Agricultural Data Solutions Intern | Bible Hill, NS, Canada | [Apply](https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors) | 2026-12-23 | Winter 2027 |
+| Intel | High Speed Serdes Design Validation PEY Intern | Toronto, ON, Canada | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102) | 2026-12-23 | – |
 | Encepta | Data Architecture Co-op | Burnaby, BC, Canada | [Apply](https://encepta.bamboohr.com/careers/190/) | 2026-12-22 | Winter 2027 |
 | Encepta | Software Developer Co-op | Burnaby, BC, Canada | [Apply](https://encepta.bamboohr.com/careers/189/) | 2026-12-22 | Winter 2027 |
 | GVF Group | Junior AgInt Specialist Intern | Cambridge, ON, Canada | [Apply](https://gvf.bamboohr.com/careers/251/) | 2026-12-22 | – |
