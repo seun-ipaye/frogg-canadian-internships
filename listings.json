@@ -177,17 +177,6 @@
   },
   {
     "company": "Techo-Bloc",
-    "role": "Data Engineering Intern",
-    "location": "Saint-Hubert, Longueuil, QC, Canada",
-    "term": "Winter 2027",
-    "link": "https://jobs.smartrecruiters.com/techo-bloc/744000168557576",
-    "date_posted": "2026-12-22",
-    "date_found": "2026-12-22",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Techo-Bloc",
     "role": "Data Management Intern - Operations",
     "location": "Saint-Hubert, Longueuil, QC, Canada",
     "term": "Winter 2027",
@@ -4682,6 +4671,17 @@
     "link": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
     "date_posted": "2026-09-03",
     "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-23"
+  },
+  {
+    "company": "Techo-Bloc",
+    "role": "Data Engineering Intern",
+    "location": "Saint-Hubert, Longueuil, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.smartrecruiters.com/techo-bloc/744000168557576",
+    "date_posted": "2026-12-22",
+    "date_found": "2026-12-22",
     "status": "closed",
     "date_closed": "2026-12-23"
   },
