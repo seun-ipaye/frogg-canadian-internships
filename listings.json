@@ -3389,17 +3389,6 @@
   },
   {
     "company": "Qualcomm",
-    "role": "Applied AI Engineering Intern - Hardware Systems",
-    "location": "Vancouver, BC, Canada",
-    "term": "Summer 2027",
-    "link": "https://qualcomm.eightfold.ai/careers/job/446721678733",
-    "date_posted": "2026-10-22",
-    "date_found": "2026-10-22",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Qualcomm",
     "role": "Camera Design Implementation Intern",
     "location": "Vancouver, BC, Canada",
     "term": "Summer 2027",
@@ -4704,6 +4693,17 @@
     "link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
     "date_posted": "2026-12-18",
     "date_found": "2026-12-18",
+    "status": "closed",
+    "date_closed": "2026-12-23"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "Applied AI Engineering Intern - Hardware Systems",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721678733",
+    "date_posted": "2026-10-22",
+    "date_found": "2026-10-22",
     "status": "closed",
     "date_closed": "2026-12-23"
   },
