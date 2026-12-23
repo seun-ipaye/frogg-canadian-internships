@@ -1,5 +1,16 @@
 [
   {
+    "company": "Chubb",
+    "role": "Summer Intern - Analytics",
+    "location": "Markham, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746",
+    "date_posted": "2026-12-23",
+    "date_found": "2026-12-22",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Encepta",
     "role": "Data Architecture Co-op",
     "location": "Burnaby, BC, Canada",
@@ -60,6 +71,17 @@
     "location": "Toronto, ON, Canada",
     "term": "Summer 2027",
     "link": "https://rallyassets.bamboohr.com/careers/77/",
+    "date_posted": "2026-12-22",
+    "date_found": "2026-12-22",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Rio Tinto",
+    "role": "Data Engineer Intern",
+    "location": "Montreal, QC, Canada; Labrador City, NL, Canada; Sept-Iles, QC, Canada",
+    "term": "Summer 2027",
+    "link": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
     "date_posted": "2026-12-22",
     "date_found": "2026-12-22",
     "status": "open",
