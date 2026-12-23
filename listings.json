@@ -1,5 +1,16 @@
 [
   {
+    "company": "Amii",
+    "role": "Machine Learning Resident",
+    "location": "Calgary, AB, Canada",
+    "term": "Unspecified",
+    "link": "https://amii.bamboohr.com/careers/263/",
+    "date_posted": "2026-12-23",
+    "date_found": "2026-12-23",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "BDO Canada",
     "role": "Technical Consulting Co-op Intern - Multiple Teams",
     "location": "Toronto, ON, Canada; Calgary, AB, Canada; Oakville, ON, Canada; Ottawa, ON, Canada; Vancouver, BC, Canada; Halifax Regional Municipality, NS, Canada",
@@ -1776,17 +1787,6 @@
     "location": "Waterloo, ON, Canada",
     "term": "Unspecified",
     "link": "https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure",
-    "date_posted": "2026-12-11",
-    "date_found": "2026-12-11",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Mastercard",
-    "role": "Software Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619",
     "date_posted": "2026-12-11",
     "date_found": "2026-12-11",
     "status": "open",
@@ -3641,17 +3641,6 @@
     "date_closed": null
   },
   {
-    "company": "Huawei",
-    "role": "Researcher Intern",
-    "location": "Montreal, QC, Canada; Ottawa, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://huaweicanada.recruitee.com/o/intern-researcher-5",
-    "date_posted": "2026-10-14",
-    "date_found": "2026-11-12",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Microsoft",
     "role": "Research Intern - Machine Learning",
     "location": "Montreal, QC, Canada",
@@ -4664,6 +4653,17 @@
     "date_closed": "2026-12-23"
   },
   {
+    "company": "Huawei",
+    "role": "Researcher Intern",
+    "location": "Montreal, QC, Canada; Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://huaweicanada.recruitee.com/o/intern-researcher-5",
+    "date_posted": "2026-10-14",
+    "date_found": "2026-11-12",
+    "status": "closed",
+    "date_closed": "2026-12-23"
+  },
+  {
     "company": "Kepler Communications",
     "role": "Embedded Software Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -4671,6 +4671,17 @@
     "link": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply",
     "date_posted": "2026-12-22",
     "date_found": "2026-12-22",
+    "status": "closed",
+    "date_closed": "2026-12-23"
+  },
+  {
+    "company": "Mastercard",
+    "role": "Software Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619",
+    "date_posted": "2026-12-11",
+    "date_found": "2026-12-11",
     "status": "closed",
     "date_closed": "2026-12-23"
   },
