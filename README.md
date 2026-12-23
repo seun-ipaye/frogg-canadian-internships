@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**419 open** · 329 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**421 open** · 329 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,11 +24,13 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| BDO Canada | Technical Consulting Co-op Intern - Multiple Teams | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada +3 more | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) | 2026-12-23 | Summer 2027 |
 | Chubb | Summer Intern - Analytics | Markham, ON, Canada | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) | 2026-12-23 | Summer 2027 |
 | Government of Nova Scotia | Agricultural Data Solutions Intern | Bible Hill, NS, Canada | [Apply](https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors) | 2026-12-23 | Winter 2027 |
 | Intel | High Speed Serdes Design Validation PEY Intern | Toronto, ON, Canada | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102) | 2026-12-23 | – |
 | Kepler Communications | Flight Software Engineer Intern | Toronto, ON, Canada | [Apply](https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply) | 2026-12-23 | Summer 2027 |
 | Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168741929) | 2026-12-23 | Winter 2027 |
+| Thomson Reuters | Research Engineer Intern | Toronto, ON, Canada | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059) | 2026-12-23 | Winter 2027 |
 | Encepta | Data Architecture Co-op | Burnaby, BC, Canada | [Apply](https://encepta.bamboohr.com/careers/190/) | 2026-12-22 | Winter 2027 |
 | Encepta | Software Developer Co-op | Burnaby, BC, Canada | [Apply](https://encepta.bamboohr.com/careers/189/) | 2026-12-22 | Winter 2027 |
 | GVF Group | Junior AgInt Specialist Intern | Cambridge, ON, Canada | [Apply](https://gvf.bamboohr.com/careers/251/) | 2026-12-22 | – |
