@@ -99,17 +99,6 @@
     "date_closed": null
   },
   {
-    "company": "Kepler Communications",
-    "role": "Embedded Software Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply",
-    "date_posted": "2026-12-22",
-    "date_found": "2026-12-22",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Rally Assets",
     "role": "Impact Analyst Intern - Two positions available",
     "location": "Toronto, ON, Canada",
@@ -1831,17 +1820,6 @@
     "location": "Sparwood, BC, Canada",
     "term": "Summer 2027",
     "link": "https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply",
-    "date_posted": "2026-12-10",
-    "date_found": "2026-12-10",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Hitachi",
-    "role": "Software Analyst Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861",
     "date_posted": "2026-12-10",
     "date_found": "2026-12-10",
     "status": "open",
@@ -4649,6 +4627,28 @@
     "link": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964",
     "date_posted": "2026-10-19",
     "date_found": "2026-10-19",
+    "status": "closed",
+    "date_closed": "2026-12-23"
+  },
+  {
+    "company": "Hitachi",
+    "role": "Software Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861",
+    "date_posted": "2026-12-10",
+    "date_found": "2026-12-10",
+    "status": "closed",
+    "date_closed": "2026-12-23"
+  },
+  {
+    "company": "Kepler Communications",
+    "role": "Embedded Software Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply",
+    "date_posted": "2026-12-22",
+    "date_found": "2026-12-22",
     "status": "closed",
     "date_closed": "2026-12-23"
   },
