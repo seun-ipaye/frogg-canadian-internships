@@ -1,5 +1,115 @@
 [
   {
+    "company": "AltaLink",
+    "role": "Project Support Co-op",
+    "location": "Calgary, AB, Canada",
+    "term": "Fall 2027",
+    "link": "https://apply.workable.com/altalink/j/59D87FBB0C/apply",
+    "date_posted": "2026-10-30",
+    "date_found": "2026-10-30",
+    "status": "closed",
+    "date_closed": "2026-11-23"
+  },
+  {
+    "company": "AMA",
+    "role": "Architecture Research Intern - Predictive Modelling & Simulations",
+    "location": "Edmonton, AB, Canada",
+    "term": "Unspecified",
+    "link": "https://albertamotorassociation.wd3.myworkdayjobs.com/ama/job/CA-AB-Edmonton-South/Architecture-Research-Intern--Predictive-Modelling---Simulations---12-months_JR102921",
+    "date_posted": "2026-10-23",
+    "date_found": "2026-10-23",
+    "status": "closed",
+    "date_closed": "2026-11-23"
+  },
+  {
+    "company": "Astera Labs",
+    "role": "Firmware Engineer Intern",
+    "location": "Vancouver, BC, Canada",
+    "term": "Unspecified",
+    "link": "https://job-boards.greenhouse.io/asteraearlycareer2026/jobs/4609356005",
+    "date_posted": "2026-06-02",
+    "date_found": "2026-10-05",
+    "status": "closed",
+    "date_closed": "2026-11-23"
+  },
+  {
+    "company": "Ciena",
+    "role": "Services Business Intelligence & Analytics Intern",
+    "location": "Montreal, QC, Canada; Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Montreal/Services-Business-Intelligence---Analytics-Intern_R031851",
+    "date_posted": "2026-10-19",
+    "date_found": "2026-10-19",
+    "status": "closed",
+    "date_closed": "2026-11-23"
+  },
+  {
+    "company": "Global Relay",
+    "role": "Java Developer Co-op",
+    "location": "Halifax Regional Municipality, NS, Canada",
+    "term": "Winter 2027",
+    "link": "https://www.globalrelay.com/careers/jobs?gh_jid=6241594004",
+    "date_posted": "2026-11-03",
+    "date_found": "2026-11-03",
+    "status": "closed",
+    "date_closed": "2026-11-23"
+  },
+  {
+    "company": "MDA Space",
+    "role": "Engineering Intern - Test Procedures Engineering",
+    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=5316ccee-7798-45ab-ab44-613a112b3126",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-11-20",
+    "status": "closed",
+    "date_closed": "2026-11-23"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "Verification Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446721913769",
+    "date_posted": "2026-11-02",
+    "date_found": "2026-11-02",
+    "status": "closed",
+    "date_closed": "2026-11-23"
+  },
+  {
+    "company": "Ribbon",
+    "role": "Software Developer Co-op - Common Cloud Services",
+    "location": "Canada",
+    "term": "Unspecified",
+    "link": "https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/Canada-Quebec-Montreal/Software-Developer---Common-Cloud-Services--Co-Op-_REQ-2026-3079",
+    "date_posted": "2026-11-19",
+    "date_found": "2026-11-21",
+    "status": "closed",
+    "date_closed": "2026-11-23"
+  },
+  {
+    "company": "University of Ottawa",
+    "role": "Research Assistant Intern - Data Analysis",
+    "location": "Ottawa, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/CUPE---Winter2027---Data-Analysis_JR41185",
+    "date_posted": "2026-11-06",
+    "date_found": "2026-11-06",
+    "status": "closed",
+    "date_closed": "2026-11-23"
+  },
+  {
+    "company": "Zurich Insurance",
+    "role": "Data Analytics & AI Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://www.careers.zurich.com/job/Toronto-Data-Analytics-&-AI-Intern-ON/1377641357/?ats=successfactors",
+    "date_posted": "2026-11-16",
+    "date_found": "2026-11-16",
+    "status": "closed",
+    "date_closed": "2026-11-23"
+  },
+  {
     "company": "Blackberry",
     "role": "Hardware Engineering Student Intern - Radar",
     "location": "Waterloo, ON, Canada",
