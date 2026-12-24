@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**422 open** · 333 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**421 open** · 334 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -354,7 +354,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | SiTime | ASIC Digital Verification Engineer Intern | Ottawa, ON, Canada | [Apply](https://job-boards.greenhouse.io/sitimecorporation/jobs/4451161009) | 2026-10-16 | – |
 | Waabi | Safety Methodologies Intern Co-op | Toronto, ON, Canada, SF, Pittsburgh, PA | [Apply](https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f/apply) | 2026-10-16 | Summer 2027 |
 | Capital de Recherche Tower | Machine Learning Intern | Montreal, QC, Canada | [Apply](https://www.tower-research.ca/postes-vacants/?gh_jid=8286965) | 2026-10-15 | – |
-| TechInsights | Software Development Co-op Student | Ottawa, ON, Canada | [Apply](https://techinsights.applytojob.com/apply/3yhis78252/Software-Development-Coop-Student-Winter-2026) | 2026-10-15 | – |
 | Tower Research Capital | Machine Learning Intern | Montreal, QC, Canada | [Apply](https://www.tower-research.com/open-positions/?gh_jid=7077280) | 2026-10-15 | – |
 | Microsoft | Research Intern - Machine Learning | Montreal, QC, Canada | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557040927) | 2026-10-14 | – |
 | Tenstorrent | Systems Intern - Multiple Teams | Toronto, ON, Canada, Vancouver, BC, Canada | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007) | 2026-10-14 | – |
@@ -457,6 +456,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Proofpoint | 🔒 AI Engineer Intern | Washington, Toronto, ON, Canada, California +4 more | 🔒 Closed | 2026-12-18 | – |
 | Qualcomm | 🔒 Applied AI Engineering Intern - Hardware Systems | Vancouver, BC, Canada | 🔒 Closed | 2026-10-22 | Summer 2027 |
 | Sun Life | 🔒 Associate Software Engineer | Waterloo, ON, Canada | 🔒 Closed | 2026-09-03 | – |
+| TechInsights | 🔒 Software Development Co-op Student | Ottawa, ON, Canada | 🔒 Closed | 2026-10-15 | – |
 | Techo-Bloc | 🔒 Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | 🔒 Closed | 2026-12-22 | Winter 2027 |
 | Avnan | 🔒 Electronics Engineering Technologist Co-op | Mississauga, ON, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |
 | Canadian Solar | 🔒 Data Engineer Intern | Kitchener, ON, Canada | 🔒 Closed | 2026-11-19 | – |

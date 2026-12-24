@@ -3630,17 +3630,6 @@
     "date_closed": null
   },
   {
-    "company": "TechInsights",
-    "role": "Software Development Co-op Student",
-    "location": "Ottawa, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://techinsights.applytojob.com/apply/3yhis78252/Software-Development-Coop-Student-Winter-2026",
-    "date_posted": "2026-10-15",
-    "date_found": "2026-10-15",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Tower Research Capital",
     "role": "Machine Learning Intern",
     "location": "Montreal, QC, Canada",
@@ -4759,6 +4748,17 @@
     "link": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
     "date_posted": "2026-09-03",
     "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-23"
+  },
+  {
+    "company": "TechInsights",
+    "role": "Software Development Co-op Student",
+    "location": "Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://techinsights.applytojob.com/apply/3yhis78252/Software-Development-Coop-Student-Winter-2026",
+    "date_posted": "2026-10-15",
+    "date_found": "2026-10-15",
     "status": "closed",
     "date_closed": "2026-12-23"
   },
