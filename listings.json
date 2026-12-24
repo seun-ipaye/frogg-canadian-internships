@@ -693,17 +693,6 @@
     "date_closed": null
   },
   {
-    "company": "Synopsys",
-    "role": "AI Engineering Intern",
-    "location": "Mississauga, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://synopsys.avature.net/careers/JobDetail/20043",
-    "date_posted": "2026-12-16",
-    "date_found": "2026-12-16",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Amii",
     "role": "Machine Learning Resident",
     "location": "Edmonton, AB, Canada",
@@ -4629,6 +4618,17 @@
     "date_found": "2026-11-12",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Synopsys",
+    "role": "AI Engineering Intern",
+    "location": "Mississauga, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://synopsys.avature.net/careers/JobDetail/20043",
+    "date_posted": "2026-12-16",
+    "date_found": "2026-12-16",
+    "status": "closed",
+    "date_closed": "2026-12-24"
   },
   {
     "company": "BDO Canada",
