@@ -1,10 +1,32 @@
 [
   {
+    "company": "Amazon",
+    "role": "Technical Product Manager Intern",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027",
+    "date_posted": "2026-12-24",
+    "date_found": "2026-12-24",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "SOTI",
     "role": "Software Developer Intern - Devops",
     "location": "Mississauga, ON, Canada",
     "term": "Winter 2027",
     "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1",
+    "date_posted": "2026-12-24",
+    "date_found": "2026-12-24",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Type One Energy",
+    "role": "Computational Physicist Intern",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
     "date_posted": "2026-12-24",
     "date_found": "2026-12-24",
     "status": "open",
