@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**427 open** · 312 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**437 open** · 314 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -26,6 +26,18 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | --- | --- | --- | --- | --- | --- |
 | Amii | Machine Learning Resident | Calgary, AB, Canada | [Apply](https://amii.bamboohr.com/careers/266/) | 2026-12-25 | – |
 | Co-operators | Full-Stack Developer Co-op | Kitchener, ON, Canada | [Apply](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) | 2026-12-25 | – |
+| IBM | AI & Automation Data Scientist Intern | Toronto, ON, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) | 2026-12-25 | Summer 2027 |
+| IBM | Application Developer Intern - Contact Centre Solutions | Bedford, NS, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354) | 2026-12-25 | Summer 2027 |
+| IBM | Application Modernization Developer Intern | Montreal, QC, Canada, Toronto, ON, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) | 2026-12-25 | Summer 2027 |
+| IBM | Applied AI Specialist Intern - Front-End Development | Bedford, NS, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056) | 2026-12-25 | Winter 2027 |
+| IBM | Customer Experience Developer Intern | Toronto, ON, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) | 2026-12-25 | Summer 2027 |
+| IBM | Data Services Consultant Intern | Toronto, ON, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) | 2026-12-25 | Summer 2027 |
+| IBM | Data Services Developer Intern | Toronto, ON, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465) | 2026-12-25 | Winter 2027 |
+| IBM | Digital Product and Delivery Consultant Intern | Toronto, ON, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | 2026-12-25 | Summer 2027 |
+| IBM | Federal Software Engineer Intern - Software Engineering | Ottawa, ON, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) | 2026-12-25 | Summer 2027 |
+| IBM | Intern Applied AI Specialist - Cloud Full Stack Development | Bedford, NS, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960) | 2026-12-25 | Summer 2027 |
+| IBM | Microsoft Agentic AI Engineer Intern | Toronto, ON, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595) | 2026-12-25 | Summer 2027 |
+| Ipsos | Research Analyst Co-op - Channel Performance | Toronto, ON, Canada | [Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | 2026-12-25 | – |
 | Township of Springwater | Student – Information Technology/GIS Intern | Minesing, ON, Canada | [Apply](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) | 2026-12-25 | Summer 2027 |
 | Amazon | Technical Product Manager Intern | Vancouver, BC, Canada | [Apply](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | 2026-12-24 | Summer 2027 |
 | SOTI | Software Developer Intern - Devops | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1) | 2026-12-24 | Winter 2027 |
@@ -349,9 +361,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | NVIDIA | PhD Research Intern - AI for Climate and Weather Simulation | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2026949) | 2026-10-21 | Summer 2027 |
 | NVIDIA | Product Management MBA Intern - Gaming, Content Creation, And PC AI | Canada, Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962) | 2026-10-21 | Summer 2027 |
 | Eclipse Automation | Automation Service Solutions Co-op | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220) | 2026-10-20 | – |
-| Eclipse Automation | Electrical Engineering Hardware Design Co-op | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4248) | 2026-10-20 | – |
 | Eclipse Automation | Software Design Co-op - Nuclear | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4245) | 2026-10-20 | – |
-| Eclipse Automation | Software Developer Co-op | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225) | 2026-10-20 | – |
 | Steel | Software Engineer Intern | Toronto, ON, Canada | [Apply](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application?embed=true) | 2026-10-20 | Summer 2027 |
 | Eclipse Automation | Hardware Design Co-op | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4201) | 2026-10-19 | – |
 | Eclipse Automation | Software Design Co-op - Nuclear | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199) | 2026-10-17 | – |
@@ -451,6 +461,8 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | LLM Researcher Intern - Agentic AI - RL | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl) | 2026-05-08 | – |
 | Huawei | Physical AI Researcher Intern | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) | 2026-05-08 | – |
 | Squarepoint Capital | Software Developer Intern | Montreal, QC, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=7905463) | 2026-05-07 | Fall 2026 |
+| Eclipse Automation | 🔒 Electrical Engineering Hardware Design Co-op | Cambridge, ON, Canada | 🔒 Closed | 2026-10-20 | – |
+| Eclipse Automation | 🔒 Software Developer Co-op | Cambridge, ON, Canada | 🔒 Closed | 2026-10-20 | – |
 | Huawei | 🔒 Intern Researcher - AI Foundation Model Training | Markham, ON, Canada | 🔒 Closed | 2026-04-28 | – |
 | Synopsys | 🔒 AI Engineering Intern | Mississauga, ON, Canada | 🔒 Closed | 2026-12-16 | Summer 2027 |
 | BDO Canada | 🔒 Full-Stack Developer Co-op Intern | Toronto, ON, Canada, Oakville, ON, Canada, Ottawa, ON, Canada | 🔒 Closed | 2026-09-14 | Winter 2027 |

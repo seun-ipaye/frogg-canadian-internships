@@ -22,6 +22,138 @@
     "date_closed": null
   },
   {
+    "company": "IBM",
+    "role": "AI & Automation Data Scientist Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "IBM",
+    "role": "Application Developer Intern - Contact Centre Solutions",
+    "location": "Bedford, NS, Canada",
+    "term": "Summer 2027",
+    "link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "IBM",
+    "role": "Application Modernization Developer Intern",
+    "location": "Montreal, QC, Canada; Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "IBM",
+    "role": "Applied AI Specialist Intern - Front-End Development",
+    "location": "Bedford, NS, Canada",
+    "term": "Winter 2027",
+    "link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "IBM",
+    "role": "Customer Experience Developer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "IBM",
+    "role": "Data Services Consultant Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "IBM",
+    "role": "Data Services Developer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "IBM",
+    "role": "Digital Product and Delivery Consultant Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "IBM",
+    "role": "Federal Software Engineer Intern - Software Engineering",
+    "location": "Ottawa, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "IBM",
+    "role": "Intern Applied AI Specialist - Cloud Full Stack Development",
+    "location": "Bedford, NS, Canada",
+    "term": "Summer 2027",
+    "link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "IBM",
+    "role": "Microsoft Agentic AI Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Ipsos",
+    "role": "Research Analyst Co-op - Channel Performance",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Township of Springwater",
     "role": "Student – Information Technology/GIS Intern",
     "location": "Minesing, ON, Canada",
@@ -3576,32 +3708,10 @@
   },
   {
     "company": "Eclipse Automation",
-    "role": "Electrical Engineering Hardware Design Co-op",
-    "location": "Cambridge, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4248",
-    "date_posted": "2026-10-20",
-    "date_found": "2026-12-14",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Eclipse Automation",
     "role": "Software Design Co-op - Nuclear",
     "location": "Cambridge, ON, Canada",
     "term": "Unspecified",
     "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4245",
-    "date_posted": "2026-10-20",
-    "date_found": "2026-12-14",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Eclipse Automation",
-    "role": "Software Developer Co-op",
-    "location": "Cambridge, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225",
     "date_posted": "2026-10-20",
     "date_found": "2026-12-14",
     "status": "open",
@@ -4695,6 +4805,28 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Eclipse Automation",
+    "role": "Electrical Engineering Hardware Design Co-op",
+    "location": "Cambridge, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4248",
+    "date_posted": "2026-10-20",
+    "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-25"
+  },
+  {
+    "company": "Eclipse Automation",
+    "role": "Software Developer Co-op",
+    "location": "Cambridge, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225",
+    "date_posted": "2026-10-20",
+    "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-25"
   },
   {
     "company": "Huawei",
