@@ -11,6 +11,28 @@
     "date_closed": null
   },
   {
+    "company": "Co-operators",
+    "role": "Full-Stack Developer Co-op",
+    "location": "Kitchener, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Township of Springwater",
+    "role": "Student – Information Technology/GIS Intern",
+    "location": "Minesing, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Amazon",
     "role": "Technical Product Manager Intern",
     "location": "Vancouver, BC, Canada",
