@@ -3707,17 +3707,6 @@
     "date_closed": null
   },
   {
-    "company": "Eclipse Automation",
-    "role": "Software Design Co-op - Nuclear",
-    "location": "Cambridge, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4245",
-    "date_posted": "2026-10-20",
-    "date_found": "2026-12-14",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Steel",
     "role": "Software Engineer Intern",
     "location": "Toronto, ON, Canada",
@@ -3735,17 +3724,6 @@
     "term": "Unspecified",
     "link": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4201",
     "date_posted": "2026-10-19",
-    "date_found": "2026-12-14",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Eclipse Automation",
-    "role": "Software Design Co-op - Nuclear",
-    "location": "Cambridge, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199",
-    "date_posted": "2026-10-17",
     "date_found": "2026-12-14",
     "status": "open",
     "date_closed": null
@@ -4801,6 +4779,28 @@
     "location": "Cambridge, ON, Canada",
     "term": "Unspecified",
     "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4248",
+    "date_posted": "2026-10-20",
+    "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-25"
+  },
+  {
+    "company": "Eclipse Automation",
+    "role": "Software Design Co-op - Nuclear",
+    "location": "Cambridge, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199",
+    "date_posted": "2026-10-17",
+    "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-25"
+  },
+  {
+    "company": "Eclipse Automation",
+    "role": "Software Design Co-op - Nuclear",
+    "location": "Cambridge, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4245",
     "date_posted": "2026-10-20",
     "date_found": "2026-12-14",
     "status": "closed",
