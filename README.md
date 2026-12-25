@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**444 open** · 319 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**445 open** · 319 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -38,6 +38,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Deloitte | Tech & Transformation Co-op/Intern - Engineering | Montreal, QC, Canada, Toronto, ON, Canada | [Apply](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors) | 2026-12-25 | Winter 2027 |
 | Deloitte | Tech & Transformation Intern - AI & Data-Data Modernization & Migration | Montreal, QC, Canada | [Apply](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?ats=successfactors) | 2026-12-25 | Summer 2027 |
 | Deloitte | Technology and Transformation Intern - AI and Data, Data Modernization and Migration | Montreal, QC, Canada | [Apply](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors) | 2026-12-25 | Summer 2027 |
+| District Municipality of Muskoka | Summer Student - 911 Verification Intern - Verification | Bracebridge, ON, Canada | [Apply](https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62) | 2026-12-25 | Summer 2027 |
 | IBM | AI & Automation Data Scientist Intern | Toronto, ON, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) | 2026-12-25 | Summer 2027 |
 | IBM | Application Developer Intern - Contact Centre Solutions | Bedford, NS, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354) | 2026-12-25 | Summer 2027 |
 | IBM | Application Modernization Developer Intern | Montreal, QC, Canada, Toronto, ON, Canada | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) | 2026-12-25 | Summer 2027 |
