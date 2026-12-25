@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**437 open** · 314 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**436 open** · 315 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -365,7 +365,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Steel | Software Engineer Intern | Toronto, ON, Canada | [Apply](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application?embed=true) | 2026-10-20 | Summer 2027 |
 | Eclipse Automation | Hardware Design Co-op | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4201) | 2026-10-19 | – |
 | Eclipse Automation | Software Design Co-op - Nuclear | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199) | 2026-10-17 | – |
-| Eclipse Automation | Software Developer Co-op | Cambridge, ON, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4184) | 2026-10-16 | – |
 | SiTime | ASIC Digital Verification Engineer Co-op | Ottawa, ON, Canada | [Apply](https://job-boards.greenhouse.io/sitimecorporation/jobs/4452852009) | 2026-10-16 | Winter 2027 |
 | SiTime | ASIC Digital Verification Engineer Intern | Ottawa, ON, Canada | [Apply](https://job-boards.greenhouse.io/sitimecorporation/jobs/4451161009) | 2026-10-16 | – |
 | Waabi | Safety Methodologies Intern Co-op | Toronto, ON, Canada, SF, Pittsburgh, PA | [Apply](https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f/apply) | 2026-10-16 | Summer 2027 |
@@ -462,6 +461,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | Physical AI Researcher Intern | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) | 2026-05-08 | – |
 | Squarepoint Capital | Software Developer Intern | Montreal, QC, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=7905463) | 2026-05-07 | Fall 2026 |
 | Eclipse Automation | 🔒 Electrical Engineering Hardware Design Co-op | Cambridge, ON, Canada | 🔒 Closed | 2026-10-20 | – |
+| Eclipse Automation | 🔒 Software Developer Co-op | Cambridge, ON, Canada | 🔒 Closed | 2026-10-16 | – |
 | Eclipse Automation | 🔒 Software Developer Co-op | Cambridge, ON, Canada | 🔒 Closed | 2026-10-20 | – |
 | Huawei | 🔒 Intern Researcher - AI Foundation Model Training | Markham, ON, Canada | 🔒 Closed | 2026-04-28 | – |
 | Synopsys | 🔒 AI Engineering Intern | Mississauga, ON, Canada | 🔒 Closed | 2026-12-16 | Summer 2027 |

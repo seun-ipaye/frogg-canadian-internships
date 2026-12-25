@@ -3751,17 +3751,6 @@
     "date_closed": null
   },
   {
-    "company": "Eclipse Automation",
-    "role": "Software Developer Co-op",
-    "location": "Cambridge, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4184",
-    "date_posted": "2026-10-16",
-    "date_found": "2026-12-14",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "SiTime",
     "role": "ASIC Digital Verification Engineer Co-op",
     "location": "Ottawa, ON, Canada",
@@ -4813,6 +4802,17 @@
     "term": "Unspecified",
     "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4248",
     "date_posted": "2026-10-20",
+    "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-25"
+  },
+  {
+    "company": "Eclipse Automation",
+    "role": "Software Developer Co-op",
+    "location": "Cambridge, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4184",
+    "date_posted": "2026-10-16",
     "date_found": "2026-12-14",
     "status": "closed",
     "date_closed": "2026-12-25"
