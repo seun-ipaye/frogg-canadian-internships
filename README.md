@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**481 open** · 316 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**482 open** · 316 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -51,6 +51,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Precision Drilling Corporation | Drilling Engineering Intern | Calgary, AB, Canada | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Drilling-Engineering-Intern-AB-T2P-1G1/1458751000/?ats=successfactors) | 2026-12-26 | Summer 2027 |
 | Precision Drilling Corporation | Energy & Emissions Intern | Calgary, AB, Canada | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Energy-&-Emissions-Intern-AB-T2P-1G1/1459884900/?ats=successfactors) | 2026-12-26 | Summer 2027 |
 | Precision Drilling Corporation | Rig Automation Software Engineer Intern | Nisku, AB, Canada | [Apply](https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors) | 2026-12-26 | Summer 2027 |
+| Simon-Kucher | Data Science Intern - Elevate | Toronto, ON, Canada | [Apply](https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher) | 2026-12-26 | Summer 2027 |
 | Trench Group | AI & ML Developer Intern | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench) | 2026-12-26 | – |
 | Trench Group | AI & ML Intern | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) | 2026-12-26 | Winter 2027 |
 | Trench Group | AI & Robotics Intern | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) | 2026-12-26 | – |
