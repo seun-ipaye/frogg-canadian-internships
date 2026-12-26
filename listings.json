@@ -286,17 +286,6 @@
     "date_closed": null
   },
   {
-    "company": "Ipsos",
-    "role": "Research Analyst Co-op - Channel Performance",
-    "location": "Toronto, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335",
-    "date_posted": "2026-12-25",
-    "date_found": "2026-12-25",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Municipality of Chatham-Kent",
     "role": "Student Geographic Information Systems Intern - GIS",
     "location": "Chatham-Kent, ON, Canada",
@@ -4979,6 +4968,17 @@
     "link": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225",
     "date_posted": "2026-10-20",
     "date_found": "2026-12-14",
+    "status": "closed",
+    "date_closed": "2026-12-25"
+  },
+  {
+    "company": "Ipsos",
+    "role": "Research Analyst Co-op - Channel Performance",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25",
     "status": "closed",
     "date_closed": "2026-12-25"
   },
