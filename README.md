@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**475 open** · 316 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**476 open** · 316 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -44,6 +44,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Canadian National Railway | Software Engineering Developer Intern | Canada | [Apply](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors) | 2026-12-26 | Summer 2027 |
 | Canadian National Railway | Software Engineering Developer Intern | Canada | [Apply](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608952617/?ats=successfactors) | 2026-12-26 | – |
 | Canadian National Railway | Software Engineering Intern | Canada | [Apply](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors) | 2026-12-26 | Summer 2027 |
+| Interfor | GIS Intern | Castlegar, BC, Canada, Grand Forks, BC, Canada | [Apply](https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor) | 2026-12-26 | Summer 2027 |
 | Lincoln Electric | Software Engineer Intern | Hamilton, ON, Canada | [Apply](https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-%28Remote-Canada%29-ON-L9H-7L8/1458131633/?ats=successfactors) | 2026-12-26 | Winter 2027 |
 | Precision Drilling Corporation | Data Developer Intern | Calgary, AB, Canada | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Data-Developer-Intern-AB-T2P-1G1/1458745400/?ats=successfactors) | 2026-12-26 | Summer 2027 |
 | Precision Drilling Corporation | Drilling Engineering Intern | Calgary, AB, Canada | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Drilling-Engineering-Intern-AB-T2P-1G1/1458751000/?ats=successfactors) | 2026-12-26 | Summer 2027 |
