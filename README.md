@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**464 open** · 315 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**472 open** · 316 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -43,6 +43,10 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Canadian National Railway | Software Engineering Developer Intern | Canada | [Apply](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608952617/?ats=successfactors) | 2026-12-26 | – |
 | Canadian National Railway | Software Engineering Intern | Canada | [Apply](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors) | 2026-12-26 | Summer 2027 |
 | Lincoln Electric | Software Engineer Intern | Hamilton, ON, Canada | [Apply](https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-%28Remote-Canada%29-ON-L9H-7L8/1458131633/?ats=successfactors) | 2026-12-26 | Winter 2027 |
+| Precision Drilling Corporation | Data Developer Intern | Calgary, AB, Canada | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Data-Developer-Intern-AB-T2P-1G1/1458745400/?ats=successfactors) | 2026-12-26 | Summer 2027 |
+| Precision Drilling Corporation | Drilling Engineering Intern | Calgary, AB, Canada | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Drilling-Engineering-Intern-AB-T2P-1G1/1458751000/?ats=successfactors) | 2026-12-26 | Summer 2027 |
+| Precision Drilling Corporation | Energy & Emissions Intern | Calgary, AB, Canada | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Energy-&-Emissions-Intern-AB-T2P-1G1/1459884900/?ats=successfactors) | 2026-12-26 | Summer 2027 |
+| Precision Drilling Corporation | Rig Automation Software Engineer Intern | Nisku, AB, Canada | [Apply](https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors) | 2026-12-26 | Summer 2027 |
 | Amii | Machine Learning Resident | Calgary, AB, Canada | [Apply](https://amii.bamboohr.com/careers/266/) | 2026-12-25 | – |
 | Autodesk | Cloud Developer Intern - Time Tracking | Montreal, QC, Canada | [Apply](https://autodesk.eightfold.ai/careers/job/1443154510155) | 2026-12-25 | Summer 2027 |
 | Autodesk | Product Management Intern - Manufacturing | Toronto, ON, Canada | [Apply](https://autodesk.eightfold.ai/careers/job/1443154162149) | 2026-12-25 | Winter 2027 |
@@ -73,7 +77,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Township of Springwater | Student – Information Technology/GIS Intern | Minesing, ON, Canada | [Apply](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) | 2026-12-25 | Summer 2027 |
 | Amazon | Technical Product Manager Intern | Vancouver, BC, Canada | [Apply](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | 2026-12-24 | Summer 2027 |
 | SOTI | Software Developer Intern - Devops | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1) | 2026-12-24 | Winter 2027 |
-| Type One Energy | Computational Physicist Intern | Vancouver, BC, Canada | [Apply](https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554) | 2026-12-24 | Summer 2027 |
 | Amii | Machine Learning Resident | Calgary, AB, Canada | [Apply](https://amii.bamboohr.com/careers/263/) | 2026-12-23 | – |
 | Analog Devices | AI and Agentic Engineering Intern | San Jose, CA, Canada, United States | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126) | 2026-12-23 | – |
 | BDO Canada | Technical Consulting Co-op Intern - Multiple Teams | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada +3 more | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) | 2026-12-23 | Summer 2027 |
@@ -140,6 +143,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Superhuman | Machine Learning Research Intern | Toronto, ON, Canada, NYC | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true) | 2026-12-16 | – |
 | Amii | Machine Learning Resident | Edmonton, AB, Canada | [Apply](https://amii.bamboohr.com/careers/258/) | 2026-12-15 | – |
 | Canadian Strategic Missions | Engineering Intern | Waterloo, ON, Canada | [Apply](https://csmc.bamboohr.com/careers/66/) | 2026-12-15 | – |
+| CDPQ | Quantitative Finance Intern | Montreal, QC, Canada | [Apply](https://cdpq.wd10.myworkdayjobs.com/CDPQ-recrutement-universitaire/job/Montreal/Bassin-de-stages---Finance-quantitative--ds-septembre-2027-_R05235) | 2026-12-15 | Fall 2027 |
 | Celestica | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | Ontario, Canada | [Apply](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) | 2026-12-15 | Summer 2027 |
 | Celestica | Engineering AI Development Intern | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors) | 2026-12-15 | Winter 2027 |
 | Celestica | Engineering Data Analytics Intern | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors) | 2026-12-15 | Summer 2027 |
@@ -284,6 +288,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Wayve | Intern | London, UK, Sunnyvale, CA, Vancouver, BC, Canada | [Apply](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1/application?embed=true) | 2026-12-02 | – |
 | WSP | Electrical Engineering Intern - Multiple Teams | Sherbrooke, QC, Canada | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100185) | 2026-12-02 | – |
 | Bruce Power | Data Analytics Development Student Intern | Ontario, Canada | [Apply](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343) | 2026-12-01 | – |
+| Helm Operations | Software Developer Co-op | British Columbia, Canada | [Apply](https://volarisgroup.wd3.myworkdayjobs.com/helmoperations/job/REMOTE---British-Columbia-Canada/Software-Developer_R71079-1) | 2026-12-01 | – |
 | Magna | AI Vision & Machine Learning Co-op | Brampton, ON, Canada | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147) | 2026-12-01 | – |
 | NVIDIA | Deep Learning Applied Research Intern | Toronto, ON, Canada | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214) | 2026-12-01 | Summer 2027 |
 | NVIDIA | Deep Learning Software Engineer Intern | Toronto, ON, Canada, Canada, Remote in Canada | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) | 2026-12-01 | Summer 2027 |
@@ -324,6 +329,9 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | Researcher Intern - Mathematical Foundations of Differentiable World Models | Ottawa, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-mathematical-foundations-of-differentiable-world-models) | 2026-11-20 | – |
 | Microsoft | Research Intern - AI Serving Systems and Hardware | Vancouver, BC, Canada | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557076203) | 2026-11-20 | – |
 | Pason Systems | Software Developer Intern - Datahub | Calgary, AB, Canada | [Apply](https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8) | 2026-11-20 | Summer 2027 |
+| Price Industries | Applications Assistant Intern | Winnipeg, MB, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5174) | 2026-11-20 | Summer 2027 |
+| Price Industries | Embedded Systems Design Assistant Intern | Winnipeg, MB, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5168) | 2026-11-20 | Summer 2027 |
+| Price Industries | Systems Assistant Intern | Winnipeg, MB, Canada | [Apply](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5144) | 2026-11-20 | Summer 2027 |
 | Georgian Partners Growth | Physical AI and Robotics Intern | Toronto, ON, Canada | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application?embed=true) | 2026-11-19 | Summer 2027 |
 | Horizon Trading Solutions | Java Developer Intern | Montreal, QC, Canada, Paris, France, Nantes, France +2 more | [Apply](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101) | 2026-11-19 | – |
 | Horizon Trading Solutions | Java Developer Intern | Montreal, QC, Canada | [Apply](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011271101) | 2026-11-19 | – |
@@ -488,6 +496,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | LLM Researcher Intern - Agentic AI - RL | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl) | 2026-05-08 | – |
 | Huawei | Physical AI Researcher Intern | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) | 2026-05-08 | – |
 | Squarepoint Capital | Software Developer Intern | Montreal, QC, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=7905463) | 2026-05-07 | Fall 2026 |
+| Type One Energy | 🔒 Computational Physicist Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-12-24 | Summer 2027 |
 | Eclipse Automation | 🔒 Automation Service Solutions Co-op | Cambridge, ON, Canada | 🔒 Closed | 2026-10-20 | – |
 | Eclipse Automation | 🔒 Electrical Engineering Hardware Design Co-op | Cambridge, ON, Canada | 🔒 Closed | 2026-10-20 | – |
 | Eclipse Automation | 🔒 Hardware Design Co-op | Cambridge, ON, Canada | 🔒 Closed | 2026-10-19 | – |

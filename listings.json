@@ -209,6 +209,50 @@
     "date_closed": null
   },
   {
+    "company": "Precision Drilling Corporation",
+    "role": "Data Developer Intern",
+    "location": "Calgary, AB, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.precisiondrilling.com/job/Calgary-Data-Developer-Intern-AB-T2P-1G1/1458745400/?ats=successfactors",
+    "date_posted": "2026-12-26",
+    "date_found": "2026-12-26",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Precision Drilling Corporation",
+    "role": "Drilling Engineering Intern",
+    "location": "Calgary, AB, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.precisiondrilling.com/job/Calgary-Drilling-Engineering-Intern-AB-T2P-1G1/1458751000/?ats=successfactors",
+    "date_posted": "2026-12-26",
+    "date_found": "2026-12-26",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Precision Drilling Corporation",
+    "role": "Energy & Emissions Intern",
+    "location": "Calgary, AB, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.precisiondrilling.com/job/Calgary-Energy-&-Emissions-Intern-AB-T2P-1G1/1459884900/?ats=successfactors",
+    "date_posted": "2026-12-26",
+    "date_found": "2026-12-26",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Precision Drilling Corporation",
+    "role": "Rig Automation Software Engineer Intern",
+    "location": "Nisku, AB, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors",
+    "date_posted": "2026-12-26",
+    "date_found": "2026-12-26",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Amii",
     "role": "Machine Learning Resident",
     "location": "Calgary, AB, Canada",
@@ -533,17 +577,6 @@
     "location": "Mississauga, ON, Canada",
     "term": "Winter 2027",
     "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1",
-    "date_posted": "2026-12-24",
-    "date_found": "2026-12-24",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Type One Energy",
-    "role": "Computational Physicist Intern",
-    "location": "Vancouver, BC, Canada",
-    "term": "Summer 2027",
-    "link": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
     "date_posted": "2026-12-24",
     "date_found": "2026-12-24",
     "status": "open",
@@ -1272,6 +1305,17 @@
     "link": "https://csmc.bamboohr.com/careers/66/",
     "date_posted": "2026-12-15",
     "date_found": "2026-12-15",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "CDPQ",
+    "role": "Quantitative Finance Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Fall 2027",
+    "link": "https://cdpq.wd10.myworkdayjobs.com/CDPQ-recrutement-universitaire/job/Montreal/Bassin-de-stages---Finance-quantitative--ds-septembre-2027-_R05235",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-26",
     "status": "open",
     "date_closed": null
   },
@@ -2860,6 +2904,17 @@
     "date_closed": null
   },
   {
+    "company": "Helm Operations",
+    "role": "Software Developer Co-op",
+    "location": "British Columbia, Canada",
+    "term": "Unspecified",
+    "link": "https://volarisgroup.wd3.myworkdayjobs.com/helmoperations/job/REMOTE---British-Columbia-Canada/Software-Developer_R71079-1",
+    "date_posted": "2026-12-01",
+    "date_found": "2026-12-26",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Magna",
     "role": "AI Vision & Machine Learning Co-op",
     "location": "Brampton, ON, Canada",
@@ -3296,6 +3351,39 @@
     "link": "https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8",
     "date_posted": "2026-11-20",
     "date_found": "2026-11-20",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Price Industries",
+    "role": "Applications Assistant Intern",
+    "location": "Winnipeg, MB, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5174",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-12-26",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Price Industries",
+    "role": "Embedded Systems Design Assistant Intern",
+    "location": "Winnipeg, MB, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5168",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-12-26",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Price Industries",
+    "role": "Systems Assistant Intern",
+    "location": "Winnipeg, MB, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5144",
+    "date_posted": "2026-11-20",
+    "date_found": "2026-12-26",
     "status": "open",
     "date_closed": null
   },
@@ -5102,6 +5190,17 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Type One Energy",
+    "role": "Computational Physicist Intern",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
+    "date_posted": "2026-12-24",
+    "date_found": "2026-12-24",
+    "status": "closed",
+    "date_closed": "2026-12-26"
   },
   {
     "company": "Eclipse Automation",
