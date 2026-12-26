@@ -11,6 +11,28 @@
     "date_closed": null
   },
   {
+    "company": "Alstom",
+    "role": "Data Science & AI Intern - Quality",
+    "location": "St-Bruno-de-Montarville, QC, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors",
+    "date_posted": "2026-12-26",
+    "date_found": "2026-12-26",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Alstom",
+    "role": "Methods and Tools Intern 1",
+    "location": "St-Bruno-de-Montarville, QC, Canada",
+    "term": "Unspecified",
+    "link": "https://jobsearch.alstom.com/job/Saint-Bruno-Stagiaire-m%C3%A9thodes-et-outils-1-QC/1459891133/?ats=successfactors",
+    "date_posted": "2026-12-26",
+    "date_found": "2026-12-26",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Canadian National Railway",
     "role": "Advanced Technology Engineering Intern",
     "location": "Canada",
@@ -247,6 +269,17 @@
     "location": "Nisku, AB, Canada",
     "term": "Summer 2027",
     "link": "https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors",
+    "date_posted": "2026-12-26",
+    "date_found": "2026-12-26",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Voith",
+    "role": "Software Development & Digital Transformation Intern",
+    "location": "Hawkesbury, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.voith.com/job/Hawkesbury,-Ontario-(CA)-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors",
     "date_posted": "2026-12-26",
     "date_found": "2026-12-26",
     "status": "open",
