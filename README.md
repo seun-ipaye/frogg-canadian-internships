@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**479 open** · 318 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**477 open** · 320 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -316,8 +316,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Marvell | Model Correlation & SI Intern Co-op | Ottawa, ON, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Model-Correlation---SI-Intern--MS-PhD----Co-Op-2027_2604159) | 2026-11-30 | – |
 | Qualcomm | Embedded Software Engineering Intern - Interim Engineering Intern - Systems | Markham, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446722433802) | 2026-11-30 | Summer 2027 |
 | Bank of Montreal | Agile Center of Excellence Co-op Intern - 4 Months | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3) | 2026-11-27 | Summer 2027 |
-| Bank of Montreal | Business Analyst Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3) | 2026-11-27 | Summer 2027 |
-| Bank of Montreal | Product Associate Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2) | 2026-11-27 | Summer 2027 |
 | Intercept | Analytics & Intelligence Co-op | Toronto, ON, Canada | [Apply](https://intercept.bamboohr.com/careers/50/) | 2026-11-27 | Summer 2027 |
 | Intercept | Product Co-op | Toronto, ON, Canada | [Apply](https://intercept.bamboohr.com/careers/48/) | 2026-11-27 | Summer 2027 |
 | Intercept | Solutions Engineer Co-op | Toronto, ON, Canada | [Apply](https://intercept.bamboohr.com/careers/49/) | 2026-11-27 | Summer 2027 |
@@ -503,8 +501,10 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | LLM Researcher Intern - Agentic AI - RL | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl) | 2026-05-08 | – |
 | Huawei | Physical AI Researcher Intern | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) | 2026-05-08 | – |
 | Squarepoint Capital | Software Developer Intern | Montreal, QC, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=7905463) | 2026-05-07 | Fall 2026 |
+| Bank of Montreal | 🔒 Business Analyst Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-27 | Summer 2027 |
 | Bank of Montreal | 🔒 Data Analyst Intern Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-11-30 | Summer 2027 |
 | Bank of Montreal | 🔒 Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada | 🔒 Closed | 2026-11-30 | Summer 2027 |
+| Bank of Montreal | 🔒 Product Associate Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-27 | Summer 2027 |
 | Bank of Montreal | 🔒 Valuation Product Controls Analyst Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-30 | Summer 2027 |
 | Type One Energy | 🔒 Computational Physicist Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-12-24 | Summer 2027 |
 | Eclipse Automation | 🔒 Automation Service Solutions Co-op | Cambridge, ON, Canada | 🔒 Closed | 2026-10-20 | – |
