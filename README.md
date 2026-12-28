@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**496 open** · 312 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**504 open** · 312 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,6 +24,9 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| ARC Resources | Data Services Co-op | Calgary, AB, Canada | [Apply](https://careers.arcresources.com/job/Calgary-Data-Services-Co-op-Student-Albe/606239017/?ats=successfactors) | 2026-12-28 | Winter 2027 |
+| ARC Resources | Enablement and Reporting Summer Student Intern | Calgary, AB, Canada | [Apply](https://careers.arcresources.com/job/Calgary-Enablement-and-Reporting-Summer-Student-Albe/606242117/?ats=successfactors) | 2026-12-28 | Summer 2027 |
+| ARC Resources | Information Management Summer Intern | Calgary, AB, Canada | [Apply](https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117/?ats=successfactors) | 2026-12-28 | Summer 2027 |
 | Bank of Montreal | Agile Center of Excellence Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-1) | 2026-12-28 | Summer 2027 |
 | Bank of Montreal | Agile Center of Excellence Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148) | 2026-12-28 | Summer 2027 |
 | Bank of Montreal | Business Analyst Co-op Intern - Summer 2027, 4 Months | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1) | 2026-12-28 | Summer 2027 |
@@ -51,6 +54,11 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1) | 2026-12-28 | Summer 2027 |
 | Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1) | 2026-12-28 | Summer 2027 |
 | Canadian Tire | Digital Customer Experience Student Intern | Oakville, ON, Canada | [Apply](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644) | 2026-12-28 | Summer 2027 |
+| MaRS Discovery District | Content Intern | Toronto, ON, Canada | [Apply](https://marsdd.bamboohr.com/careers/141/) | 2026-12-28 | Summer 2027 |
+| Trans Mountain | Indigenous Relations Summer Student Intern | Calgary, AB, Canada | [Apply](https://careers.transmountain.com/job/Calgary-Indigenous-Relations,-Summer-Student-Albe/1291849547/?ats=successfactors) | 2026-12-28 | Summer 2027 |
+| Trans Mountain | IT Enablement & Innovation Intern | Calgary, AB, Canada | [Apply](https://careers.transmountain.com/job/Calgary-IT-Enablement-&-Innovation,-Summer-Student-Albe/1291874447/?ats=successfactors) | 2026-12-28 | Summer 2027 |
+| Trans Mountain | IT Optimization and Innovation Intern | Calgary, AB, Canada | [Apply](https://careers.transmountain.com/job/Calgary-Optimisation-IT-et-innovation,-emploi-d'%C3%A9t%C3%A9-Albe/1291874347/?ats=successfactors) | 2026-12-28 | Summer 2027 |
+| Trans Mountain | Student Intern - Indigenous Relations | Calgary, AB, Canada | [Apply](https://careers.transmountain.com/job/Calgary-%C3%89tudiant%28e%29-d'%C3%A9t%C3%A9,-Relations-avec-les-Autochtones-Albe/1291849447/?ats=successfactors) | 2026-12-28 | Summer 2027 |
 | Aecon Group | GIS Analyst Co-op | Toronto, ON, Canada | [Apply](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors) | 2026-12-26 | Summer 2027 |
 | Alstom | Data Science & AI Intern - Quality | St-Bruno-de-Montarville, QC, Canada | [Apply](https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-%28Winter-2027%29-QC/1459891033/?ats=successfactors) | 2026-12-26 | Winter 2027 |
 | Alstom | Methods and Tools Intern 1 | St-Bruno-de-Montarville, QC, Canada | [Apply](https://jobsearch.alstom.com/job/Saint-Bruno-Stagiaire-m%C3%A9thodes-et-outils-1-QC/1459891133/?ats=successfactors) | 2026-12-26 | – |
