@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**539 open** · 310 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**540 open** · 310 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -32,6 +32,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | OMERS | Investment Data Operations Analyst Intern | Toronto, ON, Canada | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649) | 2026-12-29 | Summer 2027 |
 | OMERS | Software Engineer Co-op | Toronto, ON, Canada | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655) | 2026-12-29 | Summer 2027 |
 | RidgeTech Automation | Integrated Software Co-op | Cambridge, ON, Canada | [Apply](https://ridgetech.bamboohr.com/careers/112/) | 2026-12-29 | Winter 2027 |
+| Turner & Townsend | Digital Intern Co-op | Toronto, ON, Canada | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954) | 2026-12-29 | – |
 | ARC Resources | Data Services Co-op | Calgary, AB, Canada | [Apply](https://careers.arcresources.com/job/Calgary-Data-Services-Co-op-Student-Albe/606239017/?ats=successfactors) | 2026-12-28 | Winter 2027 |
 | ARC Resources | Enablement and Reporting Summer Student Intern | Calgary, AB, Canada | [Apply](https://careers.arcresources.com/job/Calgary-Enablement-and-Reporting-Summer-Student-Albe/606242117/?ats=successfactors) | 2026-12-28 | Summer 2027 |
 | ARC Resources | Information Management Summer Intern | Calgary, AB, Canada | [Apply](https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117/?ats=successfactors) | 2026-12-28 | Summer 2027 |
