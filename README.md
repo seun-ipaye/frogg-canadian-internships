@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**533 open** · 308 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**538 open** · 308 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -24,6 +24,11 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
+| OMERS | Data Analyst Intern - Capital Market Finance | Toronto, ON, Canada | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648) | 2026-12-29 | Summer 2027 |
+| OMERS | Data Engineering Student Intern - Analytics & AI, 8 Months | Toronto, ON, Canada | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653) | 2026-12-29 | Summer 2027 |
+| OMERS | Full-Stack Developer Intern | Toronto, ON, Canada | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654) | 2026-12-29 | Summer 2027 |
+| OMERS | Investment Data Operations Analyst Intern | Toronto, ON, Canada | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649) | 2026-12-29 | Summer 2027 |
+| OMERS | Software Engineer Co-op | Toronto, ON, Canada | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655) | 2026-12-29 | Summer 2027 |
 | ARC Resources | Data Services Co-op | Calgary, AB, Canada | [Apply](https://careers.arcresources.com/job/Calgary-Data-Services-Co-op-Student-Albe/606239017/?ats=successfactors) | 2026-12-28 | Winter 2027 |
 | ARC Resources | Enablement and Reporting Summer Student Intern | Calgary, AB, Canada | [Apply](https://careers.arcresources.com/job/Calgary-Enablement-and-Reporting-Summer-Student-Albe/606242117/?ats=successfactors) | 2026-12-28 | Summer 2027 |
 | ARC Resources | Information Management Summer Intern | Calgary, AB, Canada | [Apply](https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117/?ats=successfactors) | 2026-12-28 | Summer 2027 |
