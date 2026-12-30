@@ -1947,17 +1947,6 @@
     "date_closed": null
   },
   {
-    "company": "Amazon",
-    "role": "Junior Software Development Engineer Intern - Jr. Developer Program",
-    "location": "Vancouver, BC, Canada",
-    "term": "Summer 2027",
-    "link": "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program",
-    "date_posted": "2026-12-18",
-    "date_found": "2026-12-18",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Amii",
     "role": "Machine Learning Resident",
     "location": "Edmonton, AB, Canada",
@@ -6037,6 +6026,17 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Amazon",
+    "role": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18",
+    "status": "closed",
+    "date_closed": "2026-12-30"
   },
   {
     "company": "Analog Devices",
