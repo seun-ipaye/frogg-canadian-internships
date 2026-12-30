@@ -22,6 +22,17 @@
     "date_closed": null
   },
   {
+    "company": "SiTime",
+    "role": "Applications Engineer Co-op",
+    "location": "Ottawa, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4567390009",
+    "date_posted": "2026-12-30",
+    "date_found": "2026-12-30",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Bank of Montreal",
     "role": "Data Analyst Co-op Intern",
     "location": "Toronto, ON, Canada",
@@ -5390,17 +5401,6 @@
     "date_closed": null
   },
   {
-    "company": "National Bank of Canada",
-    "role": "Analyst Intern - Credit Risk Analytics",
-    "location": "Canada",
-    "term": "Unspecified",
-    "link": "https://bnc.avature.net/en_CA/careers/JobDetail/35546",
-    "date_posted": "2026-09-17",
-    "date_found": "2026-10-16",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Qualcomm",
     "role": "Firmware Engineer Intern - Embedded Software Engineering - Embedded Firmware and SDK Development",
     "location": "Toronto, ON, Canada",
@@ -6046,6 +6046,17 @@
     "link": "https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors",
     "date_posted": "2026-12-23",
     "date_found": "2026-12-23",
+    "status": "closed",
+    "date_closed": "2026-12-30"
+  },
+  {
+    "company": "National Bank of Canada",
+    "role": "Analyst Intern - Credit Risk Analytics",
+    "location": "Canada",
+    "term": "Unspecified",
+    "link": "https://bnc.avature.net/en_CA/careers/JobDetail/35546",
+    "date_posted": "2026-09-17",
+    "date_found": "2026-10-16",
     "status": "closed",
     "date_closed": "2026-12-30"
   },
