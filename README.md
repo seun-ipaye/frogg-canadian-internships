@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**545 open** · 310 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**545 open** · 303 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -872,10 +872,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | SOTI | 🔒 Software Developer Intern - Android | Mississauga, ON, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
 | Thales | 🔒 Hardware Intern | Montreal, QC, Canada | 🔒 Closed | 2026-11-23 | – |
 | Thomson Reuters | 🔒 Applied Research Intern - NLP/ML/GenAI | Toronto, ON, Canada | 🔒 Closed | 2026-08-17 | Fall 2026 |
-| Alliaxis | 🔒 Manufacturing Excellence Co-op Student | Oakville, ON, Canada | 🔒 Closed | 2026-10-16 | Winter 2027 |
-| IPEX | 🔒 Manufacturing Excellence Co-op | Oakville, ON, Canada | 🔒 Closed | 2026-11-15 | Winter 2027 |
-| MDA Space | 🔒 Engineering Student Intern - Digital Electronics Test Station Design | Sainte-Anne-de-Bellevue, QC, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |
-| MDA Space | 🔒 Engineering Student Intern - FPGA | Sainte-Anne-de-Bellevue, QC, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |
-| MDA Space | 🔒 Engineering Student Intern - FPGA Verification | Sainte-Anne-de-Bellevue, QC, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |
-| MDA Space | 🔒 Engineering Student Intern - PCB Design and Electronic Integration | Sainte-Anne-de-Bellevue, QC, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |
-| MDA Space | 🔒 Engineering Student Intern - Python Test Data Processing | Sainte-Anne-de-Bellevue, QC, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |
