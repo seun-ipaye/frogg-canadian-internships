@@ -1342,17 +1342,6 @@
     "date_closed": null
   },
   {
-    "company": "Government of Nova Scotia",
-    "role": "Agricultural Data Solutions Intern",
-    "location": "Bible Hill, NS, Canada",
-    "term": "Winter 2027",
-    "link": "https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors",
-    "date_posted": "2026-12-23",
-    "date_found": "2026-12-23",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Intel",
     "role": "High Speed Serdes Analog Physical Design Layout PEY Intern",
     "location": "Toronto, ON, Canada",
@@ -5993,6 +5982,17 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Government of Nova Scotia",
+    "role": "Agricultural Data Solutions Intern",
+    "location": "Bible Hill, NS, Canada",
+    "term": "Winter 2027",
+    "link": "https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors",
+    "date_posted": "2026-12-23",
+    "date_found": "2026-12-23",
+    "status": "closed",
+    "date_closed": "2026-12-30"
   },
   {
     "company": "Bank of Montreal",
