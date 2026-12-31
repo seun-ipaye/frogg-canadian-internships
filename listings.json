@@ -2281,17 +2281,6 @@
     "role": "Data Analyst Intern",
     "location": "Toronto, ON, Canada",
     "term": "Summer 2027",
-    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115",
-    "date_posted": "2026-12-16",
-    "date_found": "2026-12-16",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Royal Bank of Canada",
-    "role": "Data Analyst Intern",
-    "location": "Toronto, ON, Canada",
-    "term": "Summer 2027",
     "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Insurance--Summer-Data-Analyst--4-months-_R-0000195187",
     "date_posted": "2026-12-16",
     "date_found": "2026-12-16",
@@ -6057,6 +6046,17 @@
     "link": "https://volarisgroup.wd3.myworkdayjobs.com/helmoperations/job/REMOTE---British-Columbia-Canada/Software-Developer_R71079-1",
     "date_posted": "2026-12-01",
     "date_found": "2026-12-26",
+    "status": "closed",
+    "date_closed": "2026-12-31"
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Data Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115",
+    "date_posted": "2026-12-16",
+    "date_found": "2026-12-16",
     "status": "closed",
     "date_closed": "2026-12-31"
   },
