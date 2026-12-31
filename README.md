@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**551 open** · 308 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**550 open** · 292 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -383,7 +383,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Wayve | Intern | London, UK, Sunnyvale, CA, Vancouver, BC, Canada | [Apply](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1/application?embed=true) | 2026-12-02 | – |
 | WSP | Electrical Engineering Intern - Multiple Teams | Sherbrooke, QC, Canada | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100185) | 2026-12-02 | – |
 | Bruce Power | Data Analytics Development Student Intern | Ontario, Canada | [Apply](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343) | 2026-12-01 | – |
-| Helm Operations | Software Developer Co-op | British Columbia, Canada | [Apply](https://volarisgroup.wd3.myworkdayjobs.com/helmoperations/job/REMOTE---British-Columbia-Canada/Software-Developer_R71079-1) | 2026-12-01 | – |
 | Magna | AI Vision & Machine Learning Co-op | Brampton, ON, Canada | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147) | 2026-12-01 | – |
 | NVIDIA | Deep Learning Applied Research Intern | Toronto, ON, Canada | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214) | 2026-12-01 | Summer 2027 |
 | NVIDIA | Deep Learning Software Engineer Intern | Toronto, ON, Canada, Canada, Remote in Canada | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) | 2026-12-01 | Summer 2027 |
@@ -575,6 +574,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | LLM Researcher Intern - Agentic AI - RL | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl) | 2026-05-08 | – |
 | Huawei | Physical AI Researcher Intern | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) | 2026-05-08 | – |
 | Squarepoint Capital | Software Developer Intern | Montreal, QC, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=7905463) | 2026-05-07 | Fall 2026 |
+| Helm Operations | 🔒 Software Developer Co-op | British Columbia, Canada | 🔒 Closed | 2026-12-01 | – |
 | Amazon | 🔒 Junior Software Development Engineer Intern - Jr. Developer Program | Vancouver, BC, Canada | 🔒 Closed | 2026-12-18 | Summer 2027 |
 | Analog Devices | 🔒 Embedded Software Engineer Intern | Toronto, ON, Canada, Vancouver, BC, Canada | 🔒 Closed | 2026-09-23 | – |
 | Government of Nova Scotia | 🔒 Agricultural Data Solutions Intern | Bible Hill, NS, Canada | 🔒 Closed | 2026-12-23 | Winter 2027 |
@@ -866,20 +866,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Shopify | 🔒 Applied Machine Learning Engineer Intern | Montreal, QC, Canada, Toronto, ON, Canada, Ottawa, ON, Canada | 🔒 Closed | 2026-11-16 | Summer 2027 |
 | Shopify | 🔒 Data Intern | Montreal, QC, Canada, Toronto, ON, Canada, NYC +1 more | 🔒 Closed | 2026-11-16 | Summer 2027 |
 | Synopsys | 🔒 Technical-Engineering Intern | Mississauga, ON, Canada | 🔒 Closed | 2026-11-27 | Summer 2027 |
-| Analog Devices | 🔒 Analog Design Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-11-12 | – |
-| Astera Labs | 🔒 Firmware Engineer Co-op Intern | Vancouver, BC, Canada | 🔒 Closed | 2026-10-14 | Winter 2027 |
-| Astera Labs | 🔒 Platform Applications Engineer Intern Co-op - Tools Development Engineer - COSMOS Platform Software | Vancouver, BC, Canada | 🔒 Closed | 2026-10-06 | – |
-| CAE | 🔒 Artificial Intelligence Intern | Montreal, QC, Canada | 🔒 Closed | 2026-10-06 | – |
-| Capital Power | 🔒 Summer Student Intern - Data Analytics | Calgary, AB, Canada | 🔒 Closed | 2026-11-12 | Summer 2027 |
-| CARFAX Canada | 🔒 Developer Co-op | London, ON, Canada | 🔒 Closed | 2026-11-27 | Winter 2027 |
-| Grass Valley | 🔒 Software Development Intern - Core Platform | Montreal, QC, Canada | 🔒 Closed | 2026-09-09 | Winter 2027 |
-| Manulife Financial | 🔒 Software Engineer Intern | Waterloo, ON, Canada | 🔒 Closed | 2026-10-14 | Summer 2027 |
-| Manulife Financial | 🔒 Software Engineer Intern - Software Engineering | Waterloo, ON, Canada | 🔒 Closed | 2026-10-14 | Winter 2027 |
-| Meta | 🔒 Research Scientist Intern - FAIR - World Model Foundations | Montreal, QC, Canada | 🔒 Closed | 2026-11-02 | – |
-| Nokia | 🔒 Optical Test Co-op Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
-| Ottawa Tourism | 🔒 Business Intelligence Assistant Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-11-20 | – |
-| Qualcomm | 🔒 Display IP FPGA Emulation Intern | Markham, ON, Canada | 🔒 Closed | 2026-11-05 | Summer 2027 |
-| Qualcomm | 🔒 Low Power AI Software Development Intern - Interim Engineering Intern - Software | Markham, ON, Canada | 🔒 Closed | 2026-09-18 | Summer 2027 |
-| SOTI | 🔒 Software Developer Intern - Android | Mississauga, ON, Canada | 🔒 Closed | 2026-10-26 | Summer 2027 |
-| Thales | 🔒 Hardware Intern | Montreal, QC, Canada | 🔒 Closed | 2026-11-23 | – |
-| Thomson Reuters | 🔒 Applied Research Intern - NLP/ML/GenAI | Toronto, ON, Canada | 🔒 Closed | 2026-08-17 | Fall 2026 |
