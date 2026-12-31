@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2026 and 
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**547 open** · 306 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**552 open** · 307 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -201,6 +201,12 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Royal Bank of Canada | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1) | 2026-12-21 | Summer 2027 |
 | Royal Bank of Canada | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | 2026-12-21 | Summer 2027 |
 | iA Financial Group | Investment Data Management and Governance Analyst Student Intern | Montreal, QC, Canada, Québec City, QC, Canada | [Apply](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) | 2026-12-20 | – |
+| Activision-Blizzard | Data Analytics Co-op - Data Analytics | Vancouver, BC, Canada | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406) | 2026-12-18 | Summer 2027 |
+| Activision-Blizzard | Engine Programming Intern | Montreal, QC, Canada | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Stagiaire-Programmation-de-Moteur_R028420) | 2026-12-18 | Summer 2027 |
+| Activision-Blizzard | Gameplay Programmer Intern | Montreal, QC, Canada | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Programmation-en-Jouabilit_R028424) | 2026-12-18 | Summer 2027 |
+| Activision-Blizzard | Programming and Automation Intern | Québec City, QC, Canada | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Beenox-t-2027---Stagiaire-en-programmation-et-automatisation_R028425-1) | 2026-12-18 | Summer 2027 |
+| Activision-Blizzard | Software Engineering Co-op - Software Development | Vancouver, BC, Canada | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404) | 2026-12-18 | Summer 2027 |
+| Activision-Blizzard | UI Programming Intern | Québec City, QC, Canada | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423) | 2026-12-18 | Summer 2027 |
 | Amii | Machine Learning Resident | Edmonton, AB, Canada | [Apply](https://amii.bamboohr.com/careers/260/) | 2026-12-18 | – |
 | Eaton | Software Engineering Intern - Research & Development Engineering | Burlington, ON, Canada | [Apply](https://eaton.eightfold.ai/careers/job/687240420337) | 2026-12-18 | Summer 2027 |
 | Marvell | Analog Layout Intern Co-op | Vancouver, BC, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Vancouver-Canada/Analog-Layout-Intern---BS---Co-Op-2027_2605773) | 2026-12-18 | Summer 2027 |
@@ -467,7 +473,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment & Mobile | Toronto, ON, Canada, Vancouver, BC, Canada | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b/application?embed=true) | 2026-10-23 | Summer 2027 |
 | SOTI | Associate Product Manager Intern | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-Connect---May-2027---12-Months-_R10615) | 2026-10-23 | Summer 2027 |
 | SOTI | Associate Product Manager Intern | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-XSight---May-2027---12-Months-_R10614) | 2026-10-23 | Summer 2027 |
-| TELUS Digital | Software Engineering Intern Co-op | Vancouver, BC, Canada | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true) | 2026-10-23 | Summer 2027 |
 | Aptiv | HVP Certification Engineer Intern | Kanata, Ottawa, ON, Canada | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/HVP-Cert--Engineer-Intern_J000704378) | 2026-10-22 | – |
 | Aptiv | HVP/Certification Engineer Intern | Kanata, Ottawa, ON, Canada | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/HVP-Cert--Engineer-Intern_J000704379) | 2026-10-22 | – |
 | Intel | Compiler Engineering Intern | Toronto, ON, Canada | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933) | 2026-10-22 | – |
@@ -575,6 +580,7 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Analog Devices | 🔒 Embedded Software Engineer Intern | Toronto, ON, Canada, Vancouver, BC, Canada | 🔒 Closed | 2026-09-23 | – |
 | Government of Nova Scotia | 🔒 Agricultural Data Solutions Intern | Bible Hill, NS, Canada | 🔒 Closed | 2026-12-23 | Winter 2027 |
 | National Bank of Canada | 🔒 Analyst Intern - Credit Risk Analytics | Canada | 🔒 Closed | 2026-09-17 | – |
+| TELUS Digital | 🔒 Software Engineering Intern Co-op | Vancouver, BC, Canada | 🔒 Closed | 2026-10-23 | Summer 2027 |
 | Validus Risk Management | 🔒 Macro Strategies Intern Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-12-08 | Winter 2027 |
 | Bank of Montreal | 🔒 Software Developer Co-op Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-30 | Summer 2027 |
 | Sun Life | 🔒 Associate Software Engineer | Waterloo, ON, Canada | 🔒 Closed | 2026-09-03 | – |

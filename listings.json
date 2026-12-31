@@ -1947,6 +1947,72 @@
     "date_closed": null
   },
   {
+    "company": "Activision-Blizzard",
+    "role": "Data Analytics Co-op - Data Analytics",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-30",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Activision-Blizzard",
+    "role": "Engine Programming Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Summer 2027",
+    "link": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Stagiaire-Programmation-de-Moteur_R028420",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-30",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Activision-Blizzard",
+    "role": "Gameplay Programmer Intern",
+    "location": "Montreal, QC, Canada",
+    "term": "Summer 2027",
+    "link": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Programmation-en-Jouabilit_R028424",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-30",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Activision-Blizzard",
+    "role": "Programming and Automation Intern",
+    "location": "Québec City, QC, Canada",
+    "term": "Summer 2027",
+    "link": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Beenox-t-2027---Stagiaire-en-programmation-et-automatisation_R028425-1",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-30",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Activision-Blizzard",
+    "role": "Software Engineering Co-op - Software Development",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-30",
+    "status": "open",
+    "date_closed": null
+  },
+  {
+    "company": "Activision-Blizzard",
+    "role": "UI Programming Intern",
+    "location": "Québec City, QC, Canada",
+    "term": "Summer 2027",
+    "link": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-30",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Amii",
     "role": "Machine Learning Resident",
     "location": "Edmonton, AB, Canada",
@@ -4873,17 +4939,6 @@
     "date_closed": null
   },
   {
-    "company": "TELUS Digital",
-    "role": "Software Engineering Intern Co-op",
-    "location": "Vancouver, BC, Canada",
-    "term": "Summer 2027",
-    "link": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true",
-    "date_posted": "2026-10-23",
-    "date_found": "2026-10-23",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Aptiv",
     "role": "HVP Certification Engineer Intern",
     "location": "Kanata, Ottawa, ON, Canada",
@@ -6057,6 +6112,17 @@
     "link": "https://bnc.avature.net/en_CA/careers/JobDetail/35546",
     "date_posted": "2026-09-17",
     "date_found": "2026-10-16",
+    "status": "closed",
+    "date_closed": "2026-12-30"
+  },
+  {
+    "company": "TELUS Digital",
+    "role": "Software Engineering Intern Co-op",
+    "location": "Vancouver, BC, Canada",
+    "term": "Summer 2027",
+    "link": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true",
+    "date_posted": "2026-10-23",
+    "date_found": "2026-10-23",
     "status": "closed",
     "date_closed": "2026-12-30"
   },
