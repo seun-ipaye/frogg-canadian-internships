@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2027. Rol
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**548 open** · 281 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**546 open** · 283 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -25,7 +25,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Company | Role | Location | Apply | Date Posted | Term |
 | --- | --- | --- | --- | --- | --- |
 | CNH Industrial | Geomatics Engineer Intern | Calgary, AB, Canada | [Apply](https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors) | 2026-12-31 | Summer 2027 |
-| Loblaw Companies | Master Data Analyst Co-op | Toronto, ON, Canada | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437) | 2026-12-31 | – |
 | Bank of Montreal | Business Analyst Co-op Intern - Data and Change Management | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1) | 2026-12-30 | Summer 2027 |
 | Bank of Montreal | Business Analyst Co-op Intern - Data and Change Management | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196) | 2026-12-30 | Summer 2027 |
 | Royal Bank of Canada | Data Engineer Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458) | 2026-12-30 | – |
@@ -112,7 +111,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Precision Drilling Corporation | Rig Automation Software Engineer Intern | Nisku, AB, Canada | [Apply](https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors) | 2026-12-26 | Summer 2027 |
 | Simon-Kucher | Data Science Intern - Elevate | Toronto, ON, Canada | [Apply](https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher) | 2026-12-26 | Summer 2027 |
 | Trench Group | AI & ML Developer Intern | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench) | 2026-12-26 | – |
-| Trench Group | AI & ML Intern | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) | 2026-12-26 | Winter 2027 |
 | Trench Group | AI & Robotics Intern | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) | 2026-12-26 | – |
 | Trench Group | Artificial Intelligence & Machine Learning Intern - Applied Sciences | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench) | 2026-12-26 | – |
 | Voith | Software Development & Digital Transformation Intern | Hawkesbury, ON, Canada | [Apply](https://jobs.voith.com/job/Hawkesbury,-Ontario-%28CA%29-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors) | 2026-12-26 | Winter 2027 |
@@ -572,6 +570,8 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | LLM Researcher Intern - Agentic AI - RL | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl) | 2026-05-08 | – |
 | Huawei | Physical AI Researcher Intern | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) | 2026-05-08 | – |
 | Squarepoint Capital | Software Developer Intern | Montreal, QC, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=7905463) | 2026-05-07 | – |
+| Loblaw Companies | 🔒 Master Data Analyst Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-12-31 | – |
+| Trench Group | 🔒 AI & ML Intern | Scarborough, ON, Canada | 🔒 Closed | 2026-12-26 | Winter 2027 |
 | City of Woodstock | 🔒 GIS Co-op | Woodstock, ON, Canada | 🔒 Closed | 2026-12-14 | Summer 2027 |
 | Helm Operations | 🔒 Software Developer Co-op | British Columbia, Canada | 🔒 Closed | 2026-12-01 | – |
 | Royal Bank of Canada | 🔒 Data Analyst Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-16 | Summer 2027 |

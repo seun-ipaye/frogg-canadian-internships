@@ -11,17 +11,6 @@
     "date_closed": null
   },
   {
-    "company": "Loblaw Companies",
-    "role": "Master Data Analyst Co-op",
-    "location": "Toronto, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
-    "date_posted": "2026-12-31",
-    "date_found": "2026-12-31",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Bank of Montreal",
     "role": "Business Analyst Co-op Intern - Data and Change Management",
     "location": "Toronto, ON, Canada",
@@ -962,17 +951,6 @@
     "location": "Scarborough, ON, Canada",
     "term": "Unspecified",
     "link": "https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench",
-    "date_posted": "2026-12-26",
-    "date_found": "2026-12-26",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Trench Group",
-    "role": "AI & ML Intern",
-    "location": "Scarborough, ON, Canada",
-    "term": "Winter 2027",
-    "link": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
     "date_posted": "2026-12-26",
     "date_found": "2026-12-26",
     "status": "open",
@@ -6026,6 +6004,28 @@
     "date_found": "2026-10-05",
     "status": "open",
     "date_closed": null
+  },
+  {
+    "company": "Loblaw Companies",
+    "role": "Master Data Analyst Co-op",
+    "location": "Toronto, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
+    "date_posted": "2026-12-31",
+    "date_found": "2026-12-31",
+    "status": "closed",
+    "date_closed": "2027-01-01"
+  },
+  {
+    "company": "Trench Group",
+    "role": "AI & ML Intern",
+    "location": "Scarborough, ON, Canada",
+    "term": "Winter 2027",
+    "link": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
+    "date_posted": "2026-12-26",
+    "date_found": "2026-12-26",
+    "status": "closed",
+    "date_closed": "2027-01-01"
   },
   {
     "company": "City of Woodstock",
