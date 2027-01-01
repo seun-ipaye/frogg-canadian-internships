@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2027. Rol
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**546 open** · 283 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**543 open** · 286 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -110,9 +110,6 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Precision Drilling Corporation | Energy & Emissions Intern | Calgary, AB, Canada | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Energy-&-Emissions-Intern-AB-T2P-1G1/1459884900/?ats=successfactors) | 2026-12-26 | Summer 2027 |
 | Precision Drilling Corporation | Rig Automation Software Engineer Intern | Nisku, AB, Canada | [Apply](https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors) | 2026-12-26 | Summer 2027 |
 | Simon-Kucher | Data Science Intern - Elevate | Toronto, ON, Canada | [Apply](https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher) | 2026-12-26 | Summer 2027 |
-| Trench Group | AI & ML Developer Intern | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench) | 2026-12-26 | – |
-| Trench Group | AI & Robotics Intern | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) | 2026-12-26 | – |
-| Trench Group | Artificial Intelligence & Machine Learning Intern - Applied Sciences | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench) | 2026-12-26 | – |
 | Voith | Software Development & Digital Transformation Intern | Hawkesbury, ON, Canada | [Apply](https://jobs.voith.com/job/Hawkesbury,-Ontario-%28CA%29-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors) | 2026-12-26 | Winter 2027 |
 | Amii | Machine Learning Resident | Calgary, AB, Canada | [Apply](https://amii.bamboohr.com/careers/266/) | 2026-12-25 | – |
 | Autodesk | Cloud Developer Intern - Time Tracking | Montreal, QC, Canada | [Apply](https://autodesk.eightfold.ai/careers/job/1443154510155) | 2026-12-25 | Summer 2027 |
@@ -571,7 +568,10 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | Huawei | Physical AI Researcher Intern | Markham, ON, Canada | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) | 2026-05-08 | – |
 | Squarepoint Capital | Software Developer Intern | Montreal, QC, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=7905463) | 2026-05-07 | – |
 | Loblaw Companies | 🔒 Master Data Analyst Co-op | Toronto, ON, Canada | 🔒 Closed | 2026-12-31 | – |
+| Trench Group | 🔒 AI & ML Developer Intern | Scarborough, ON, Canada | 🔒 Closed | 2026-12-26 | – |
 | Trench Group | 🔒 AI & ML Intern | Scarborough, ON, Canada | 🔒 Closed | 2026-12-26 | Winter 2027 |
+| Trench Group | 🔒 AI & Robotics Intern | Scarborough, ON, Canada | 🔒 Closed | 2026-12-26 | – |
+| Trench Group | 🔒 Artificial Intelligence & Machine Learning Intern - Applied Sciences | Scarborough, ON, Canada | 🔒 Closed | 2026-12-26 | – |
 | City of Woodstock | 🔒 GIS Co-op | Woodstock, ON, Canada | 🔒 Closed | 2026-12-14 | Summer 2027 |
 | Helm Operations | 🔒 Software Developer Co-op | British Columbia, Canada | 🔒 Closed | 2026-12-01 | – |
 | Royal Bank of Canada | 🔒 Data Analyst Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-16 | Summer 2027 |

@@ -946,39 +946,6 @@
     "date_closed": null
   },
   {
-    "company": "Trench Group",
-    "role": "AI & ML Developer Intern",
-    "location": "Scarborough, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench",
-    "date_posted": "2026-12-26",
-    "date_found": "2026-12-26",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Trench Group",
-    "role": "AI & Robotics Intern",
-    "location": "Scarborough, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
-    "date_posted": "2026-12-26",
-    "date_found": "2026-12-26",
-    "status": "open",
-    "date_closed": null
-  },
-  {
-    "company": "Trench Group",
-    "role": "Artificial Intelligence & Machine Learning Intern - Applied Sciences",
-    "location": "Scarborough, ON, Canada",
-    "term": "Unspecified",
-    "link": "https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench",
-    "date_posted": "2026-12-26",
-    "date_found": "2026-12-26",
-    "status": "open",
-    "date_closed": null
-  },
-  {
     "company": "Voith",
     "role": "Software Development & Digital Transformation Intern",
     "location": "Hawkesbury, ON, Canada",
@@ -6018,10 +5985,43 @@
   },
   {
     "company": "Trench Group",
+    "role": "AI & ML Developer Intern",
+    "location": "Scarborough, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench",
+    "date_posted": "2026-12-26",
+    "date_found": "2026-12-26",
+    "status": "closed",
+    "date_closed": "2027-01-01"
+  },
+  {
+    "company": "Trench Group",
     "role": "AI & ML Intern",
     "location": "Scarborough, ON, Canada",
     "term": "Winter 2027",
     "link": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
+    "date_posted": "2026-12-26",
+    "date_found": "2026-12-26",
+    "status": "closed",
+    "date_closed": "2027-01-01"
+  },
+  {
+    "company": "Trench Group",
+    "role": "AI & Robotics Intern",
+    "location": "Scarborough, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
+    "date_posted": "2026-12-26",
+    "date_found": "2026-12-26",
+    "status": "closed",
+    "date_closed": "2027-01-01"
+  },
+  {
+    "company": "Trench Group",
+    "role": "Artificial Intelligence & Machine Learning Intern - Applied Sciences",
+    "location": "Scarborough, ON, Canada",
+    "term": "Unspecified",
+    "link": "https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench",
     "date_posted": "2026-12-26",
     "date_found": "2026-12-26",
     "status": "closed",
