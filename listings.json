@@ -2673,6 +2673,17 @@
     "date_closed": null
   },
   {
+    "company": "City of Woodstock",
+    "role": "GIS Co-op",
+    "location": "Woodstock, ON, Canada",
+    "term": "Summer 2027",
+    "link": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies",
+    "date_posted": "2026-12-14",
+    "date_found": "2026-12-14",
+    "status": "open",
+    "date_closed": null
+  },
+  {
     "company": "Orennia",
     "role": "Analytics Intern",
     "location": "Calgary, AB, Canada",
@@ -6026,17 +6037,6 @@
     "date_found": "2026-12-26",
     "status": "closed",
     "date_closed": "2027-01-01"
-  },
-  {
-    "company": "City of Woodstock",
-    "role": "GIS Co-op",
-    "location": "Woodstock, ON, Canada",
-    "term": "Summer 2027",
-    "link": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies",
-    "date_posted": "2026-12-14",
-    "date_found": "2026-12-14",
-    "status": "closed",
-    "date_closed": "2026-12-31"
   },
   {
     "company": "Helm Operations",
