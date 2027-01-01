@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2027. Rol
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**548 open** · 296 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**548 open** · 281 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -853,18 +853,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | OLG | 🔒 Forensic Investigations Intern | Sault Ste. Marie, ON, Canada | 🔒 Closed | 2026-11-17 | Winter 2027 |
 | The Home Depot | 🔒 Full Stack Software Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-01 | Winter 2027 |
 | Zynga | 🔒 Machine Learning Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-01 | Summer 2027 |
-| Altera | 🔒 FPGA Software Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-19 | – |
-| Brookfield | 🔒 Business Management Intern - Tech & Data | Toronto, ON, Canada | 🔒 Closed | 2026-09-16 | – |
-| General Dynamics UK | 🔒 Software Engineering Co-op - 8 Months | Ottawa, ON, Canada | 🔒 Closed | 2026-09-01 | – |
-| GeoSpectrum Technologies | 🔒 Software Developer Co-op | Dartmouth, NS, Canada | 🔒 Closed | 2026-10-20 | – |
-| Google | 🔒 Student Researcher | Toronto, ON, Canada, Kitchener, ON, Canada | 🔒 Closed | 2026-07-20 | – |
-| Google | 🔒 Student Researcher | Toronto, ON, Canada, Kitchener, ON, Canada | 🔒 Closed | 2026-07-20 | – |
-| iA Financial Group | 🔒 AI Specialist Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-23 | – |
-| PSP Investments | 🔒 GenAI and Digital Workplace Intern | Montreal, QC, Canada | 🔒 Closed | 2026-10-08 | Winter 2027 |
-| Qualcomm | 🔒 High-Speed Electrical and Optical Systems Validation Co-op Intern - Interim Engineering Intern - HW | Ottawa, ON, Canada | 🔒 Closed | 2026-10-30 | Winter 2027 |
-| Qualcomm | 🔒 RF/Analog Verification Engineer Intern | Markham, ON, Canada | 🔒 Closed | 2026-11-06 | Summer 2027 |
-| Qualcomm | 🔒 Soft IP Engineer Co-op Intern | Ottawa, ON, Canada | 🔒 Closed | 2026-10-30 | Summer 2027 |
-| Saputo | 🔒 Packaging Data and Sustainability Intern | Montreal, QC, Canada, Saint-Leonard, Montreal, QC, Canada | 🔒 Closed | 2026-11-20 | Summer 2027 |
-| Shopify | 🔒 Applied Machine Learning Engineer Intern | Montreal, QC, Canada, Toronto, ON, Canada, Ottawa, ON, Canada | 🔒 Closed | 2026-11-16 | Summer 2027 |
-| Shopify | 🔒 Data Intern | Montreal, QC, Canada, Toronto, ON, Canada, NYC +1 more | 🔒 Closed | 2026-11-16 | Summer 2027 |
-| Synopsys | 🔒 Technical-Engineering Intern | Mississauga, ON, Canada | 🔒 Closed | 2026-11-27 | Summer 2027 |
