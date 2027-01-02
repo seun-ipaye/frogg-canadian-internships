@@ -4,7 +4,7 @@ Open tech internships and co-ops in Canada for Winter, Summer and Fall 2027. Rol
 
 Updated automatically every 30 minutes by **Frogg**, a Discord bot that delivers new postings to student servers — [add Frogg to your server](https://discord.com/oauth2/authorize?client_id=1538298422807765002).
 
-**546 open** · 285 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
+**546 open** · 268 closed in the last 30 days · Data: [`listings.json`](listings.json) · [`archive.json`](archive.json)
 
 Listings come from [SimplifyJobs' community-maintained internship tracker](https://github.com/SimplifyJobs/Summer2027-Internships) and companies' own career pages (Greenhouse, Lever, Workday). This project isn't affiliated with SimplifyJobs.
 
@@ -838,20 +838,3 @@ Built and maintained by **Seun Samuel-Ipaye** ([LinkedIn](https://www.linkedin.c
 | TMX Group | 🔒 Capital Markets Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-20 | Winter 2027 |
 | Zynga | 🔒 Software Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-24 | – |
 | Zynga | 🔒 Software Engineering Intern | Toronto, ON, Canada | 🔒 Closed | 2026-11-25 | – |
-| ABB | 🔒 Software Engineer Intern | Dorval, QC, Canada | 🔒 Closed | 2026-11-25 | Winter 2027 |
-| Acuity | 🔒 Firmware Development Intern | Brossard, QC, Canada | 🔒 Closed | 2026-09-25 | – |
-| Altera | 🔒 Intellectual Property Design Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-23 | – |
-| AMD | 🔒 Analog/Mixed-Signal Serdes Design Engineer | Markham, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada | 🔒 Closed | 2026-07-16 | – |
-| Bruce Power | 🔒 GIS Development Student Intern | Tiverton, ON, Canada | 🔒 Closed | 2026-12-01 | Summer 2027 |
-| Ciena | 🔒 Technical Solution Engineer Intern - SE&I | Montreal, QC, Canada, Ottawa, ON, Canada | 🔒 Closed | 2026-11-13 | Winter 2027 |
-| City of Campbell River | 🔒 OMS Project Co-op - Capital Projects | Campbell River, BC, Canada | 🔒 Closed | 2026-11-24 | Winter 2027 |
-| Encepta | 🔒 GIS Data Technician Intern | Victoria, BC, Canada, Burnaby, BC, Canada | 🔒 Closed | 2026-11-27 | – |
-| General Dynamics UK | 🔒 Software Engineering Co-op - 4 - 8 months | Ottawa, ON, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
-| General Dynamics UK | 🔒 Software Engineering Co-op - 4 months - 8 months | Cole Harbour, NS, Canada | 🔒 Closed | 2026-09-04 | Winter 2027 |
-| L3Harris Technologies | 🔒 Software Engineer Co-op | Waterdown, Hamilton, ON, Canada | 🔒 Closed | 2026-09-15 | – |
-| Later | 🔒 AI Automation Engineer Co-op | Vancouver, BC, Canada | 🔒 Closed | 2026-06-24 | – |
-| Lyft | 🔒 Software Developer Intern - Backend | Montreal, QC, Canada | 🔒 Closed | 2026-09-11 | – |
-| Lyft | 🔒 Software Engineer Intern - Backend | Montreal, QC, Canada | 🔒 Closed | 2026-09-11 | Summer 2027 |
-| OLG | 🔒 Forensic Investigations Intern | Sault Ste. Marie, ON, Canada | 🔒 Closed | 2026-11-17 | Winter 2027 |
-| The Home Depot | 🔒 Full Stack Software Developer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-10-01 | Winter 2027 |
-| Zynga | 🔒 Machine Learning Engineer Intern | Toronto, ON, Canada | 🔒 Closed | 2026-12-01 | Summer 2027 |
